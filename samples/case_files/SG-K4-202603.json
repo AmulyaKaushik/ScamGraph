@@ -1,0 +1,1488 @@
+{
+  "case_id": "SG-K4-202603",
+  "generated_on": "2026-12-04",
+  "title": "Instant loan app: coordinated scam infrastructure",
+  "assessment": "Likely coordinated operation (infrastructure evidence; not a finding of guilt)",
+  "summary": "Between 20 Mar 2026 and 16 Jun 2026, an operation ran 13 look-alike websites for a \"Instant loan app\" scam. Victims were asked to pay into 5 UPI IDs and were contacted from 4 phone numbers. 8 victim reports tie these numbers to these accounts. The websites are linked to each other through shared TLS certificates, the same UPI collection accounts and victim reports linking phones to UPI IDs, so they are very likely run by one operation. Shared hosting used by unrelated sites was deliberately left out.",
+  "key_facts": {
+    "Scam type": "Instant loan app",
+    "Active": "20 Mar 2026 to 16 Jun 2026",
+    "Scam websites": "13",
+    "UPI collection accounts": "5",
+    "Phone numbers": "4",
+    "Victim reports": "8",
+    "Indicators in this case": "36"
+  },
+  "top_actions": [
+    "Ask the payment providers (examplepay, testupi) to place a debit freeze on the 5 UPI IDs and preserve their records.",
+    "Request suspension of the 13 scam websites (draft emails included).",
+    "Report the 4 phone numbers used to contact victims for verification and blocking."
+  ],
+  "indicators": [
+    {
+      "type": "upi",
+      "value": "credit.unlock1195@testupi",
+      "value_defanged": "credit.unlock1195@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00822",
+        "ev-00824",
+        "ev-00826",
+        "ev-00836"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "credit.unlock4108@testupi",
+      "value_defanged": "credit.unlock4108@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00823",
+        "ev-00828",
+        "ev-00866",
+        "ev-00873"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "credit.unlock4232@testupi",
+      "value_defanged": "credit.unlock4232@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00829",
+        "ev-00880",
+        "ev-00887",
+        "ev-00915"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "processing.charge5580@examplepay",
+      "value_defanged": "processing.charge5580@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00825"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "processing.charge6188@testupi",
+      "value_defanged": "processing.charge6188@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00827",
+        "ev-00844"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55797 70387",
+      "value_defanged": "+91 55797 70387",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00822",
+        "ev-00823",
+        "ev-00852",
+        "ev-00909"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55875 54520",
+      "value_defanged": "+91 55875 54520",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00824",
+        "ev-00825",
+        "ev-00859",
+        "ev-00903"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55888 41886",
+      "value_defanged": "+91 55888 41886",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00826",
+        "ev-00827",
+        "ev-00845"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55894 70142",
+      "value_defanged": "+91 55894 70142",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00828",
+        "ev-00829",
+        "ev-00837",
+        "ev-00888"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "cash-advance-go43.example",
+      "value_defanged": "cash-advance-go43[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-23",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00881",
+        "ev-00882",
+        "ev-00883",
+        "ev-00884"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "cash-advance-india44.example",
+      "value_defanged": "cash-advance-india44[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-05",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00860",
+        "ev-00861",
+        "ev-00862",
+        "ev-00863"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "cash-advance-now97.example",
+      "value_defanged": "cash-advance-now97[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-05-02",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00846",
+        "ev-00847",
+        "ev-00848",
+        "ev-00849"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "easy-rupee-india93.example",
+      "value_defanged": "easy-rupee-india93[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-30",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00874",
+        "ev-00875",
+        "ev-00876",
+        "ev-00877"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "easy-rupee-online41.example",
+      "value_defanged": "easy-rupee-online41[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-05-17",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00853",
+        "ev-00854",
+        "ev-00855",
+        "ev-00856"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "easy-rupee-plus89.example",
+      "value_defanged": "easy-rupee-plus89[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-05-16",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00910",
+        "ev-00914",
+        "ev-00915"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "instant-loan-app87.example",
+      "value_defanged": "instant-loan-app87[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-05-13",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00838",
+        "ev-00839",
+        "ev-00840",
+        "ev-00841"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "instant-loan-go35.example",
+      "value_defanged": "instant-loan-go35[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-20",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00867",
+        "ev-00868",
+        "ev-00869",
+        "ev-00870"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "instant-loan-now2.example",
+      "value_defanged": "instant-loan-now2[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-22",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00916",
+        "ev-00920",
+        "ev-00921"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "loan-approve-india83.example",
+      "value_defanged": "loan-approve-india83[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-09",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00889",
+        "ev-00890",
+        "ev-00891",
+        "ev-00892"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "loan-approve-now32.example",
+      "value_defanged": "loan-approve-now32[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-05-23",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00896",
+        "ev-00897",
+        "ev-00898",
+        "ev-00899"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "loan-approve-online46.example",
+      "value_defanged": "loan-approve-online46[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-25",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00830",
+        "ev-00831",
+        "ev-00832",
+        "ev-00833"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "quick-credit-fast37.example",
+      "value_defanged": "quick-credit-fast37[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-19",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00904",
+        "ev-00908",
+        "ev-00909"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "192.0.2.224",
+      "value_defanged": "192.0.2.224",
+      "role": "Hosting server",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00847",
+        "ev-00868",
+        "ev-00890"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "192.0.2.31",
+      "value_defanged": "192.0.2.31",
+      "role": "Hosting server",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00831",
+        "ev-00854",
+        "ev-00875",
+        "ev-00897"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "192.0.2.96",
+      "value_defanged": "192.0.2.96",
+      "role": "Hosting server",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00839",
+        "ev-00861",
+        "ev-00882"
+      ]
+    },
+    {
+      "type": "nameserver",
+      "value": "ns1.fastzone80-dns.example",
+      "value_defanged": "ns1[.]fastzone80-dns[.]example",
+      "role": "DNS provider",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00832",
+        "ev-00840",
+        "ev-00848",
+        "ev-00855"
+      ]
+    },
+    {
+      "type": "nameserver",
+      "value": "ns2.fastzone80-dns.example",
+      "value_defanged": "ns2[.]fastzone80-dns[.]example",
+      "role": "DNS provider",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00833",
+        "ev-00841",
+        "ev-00849",
+        "ev-00856"
+      ]
+    },
+    {
+      "type": "analytics",
+      "value": "G-EX77946127",
+      "value_defanged": "G-EX77946127",
+      "role": "Tracking ID (shared by the operator's sites)",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00835",
+        "ev-00843",
+        "ev-00865",
+        "ev-00872"
+      ]
+    },
+    {
+      "type": "kit",
+      "value": "kit-9bb876ec085d",
+      "value_defanged": "kit-9bb876ec085d",
+      "role": "Phishing kit fingerprint",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00830",
+        "ev-00838",
+        "ev-00846",
+        "ev-00853"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-0478265c332f10c2",
+      "value_defanged": "sha256-0478265c332f10c2",
+      "role": "TLS certificate",
+      "first_seen": "2026-04-09",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00893"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-1a2418c2f568c037",
+      "value_defanged": "sha256-1a2418c2f568c037",
+      "role": "TLS certificate",
+      "first_seen": "2026-04-22",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00920"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-659bafe2c9e45adc",
+      "value_defanged": "sha256-659bafe2c9e45adc",
+      "role": "TLS certificate",
+      "first_seen": "2026-03-23",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00885"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-93ee8f6a04105398",
+      "value_defanged": "sha256-93ee8f6a04105398",
+      "role": "TLS certificate",
+      "first_seen": "2026-05-16",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00914"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-970b6ddc75cc782d",
+      "value_defanged": "sha256-970b6ddc75cc782d",
+      "role": "TLS certificate",
+      "first_seen": "2026-04-19",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00908"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-bafe8e45ed9bf72e",
+      "value_defanged": "sha256-bafe8e45ed9bf72e",
+      "role": "TLS certificate",
+      "first_seen": "2026-05-23",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00900"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-ca25fab6856f6778",
+      "value_defanged": "sha256-ca25fab6856f6778",
+      "role": "TLS certificate",
+      "first_seen": "2026-04-25",
+      "last_seen": "2026-06-16",
+      "evidence_ids": [
+        "ev-00834",
+        "ev-00842",
+        "ev-00850",
+        "ev-00857"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-02-26",
+      "event": "1 victim report(s) linking a phone to a UPI ID (Feb 2026)",
+      "evidence_ids": [
+        "ev-00823"
+      ]
+    },
+    {
+      "date": "2026-03-18",
+      "event": "2 victim report(s) linking a phone to a UPI ID (Mar 2026)",
+      "evidence_ids": [
+        "ev-00827",
+        "ev-00822"
+      ]
+    },
+    {
+      "date": "2026-03-20",
+      "event": "First scam website seen: instant-loan-go35[.]example",
+      "evidence_ids": []
+    },
+    {
+      "date": "2026-04-06",
+      "event": "4 payment page(s) captured collecting to UPI IDs (Apr 2026)",
+      "evidence_ids": [
+        "ev-00873",
+        "ev-00895",
+        "ev-00866",
+        "ev-00887"
+      ]
+    },
+    {
+      "date": "2026-04-07",
+      "event": "1 victim report(s) linking a phone to a UPI ID (Apr 2026)",
+      "evidence_ids": [
+        "ev-00824"
+      ]
+    },
+    {
+      "date": "2026-05-10",
+      "event": "4 victim report(s) linking a phone to a UPI ID (May 2026)",
+      "evidence_ids": [
+        "ev-00825",
+        "ev-00828",
+        "ev-00829",
+        "ev-00826"
+      ]
+    },
+    {
+      "date": "2026-05-13",
+      "event": "6 payment page(s) captured collecting to UPI IDs (May 2026)",
+      "evidence_ids": [
+        "ev-00851",
+        "ev-00915",
+        "ev-00921",
+        "ev-00858",
+        "ev-00902"
+      ]
+    },
+    {
+      "date": "2026-06-03",
+      "event": "2 payment page(s) captured collecting to UPI IDs (Jun 2026)",
+      "evidence_ids": [
+        "ev-00836",
+        "ev-00844"
+      ]
+    },
+    {
+      "date": "2026-06-16",
+      "event": "Last activity seen: instant-loan-go35[.]example",
+      "evidence_ids": []
+    }
+  ],
+  "actions": [
+    {
+      "party": "Cyber police / 1930 helpline",
+      "action": "Ask the payment providers (examplepay, testupi) to place a debit freeze on the 5 UPI IDs and preserve their records.",
+      "indicators": [
+        "credit.unlock1195@testupi",
+        "credit.unlock4108@testupi",
+        "credit.unlock4232@testupi",
+        "processing.charge5580@examplepay",
+        "processing.charge6188@testupi"
+      ],
+      "priority": 1
+    },
+    {
+      "party": "Domain registrars and hosting providers",
+      "action": "Request suspension of the 13 scam websites (draft emails included).",
+      "indicators": [
+        "cash-advance-go43.example",
+        "cash-advance-india44.example",
+        "cash-advance-now97.example",
+        "easy-rupee-india93.example",
+        "easy-rupee-online41.example",
+        "easy-rupee-plus89.example",
+        "instant-loan-app87.example",
+        "instant-loan-go35.example",
+        "instant-loan-now2.example",
+        "loan-approve-india83.example",
+        "loan-approve-now32.example",
+        "loan-approve-online46.example",
+        "quick-credit-fast37.example"
+      ],
+      "priority": 2
+    },
+    {
+      "party": "Telecom operators (via Chakshu / Sanchar Saathi)",
+      "action": "Report the 4 phone numbers used to contact victims for verification and blocking.",
+      "indicators": [
+        "+91 55797 70387",
+        "+91 55875 54520",
+        "+91 55888 41886",
+        "+91 55894 70142"
+      ],
+      "priority": 3
+    },
+    {
+      "party": "DNS provider",
+      "action": "Ask the DNS provider to stop serving the operator's zones.",
+      "indicators": [
+        "ns1.fastzone80-dns.example",
+        "ns2.fastzone80-dns.example"
+      ],
+      "priority": 4
+    },
+    {
+      "party": "Public awareness teams",
+      "action": "Warn the public about \"Instant loan app\" messages, using defanged examples from this file.",
+      "indicators": [
+        "cash-advance-go43.example",
+        "cash-advance-india44.example",
+        "cash-advance-now97.example"
+      ],
+      "priority": 5
+    }
+  ],
+  "takedown_drafts": [
+    {
+      "to": "abuse@examplepay.example",
+      "subject": "[Instant loan app] Request to freeze and review 1 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Instant loan app\" scam:\n\n  - processing.charge5580@examplepay\n\nEvidence references: ev-00825.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@testupi.example",
+      "subject": "[Instant loan app] Request to freeze and review 4 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Instant loan app\" scam:\n\n  - credit.unlock1195@testupi\n  - credit.unlock4108@testupi\n  - credit.unlock4232@testupi\n  - processing.charge6188@testupi\n\nEvidence references: ev-00822, ev-00823, ev-00824, ev-00826, ev-00827, ev-00828.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@fastzone80-dns.example",
+      "subject": "[Instant loan app] 13 phishing domains on your service",
+      "body": "Hello,\n\nThe domains below impersonate official services and collect payments from victims. They share a tracking ID, certificates and payment accounts, which indicates a single operation:\n\n  - cash-advance-go43[.]example\n  - cash-advance-india44[.]example\n  - cash-advance-now97[.]example\n  - easy-rupee-india93[.]example\n  - easy-rupee-online41[.]example\n  - easy-rupee-plus89[.]example\n  - instant-loan-app87[.]example\n  - instant-loan-go35[.]example\n  - instant-loan-now2[.]example\n  - loan-approve-india83[.]example\n  - loan-approve-now32[.]example\n  - loan-approve-online46[.]example\n  - quick-credit-fast37[.]example\n\nEvidence references: ev-00830, ev-00831, ev-00832, ev-00833, ev-00834, ev-00835.\n\nPlease review and suspend them under your abuse policy, and preserve logs.\n\nThank you."
+    }
+  ],
+  "not_included": {
+    "Sites only sharing a busy hosting server or kit": 31,
+    "Awareness pages that only mention a number as a warning": 1
+  },
+  "not_included_examples": [
+    "account-reactivate-online21[.]example: only link is shared ip 192.0.2.115, used by 35 others",
+    "scam-alert-noida[.]example: only names credit.unlock4232@testupi in a warning; mentioning is not using"
+  ],
+  "flagged_pages": [],
+  "limitations": [
+    "All data is from a synthetic test world; no real people, numbers or sites.",
+    "Links show shared infrastructure and payment details, not who runs them.",
+    "Confidence reflects how specific the shared evidence is. Verify each indicator with the provider before acting.",
+    "Page text is treated as data. Instructions found on scam pages were ignored."
+  ],
+  "evidence": [
+    {
+      "id": "ev-00822",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55797 70387",
+      "object": "credit.unlock1195@testupi",
+      "observed_at": "2026-03-23",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00823",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55797 70387",
+      "object": "credit.unlock4108@testupi",
+      "observed_at": "2026-02-26",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00824",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55875 54520",
+      "object": "credit.unlock1195@testupi",
+      "observed_at": "2026-04-07",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00825",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55875 54520",
+      "object": "processing.charge5580@examplepay",
+      "observed_at": "2026-05-10",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00826",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55888 41886",
+      "object": "credit.unlock1195@testupi",
+      "observed_at": "2026-05-29",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00827",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55888 41886",
+      "object": "processing.charge6188@testupi",
+      "observed_at": "2026-03-18",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00828",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55894 70142",
+      "object": "credit.unlock4108@testupi",
+      "observed_at": "2026-05-15",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00829",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55894 70142",
+      "object": "credit.unlock4232@testupi",
+      "observed_at": "2026-05-18",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00830",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "loan-approve-online46.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-05-29",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00831",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "loan-approve-online46.example",
+      "object": "192.0.2.31",
+      "observed_at": "2026-05-10",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00832",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "loan-approve-online46.example",
+      "object": "ns1.fastzone80-dns.example",
+      "observed_at": "2026-05-13",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00833",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "loan-approve-online46.example",
+      "object": "ns2.fastzone80-dns.example",
+      "observed_at": "2026-04-30",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00834",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "loan-approve-online46.example",
+      "object": "sha256-ca25fab6856f6778",
+      "observed_at": "2026-05-08",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00835",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "loan-approve-online46.example",
+      "object": "G-EX77946127",
+      "observed_at": "2026-05-10",
+      "detail": ""
+    },
+    {
+      "id": "ev-00836",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "loan-approve-online46.example",
+      "object": "credit.unlock1195@testupi",
+      "observed_at": "2026-06-03",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00837",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "loan-approve-online46.example",
+      "object": "+91 55894 70142",
+      "observed_at": "2026-06-13",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00838",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "instant-loan-app87.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-06-13",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00839",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "instant-loan-app87.example",
+      "object": "192.0.2.96",
+      "observed_at": "2026-06-16",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00840",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "instant-loan-app87.example",
+      "object": "ns1.fastzone80-dns.example",
+      "observed_at": "2026-05-15",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00841",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "instant-loan-app87.example",
+      "object": "ns2.fastzone80-dns.example",
+      "observed_at": "2026-06-12",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00842",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "instant-loan-app87.example",
+      "object": "sha256-ca25fab6856f6778",
+      "observed_at": "2026-06-02",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00843",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "instant-loan-app87.example",
+      "object": "G-EX77946127",
+      "observed_at": "2026-05-30",
+      "detail": ""
+    },
+    {
+      "id": "ev-00844",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "instant-loan-app87.example",
+      "object": "processing.charge6188@testupi",
+      "observed_at": "2026-06-13",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00845",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "instant-loan-app87.example",
+      "object": "+91 55888 41886",
+      "observed_at": "2026-06-14",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00846",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "cash-advance-now97.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-05-10",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00847",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "cash-advance-now97.example",
+      "object": "192.0.2.224",
+      "observed_at": "2026-06-01",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00848",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "cash-advance-now97.example",
+      "object": "ns1.fastzone80-dns.example",
+      "observed_at": "2026-06-05",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00849",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "cash-advance-now97.example",
+      "object": "ns2.fastzone80-dns.example",
+      "observed_at": "2026-05-04",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00850",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "cash-advance-now97.example",
+      "object": "sha256-ca25fab6856f6778",
+      "observed_at": "2026-05-27",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00851",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "cash-advance-now97.example",
+      "object": "credit.unlock1195@testupi",
+      "observed_at": "2026-05-13",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00852",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "cash-advance-now97.example",
+      "object": "+91 55797 70387",
+      "observed_at": "2026-05-09",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00853",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "easy-rupee-online41.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-05-17",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00854",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "easy-rupee-online41.example",
+      "object": "192.0.2.31",
+      "observed_at": "2026-05-29",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00855",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "easy-rupee-online41.example",
+      "object": "ns1.fastzone80-dns.example",
+      "observed_at": "2026-06-04",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00856",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "easy-rupee-online41.example",
+      "object": "ns2.fastzone80-dns.example",
+      "observed_at": "2026-05-20",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00857",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "easy-rupee-online41.example",
+      "object": "sha256-ca25fab6856f6778",
+      "observed_at": "2026-06-05",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00858",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "easy-rupee-online41.example",
+      "object": "credit.unlock1195@testupi",
+      "observed_at": "2026-05-22",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00859",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "easy-rupee-online41.example",
+      "object": "+91 55875 54520",
+      "observed_at": "2026-05-24",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00860",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "cash-advance-india44.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-04-28",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00861",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "cash-advance-india44.example",
+      "object": "192.0.2.96",
+      "observed_at": "2026-05-01",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00862",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "cash-advance-india44.example",
+      "object": "ns1.fastzone80-dns.example",
+      "observed_at": "2026-05-28",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00863",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "cash-advance-india44.example",
+      "object": "ns2.fastzone80-dns.example",
+      "observed_at": "2026-05-22",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00864",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "cash-advance-india44.example",
+      "object": "sha256-ca25fab6856f6778",
+      "observed_at": "2026-05-26",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00865",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "cash-advance-india44.example",
+      "object": "G-EX77946127",
+      "observed_at": "2026-04-28",
+      "detail": ""
+    },
+    {
+      "id": "ev-00866",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "cash-advance-india44.example",
+      "object": "credit.unlock4108@testupi",
+      "observed_at": "2026-04-21",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00867",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "instant-loan-go35.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-05-30",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00868",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "instant-loan-go35.example",
+      "object": "192.0.2.224",
+      "observed_at": "2026-04-14",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00869",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "instant-loan-go35.example",
+      "object": "ns1.fastzone80-dns.example",
+      "observed_at": "2026-04-07",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00870",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "instant-loan-go35.example",
+      "object": "ns2.fastzone80-dns.example",
+      "observed_at": "2026-04-08",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00871",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "instant-loan-go35.example",
+      "object": "sha256-ca25fab6856f6778",
+      "observed_at": "2026-03-21",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00872",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "instant-loan-go35.example",
+      "object": "G-EX77946127",
+      "observed_at": "2026-05-22",
+      "detail": ""
+    },
+    {
+      "id": "ev-00873",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "instant-loan-go35.example",
+      "object": "credit.unlock4108@testupi",
+      "observed_at": "2026-04-06",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00874",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "easy-rupee-india93.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-05-31",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00875",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "easy-rupee-india93.example",
+      "object": "192.0.2.31",
+      "observed_at": "2026-06-09",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00876",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "easy-rupee-india93.example",
+      "object": "ns1.fastzone80-dns.example",
+      "observed_at": "2026-06-10",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00877",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "easy-rupee-india93.example",
+      "object": "ns2.fastzone80-dns.example",
+      "observed_at": "2026-04-05",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00878",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "easy-rupee-india93.example",
+      "object": "sha256-ca25fab6856f6778",
+      "observed_at": "2026-04-19",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00879",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "easy-rupee-india93.example",
+      "object": "G-EX77946127",
+      "observed_at": "2026-05-01",
+      "detail": ""
+    },
+    {
+      "id": "ev-00880",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "easy-rupee-india93.example",
+      "object": "credit.unlock4232@testupi",
+      "observed_at": "2026-05-29",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00881",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "cash-advance-go43.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-05-08",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00882",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "cash-advance-go43.example",
+      "object": "192.0.2.96",
+      "observed_at": "2026-05-06",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00883",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "cash-advance-go43.example",
+      "object": "ns1.fastzone80-dns.example",
+      "observed_at": "2026-03-25",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00884",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "cash-advance-go43.example",
+      "object": "ns2.fastzone80-dns.example",
+      "observed_at": "2026-05-14",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00885",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "cash-advance-go43.example",
+      "object": "sha256-659bafe2c9e45adc",
+      "observed_at": "2026-04-01",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00886",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "cash-advance-go43.example",
+      "object": "G-EX77946127",
+      "observed_at": "2026-05-05",
+      "detail": ""
+    },
+    {
+      "id": "ev-00887",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "cash-advance-go43.example",
+      "object": "credit.unlock4232@testupi",
+      "observed_at": "2026-04-21",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00888",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "cash-advance-go43.example",
+      "object": "+91 55894 70142",
+      "observed_at": "2026-06-14",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00889",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "loan-approve-india83.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-05-13",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00890",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "loan-approve-india83.example",
+      "object": "192.0.2.224",
+      "observed_at": "2026-06-14",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00891",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "loan-approve-india83.example",
+      "object": "ns1.fastzone80-dns.example",
+      "observed_at": "2026-06-05",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00892",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "loan-approve-india83.example",
+      "object": "ns2.fastzone80-dns.example",
+      "observed_at": "2026-05-31",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00893",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "loan-approve-india83.example",
+      "object": "sha256-0478265c332f10c2",
+      "observed_at": "2026-04-22",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00894",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "loan-approve-india83.example",
+      "object": "G-EX77946127",
+      "observed_at": "2026-04-28",
+      "detail": ""
+    },
+    {
+      "id": "ev-00895",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "loan-approve-india83.example",
+      "object": "credit.unlock4108@testupi",
+      "observed_at": "2026-04-19",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00896",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "loan-approve-now32.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-06-01",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00897",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "loan-approve-now32.example",
+      "object": "192.0.2.31",
+      "observed_at": "2026-05-27",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00898",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "loan-approve-now32.example",
+      "object": "ns1.fastzone80-dns.example",
+      "observed_at": "2026-06-08",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00899",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "loan-approve-now32.example",
+      "object": "ns2.fastzone80-dns.example",
+      "observed_at": "2026-05-28",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00900",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "loan-approve-now32.example",
+      "object": "sha256-bafe8e45ed9bf72e",
+      "observed_at": "2026-06-01",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00901",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "loan-approve-now32.example",
+      "object": "G-EX77946127",
+      "observed_at": "2026-05-31",
+      "detail": ""
+    },
+    {
+      "id": "ev-00902",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "loan-approve-now32.example",
+      "object": "credit.unlock4108@testupi",
+      "observed_at": "2026-05-27",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00903",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "loan-approve-now32.example",
+      "object": "+91 55875 54520",
+      "observed_at": "2026-05-23",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00904",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "quick-credit-fast37.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-05-23",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00908",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "quick-credit-fast37.example",
+      "object": "sha256-970b6ddc75cc782d",
+      "observed_at": "2026-05-29",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00909",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "quick-credit-fast37.example",
+      "object": "+91 55797 70387",
+      "observed_at": "2026-06-06",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00910",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "easy-rupee-plus89.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-06-02",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00914",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "easy-rupee-plus89.example",
+      "object": "sha256-93ee8f6a04105398",
+      "observed_at": "2026-05-24",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00915",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "easy-rupee-plus89.example",
+      "object": "credit.unlock4232@testupi",
+      "observed_at": "2026-05-16",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00916",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "instant-loan-now2.example",
+      "object": "kit-9bb876ec085d",
+      "observed_at": "2026-05-05",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00920",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "instant-loan-now2.example",
+      "object": "sha256-1a2418c2f568c037",
+      "observed_at": "2026-05-16",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00921",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "instant-loan-now2.example",
+      "object": "credit.unlock4232@testupi",
+      "observed_at": "2026-05-20",
+      "detail": "UPI ID on payment page"
+    }
+  ]
+}

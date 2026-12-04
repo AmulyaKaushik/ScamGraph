@@ -1,0 +1,1297 @@
+{
+  "case_id": "SG-K5-202603",
+  "generated_on": "2026-12-04",
+  "title": "Courier held at customs: coordinated scam infrastructure",
+  "assessment": "Likely coordinated operation (infrastructure evidence; not a finding of guilt)",
+  "summary": "Between 04 Mar 2026 and 07 May 2026, an operation ran 12 look-alike websites for a \"Courier held at customs\" scam. Victims were asked to pay into 7 UPI IDs and were contacted from 3 phone numbers. 9 victim reports tie these numbers to these accounts. The websites are linked to each other through shared TLS certificates, the same UPI collection accounts and victim reports linking phones to UPI IDs, so they are very likely run by one operation. Shared hosting used by unrelated sites was deliberately left out.",
+  "key_facts": {
+    "Scam type": "Courier held at customs",
+    "Active": "04 Mar 2026 to 07 May 2026",
+    "Scam websites": "12",
+    "UPI collection accounts": "7",
+    "Phone numbers": "3",
+    "Victim reports": "9",
+    "Indicators in this case": "34"
+  },
+  "top_actions": [
+    "Ask the payment providers (demobank, examplepay, testupi) to place a debit freeze on the 7 UPI IDs and preserve their records.",
+    "Request suspension of the 12 scam websites (draft emails included).",
+    "Report the 3 phone numbers used to contact victims for verification and blocking."
+  ],
+  "indicators": [
+    {
+      "type": "upi",
+      "value": "parcel.release1532@demobank",
+      "value_defanged": "parcel.release1532@demobank",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00625",
+        "ev-00657",
+        "ev-00664",
+        "ev-00712"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "parcel.release3006@examplepay",
+      "value_defanged": "parcel.release3006@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00619",
+        "ev-00622",
+        "ev-00641"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "parcel.release6329@testupi",
+      "value_defanged": "parcel.release6329@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00626",
+        "ev-00634",
+        "ev-00678",
+        "ev-00686"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "parcel.release6567@demobank",
+      "value_defanged": "parcel.release6567@demobank",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00623",
+        "ev-00627",
+        "ev-00649"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "parcel.release6919@testupi",
+      "value_defanged": "parcel.release6919@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00620",
+        "ev-00700"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "parcel.release7181@testupi",
+      "value_defanged": "parcel.release7181@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00624",
+        "ev-00671"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "redeliver.fee2803@demobank",
+      "value_defanged": "redeliver.fee2803@demobank",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00621"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55215 27368",
+      "value_defanged": "+91 55215 27368",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00619",
+        "ev-00620",
+        "ev-00621",
+        "ev-00642"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55812 17686",
+      "value_defanged": "+91 55812 17686",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00622",
+        "ev-00623",
+        "ev-00624",
+        "ev-00706"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55964 30892",
+      "value_defanged": "+91 55964 30892",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00625",
+        "ev-00626",
+        "ev-00627",
+        "ev-00650"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "courier-redeliver-desk66.example",
+      "value_defanged": "courier-redeliver-desk66[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-09",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00705",
+        "ev-00706"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "courier-redeliver-service70.example",
+      "value_defanged": "courier-redeliver-service70[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-04",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00699",
+        "ev-00700"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "customs-clear-help71.example",
+      "value_defanged": "customs-clear-help71[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-12",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00636",
+        "ev-00637",
+        "ev-00638",
+        "ev-00639"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "customs-clear-now90.example",
+      "value_defanged": "customs-clear-now90[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-06",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00673",
+        "ev-00674",
+        "ev-00675",
+        "ev-00676"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "parcel-hold-india49.example",
+      "value_defanged": "parcel-hold-india49[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-11",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00688",
+        "ev-00689",
+        "ev-00690",
+        "ev-00691"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "parcel-hold-india52.example",
+      "value_defanged": "parcel-hold-india52[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-28",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00644",
+        "ev-00645",
+        "ev-00646",
+        "ev-00647"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "parcel-hold-now46.example",
+      "value_defanged": "parcel-hold-now46[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-11",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00660",
+        "ev-00661",
+        "ev-00662",
+        "ev-00663"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "parcel-track-fast6.example",
+      "value_defanged": "parcel-track-fast6[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-06",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00629",
+        "ev-00630",
+        "ev-00631",
+        "ev-00632"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "parcel-track-fast85.example",
+      "value_defanged": "parcel-track-fast85[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-08",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00666",
+        "ev-00667",
+        "ev-00668",
+        "ev-00669"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "parcel-track-status69.example",
+      "value_defanged": "parcel-track-status69[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-27",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00711",
+        "ev-00712"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "shipment-release-service7.example",
+      "value_defanged": "shipment-release-service7[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-16",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00652",
+        "ev-00653",
+        "ev-00654",
+        "ev-00655"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "shipment-release-status62.example",
+      "value_defanged": "shipment-release-status62[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-08",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00681",
+        "ev-00682",
+        "ev-00683",
+        "ev-00684"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "192.0.2.90",
+      "value_defanged": "192.0.2.90",
+      "role": "Hosting server",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00644",
+        "ev-00666",
+        "ev-00688"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "203.0.113.185",
+      "value_defanged": "203.0.113.185",
+      "role": "Hosting server",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00629",
+        "ev-00652",
+        "ev-00673"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "203.0.113.51",
+      "value_defanged": "203.0.113.51",
+      "role": "Hosting server",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00636",
+        "ev-00660",
+        "ev-00681"
+      ]
+    },
+    {
+      "type": "nameserver",
+      "value": "ns1.fastzone11-dns.example",
+      "value_defanged": "ns1[.]fastzone11-dns[.]example",
+      "role": "DNS provider",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00630",
+        "ev-00637",
+        "ev-00645",
+        "ev-00653"
+      ]
+    },
+    {
+      "type": "nameserver",
+      "value": "ns2.fastzone11-dns.example",
+      "value_defanged": "ns2[.]fastzone11-dns[.]example",
+      "role": "DNS provider",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00631",
+        "ev-00638",
+        "ev-00646",
+        "ev-00654"
+      ]
+    },
+    {
+      "type": "analytics",
+      "value": "G-EX28574987",
+      "value_defanged": "G-EX28574987",
+      "role": "Tracking ID (shared by the operator's sites)",
+      "first_seen": "2026-03-02",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00633",
+        "ev-00640",
+        "ev-00648",
+        "ev-00656"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-1ccda1086e7b669e",
+      "value_defanged": "sha256-1ccda1086e7b669e",
+      "role": "TLS certificate",
+      "first_seen": "2026-03-04",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00699"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-5f4d38663c6e6a3d",
+      "value_defanged": "sha256-5f4d38663c6e6a3d",
+      "role": "TLS certificate",
+      "first_seen": "2026-04-11",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00663"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-6f03be771ac3c890",
+      "value_defanged": "sha256-6f03be771ac3c890",
+      "role": "TLS certificate",
+      "first_seen": "2026-03-27",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00711"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-7a3d7fbc4105ff52",
+      "value_defanged": "sha256-7a3d7fbc4105ff52",
+      "role": "TLS certificate",
+      "first_seen": "2026-03-06",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00632",
+        "ev-00639",
+        "ev-00647",
+        "ev-00655"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-80ae414a19fb2a75",
+      "value_defanged": "sha256-80ae414a19fb2a75",
+      "role": "TLS certificate",
+      "first_seen": "2026-03-09",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00705"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-df5543cacd78ca9e",
+      "value_defanged": "sha256-df5543cacd78ca9e",
+      "role": "TLS certificate",
+      "first_seen": "2026-04-08",
+      "last_seen": "2026-05-07",
+      "evidence_ids": [
+        "ev-00669",
+        "ev-00676",
+        "ev-00684",
+        "ev-00691"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-03-04",
+      "event": "First scam website seen: courier-redeliver-service70[.]example",
+      "evidence_ids": []
+    },
+    {
+      "date": "2026-03-05",
+      "event": "3 victim report(s) linking a phone to a UPI ID (Mar 2026)",
+      "evidence_ids": [
+        "ev-00624",
+        "ev-00625",
+        "ev-00621"
+      ]
+    },
+    {
+      "date": "2026-03-13",
+      "event": "3 payment page(s) captured collecting to UPI IDs (Mar 2026)",
+      "evidence_ids": [
+        "ev-00700",
+        "ev-00657",
+        "ev-00634"
+      ]
+    },
+    {
+      "date": "2026-04-16",
+      "event": "3 victim report(s) linking a phone to a UPI ID (Apr 2026)",
+      "evidence_ids": [
+        "ev-00623",
+        "ev-00622",
+        "ev-00620"
+      ]
+    },
+    {
+      "date": "2026-04-17",
+      "event": "5 payment page(s) captured collecting to UPI IDs (Apr 2026)",
+      "evidence_ids": [
+        "ev-00678",
+        "ev-00712",
+        "ev-00686",
+        "ev-00641",
+        "ev-00671"
+      ]
+    },
+    {
+      "date": "2026-05-02",
+      "event": "3 victim report(s) linking a phone to a UPI ID (May 2026)",
+      "evidence_ids": [
+        "ev-00619",
+        "ev-00626",
+        "ev-00627"
+      ]
+    },
+    {
+      "date": "2026-05-02",
+      "event": "3 payment page(s) captured collecting to UPI IDs (May 2026)",
+      "evidence_ids": [
+        "ev-00649",
+        "ev-00693",
+        "ev-00664"
+      ]
+    },
+    {
+      "date": "2026-05-07",
+      "event": "Last activity seen: courier-redeliver-service70[.]example",
+      "evidence_ids": []
+    }
+  ],
+  "actions": [
+    {
+      "party": "Cyber police / 1930 helpline",
+      "action": "Ask the payment providers (demobank, examplepay, testupi) to place a debit freeze on the 7 UPI IDs and preserve their records.",
+      "indicators": [
+        "parcel.release1532@demobank",
+        "parcel.release3006@examplepay",
+        "parcel.release6329@testupi",
+        "parcel.release6567@demobank",
+        "parcel.release6919@testupi",
+        "parcel.release7181@testupi",
+        "redeliver.fee2803@demobank"
+      ],
+      "priority": 1
+    },
+    {
+      "party": "Domain registrars and hosting providers",
+      "action": "Request suspension of the 12 scam websites (draft emails included).",
+      "indicators": [
+        "courier-redeliver-desk66.example",
+        "courier-redeliver-service70.example",
+        "customs-clear-help71.example",
+        "customs-clear-now90.example",
+        "parcel-hold-india49.example",
+        "parcel-hold-india52.example",
+        "parcel-hold-now46.example",
+        "parcel-track-fast6.example",
+        "parcel-track-fast85.example",
+        "parcel-track-status69.example",
+        "shipment-release-service7.example",
+        "shipment-release-status62.example"
+      ],
+      "priority": 2
+    },
+    {
+      "party": "Telecom operators (via Chakshu / Sanchar Saathi)",
+      "action": "Report the 3 phone numbers used to contact victims for verification and blocking.",
+      "indicators": [
+        "+91 55215 27368",
+        "+91 55812 17686",
+        "+91 55964 30892"
+      ],
+      "priority": 3
+    },
+    {
+      "party": "DNS provider",
+      "action": "Ask the DNS provider to stop serving the operator's zones.",
+      "indicators": [
+        "ns1.fastzone11-dns.example",
+        "ns2.fastzone11-dns.example"
+      ],
+      "priority": 4
+    },
+    {
+      "party": "Public awareness teams",
+      "action": "Warn the public about \"Courier held at customs\" messages, using defanged examples from this file.",
+      "indicators": [
+        "courier-redeliver-desk66.example",
+        "courier-redeliver-service70.example",
+        "customs-clear-help71.example"
+      ],
+      "priority": 5
+    }
+  ],
+  "takedown_drafts": [
+    {
+      "to": "abuse@demobank.example",
+      "subject": "[Courier held at customs] Request to freeze and review 3 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Courier held at customs\" scam:\n\n  - parcel.release1532@demobank\n  - parcel.release6567@demobank\n  - redeliver.fee2803@demobank\n\nEvidence references: ev-00621, ev-00623, ev-00625, ev-00627, ev-00649, ev-00657.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@examplepay.example",
+      "subject": "[Courier held at customs] Request to freeze and review 1 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Courier held at customs\" scam:\n\n  - parcel.release3006@examplepay\n\nEvidence references: ev-00619, ev-00622, ev-00641.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@testupi.example",
+      "subject": "[Courier held at customs] Request to freeze and review 3 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Courier held at customs\" scam:\n\n  - parcel.release6329@testupi\n  - parcel.release6919@testupi\n  - parcel.release7181@testupi\n\nEvidence references: ev-00620, ev-00624, ev-00626, ev-00634, ev-00671, ev-00678.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@fastzone11-dns.example",
+      "subject": "[Courier held at customs] 12 phishing domains on your service",
+      "body": "Hello,\n\nThe domains below impersonate official services and collect payments from victims. They share a tracking ID, certificates and payment accounts, which indicates a single operation:\n\n  - courier-redeliver-desk66[.]example\n  - courier-redeliver-service70[.]example\n  - customs-clear-help71[.]example\n  - customs-clear-now90[.]example\n  - parcel-hold-india49[.]example\n  - parcel-hold-india52[.]example\n  - parcel-hold-now46[.]example\n  - parcel-track-fast6[.]example\n  - parcel-track-fast85[.]example\n  - parcel-track-status69[.]example\n  - shipment-release-service7[.]example\n  - shipment-release-status62[.]example\n\nEvidence references: ev-00629, ev-00630, ev-00631, ev-00632, ev-00633, ev-00634.\n\nPlease review and suspend them under your abuse policy, and preserve logs.\n\nThank you."
+    }
+  ],
+  "not_included": {
+    "Sites only sharing a busy hosting server or kit": 77,
+    "Awareness pages that only mention a number as a warning": 3
+  },
+  "not_included_examples": [
+    "account-reactivate-online21[.]example: only link is shared ip 192.0.2.115, used by 35 others",
+    "cyber-safety-hub[.]example: only names +91 55812 17686 in a warning; mentioning is not using"
+  ],
+  "flagged_pages": [],
+  "limitations": [
+    "All data is from a synthetic test world; no real people, numbers or sites.",
+    "Links show shared infrastructure and payment details, not who runs them.",
+    "Confidence reflects how specific the shared evidence is. Verify each indicator with the provider before acting.",
+    "Page text is treated as data. Instructions found on scam pages were ignored."
+  ],
+  "evidence": [
+    {
+      "id": "ev-00619",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55215 27368",
+      "object": "parcel.release3006@examplepay",
+      "observed_at": "2026-05-02",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00620",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55215 27368",
+      "object": "parcel.release6919@testupi",
+      "observed_at": "2026-04-27",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00621",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55215 27368",
+      "object": "redeliver.fee2803@demobank",
+      "observed_at": "2026-03-25",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00622",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55812 17686",
+      "object": "parcel.release3006@examplepay",
+      "observed_at": "2026-04-19",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00623",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55812 17686",
+      "object": "parcel.release6567@demobank",
+      "observed_at": "2026-04-16",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00624",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55812 17686",
+      "object": "parcel.release7181@testupi",
+      "observed_at": "2026-03-05",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00625",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55964 30892",
+      "object": "parcel.release1532@demobank",
+      "observed_at": "2026-03-18",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00626",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55964 30892",
+      "object": "parcel.release6329@testupi",
+      "observed_at": "2026-05-02",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00627",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55964 30892",
+      "object": "parcel.release6567@demobank",
+      "observed_at": "2026-05-03",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00629",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "parcel-track-fast6.example",
+      "object": "203.0.113.185",
+      "observed_at": "2026-03-06",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00630",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parcel-track-fast6.example",
+      "object": "ns1.fastzone11-dns.example",
+      "observed_at": "2026-04-20",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00631",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parcel-track-fast6.example",
+      "object": "ns2.fastzone11-dns.example",
+      "observed_at": "2026-04-30",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00632",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "parcel-track-fast6.example",
+      "object": "sha256-7a3d7fbc4105ff52",
+      "observed_at": "2026-04-23",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00633",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "parcel-track-fast6.example",
+      "object": "G-EX28574987",
+      "observed_at": "2026-03-21",
+      "detail": ""
+    },
+    {
+      "id": "ev-00634",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "parcel-track-fast6.example",
+      "object": "parcel.release6329@testupi",
+      "observed_at": "2026-03-27",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00636",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "customs-clear-help71.example",
+      "object": "203.0.113.51",
+      "observed_at": "2026-04-14",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00637",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "customs-clear-help71.example",
+      "object": "ns1.fastzone11-dns.example",
+      "observed_at": "2026-04-26",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00638",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "customs-clear-help71.example",
+      "object": "ns2.fastzone11-dns.example",
+      "observed_at": "2026-04-26",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00639",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "customs-clear-help71.example",
+      "object": "sha256-7a3d7fbc4105ff52",
+      "observed_at": "2026-04-26",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00640",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "customs-clear-help71.example",
+      "object": "G-EX28574987",
+      "observed_at": "2026-04-27",
+      "detail": ""
+    },
+    {
+      "id": "ev-00641",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "customs-clear-help71.example",
+      "object": "parcel.release3006@examplepay",
+      "observed_at": "2026-04-26",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00642",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "customs-clear-help71.example",
+      "object": "+91 55215 27368",
+      "observed_at": "2026-04-27",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00644",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "parcel-hold-india52.example",
+      "object": "192.0.2.90",
+      "observed_at": "2026-03-28",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00645",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parcel-hold-india52.example",
+      "object": "ns1.fastzone11-dns.example",
+      "observed_at": "2026-04-02",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00646",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parcel-hold-india52.example",
+      "object": "ns2.fastzone11-dns.example",
+      "observed_at": "2026-05-05",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00647",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "parcel-hold-india52.example",
+      "object": "sha256-7a3d7fbc4105ff52",
+      "observed_at": "2026-05-07",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00648",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "parcel-hold-india52.example",
+      "object": "G-EX28574987",
+      "observed_at": "2026-04-29",
+      "detail": ""
+    },
+    {
+      "id": "ev-00649",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "parcel-hold-india52.example",
+      "object": "parcel.release6567@demobank",
+      "observed_at": "2026-05-02",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00650",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "parcel-hold-india52.example",
+      "object": "+91 55964 30892",
+      "observed_at": "2026-04-26",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00652",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "shipment-release-service7.example",
+      "object": "203.0.113.185",
+      "observed_at": "2026-05-04",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00653",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "shipment-release-service7.example",
+      "object": "ns1.fastzone11-dns.example",
+      "observed_at": "2026-04-24",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00654",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "shipment-release-service7.example",
+      "object": "ns2.fastzone11-dns.example",
+      "observed_at": "2026-04-23",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00655",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "shipment-release-service7.example",
+      "object": "sha256-7a3d7fbc4105ff52",
+      "observed_at": "2026-04-27",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00656",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "shipment-release-service7.example",
+      "object": "G-EX28574987",
+      "observed_at": "2026-04-13",
+      "detail": ""
+    },
+    {
+      "id": "ev-00657",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "shipment-release-service7.example",
+      "object": "parcel.release1532@demobank",
+      "observed_at": "2026-03-23",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00658",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "shipment-release-service7.example",
+      "object": "+91 55964 30892",
+      "observed_at": "2026-04-27",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00660",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "parcel-hold-now46.example",
+      "object": "203.0.113.51",
+      "observed_at": "2026-04-27",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00661",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parcel-hold-now46.example",
+      "object": "ns1.fastzone11-dns.example",
+      "observed_at": "2026-04-22",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00662",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parcel-hold-now46.example",
+      "object": "ns2.fastzone11-dns.example",
+      "observed_at": "2026-05-03",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00663",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "parcel-hold-now46.example",
+      "object": "sha256-5f4d38663c6e6a3d",
+      "observed_at": "2026-04-12",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00664",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "parcel-hold-now46.example",
+      "object": "parcel.release1532@demobank",
+      "observed_at": "2026-05-07",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00666",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "parcel-track-fast85.example",
+      "object": "192.0.2.90",
+      "observed_at": "2026-04-08",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00667",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parcel-track-fast85.example",
+      "object": "ns1.fastzone11-dns.example",
+      "observed_at": "2026-04-24",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00668",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parcel-track-fast85.example",
+      "object": "ns2.fastzone11-dns.example",
+      "observed_at": "2026-05-01",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00669",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "parcel-track-fast85.example",
+      "object": "sha256-df5543cacd78ca9e",
+      "observed_at": "2026-05-03",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00670",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "parcel-track-fast85.example",
+      "object": "G-EX28574987",
+      "observed_at": "2026-04-21",
+      "detail": ""
+    },
+    {
+      "id": "ev-00671",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "parcel-track-fast85.example",
+      "object": "parcel.release7181@testupi",
+      "observed_at": "2026-04-27",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00673",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "customs-clear-now90.example",
+      "object": "203.0.113.185",
+      "observed_at": "2026-04-19",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00674",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "customs-clear-now90.example",
+      "object": "ns1.fastzone11-dns.example",
+      "observed_at": "2026-04-18",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00675",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "customs-clear-now90.example",
+      "object": "ns2.fastzone11-dns.example",
+      "observed_at": "2026-04-19",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00676",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "customs-clear-now90.example",
+      "object": "sha256-df5543cacd78ca9e",
+      "observed_at": "2026-04-24",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00677",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "customs-clear-now90.example",
+      "object": "G-EX28574987",
+      "observed_at": "2026-04-14",
+      "detail": ""
+    },
+    {
+      "id": "ev-00678",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "customs-clear-now90.example",
+      "object": "parcel.release6329@testupi",
+      "observed_at": "2026-04-17",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00679",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "customs-clear-now90.example",
+      "object": "+91 55964 30892",
+      "observed_at": "2026-04-26",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00681",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "shipment-release-status62.example",
+      "object": "203.0.113.51",
+      "observed_at": "2026-04-21",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00682",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "shipment-release-status62.example",
+      "object": "ns1.fastzone11-dns.example",
+      "observed_at": "2026-04-29",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00683",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "shipment-release-status62.example",
+      "object": "ns2.fastzone11-dns.example",
+      "observed_at": "2026-05-01",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00684",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "shipment-release-status62.example",
+      "object": "sha256-df5543cacd78ca9e",
+      "observed_at": "2026-04-25",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00685",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "shipment-release-status62.example",
+      "object": "G-EX28574987",
+      "observed_at": "2026-05-05",
+      "detail": ""
+    },
+    {
+      "id": "ev-00686",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "shipment-release-status62.example",
+      "object": "parcel.release6329@testupi",
+      "observed_at": "2026-04-21",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00688",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "parcel-hold-india49.example",
+      "object": "192.0.2.90",
+      "observed_at": "2026-03-23",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00689",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parcel-hold-india49.example",
+      "object": "ns1.fastzone11-dns.example",
+      "observed_at": "2026-03-28",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00690",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parcel-hold-india49.example",
+      "object": "ns2.fastzone11-dns.example",
+      "observed_at": "2026-04-28",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00691",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "parcel-hold-india49.example",
+      "object": "sha256-df5543cacd78ca9e",
+      "observed_at": "2026-03-29",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00692",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "parcel-hold-india49.example",
+      "object": "G-EX28574987",
+      "observed_at": "2026-03-20",
+      "detail": ""
+    },
+    {
+      "id": "ev-00693",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "parcel-hold-india49.example",
+      "object": "parcel.release6329@testupi",
+      "observed_at": "2026-05-03",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00694",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "parcel-hold-india49.example",
+      "object": "+91 55215 27368",
+      "observed_at": "2026-04-30",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00699",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "courier-redeliver-service70.example",
+      "object": "sha256-1ccda1086e7b669e",
+      "observed_at": "2026-03-26",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00700",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "courier-redeliver-service70.example",
+      "object": "parcel.release6919@testupi",
+      "observed_at": "2026-03-13",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00705",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "courier-redeliver-desk66.example",
+      "object": "sha256-80ae414a19fb2a75",
+      "observed_at": "2026-04-11",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00706",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "courier-redeliver-desk66.example",
+      "object": "+91 55812 17686",
+      "observed_at": "2026-04-10",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00711",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "parcel-track-status69.example",
+      "object": "sha256-6f03be771ac3c890",
+      "observed_at": "2026-04-29",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00712",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "parcel-track-status69.example",
+      "object": "parcel.release1532@demobank",
+      "observed_at": "2026-04-19",
+      "detail": "UPI ID on payment page"
+    }
+  ]
+}

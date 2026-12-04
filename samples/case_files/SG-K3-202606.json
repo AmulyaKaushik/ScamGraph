@@ -1,0 +1,1465 @@
+{
+  "case_id": "SG-K3-202606",
+  "generated_on": "2026-12-04",
+  "title": "Fake e-challan payment: coordinated scam infrastructure",
+  "assessment": "Likely coordinated operation (infrastructure evidence; not a finding of guilt)",
+  "summary": "Between 27 Jun 2026 and 08 Oct 2026, an operation ran 14 look-alike websites for a \"Fake e-challan payment\" scam. Victims were asked to pay into 5 UPI IDs and were contacted from 4 phone numbers. 8 victim reports tie these numbers to these accounts. The websites are linked to each other through shared TLS certificates, the same UPI collection accounts and the same contact numbers, so they are very likely run by one operation. Shared hosting used by unrelated sites was deliberately left out.",
+  "key_facts": {
+    "Scam type": "Fake e-challan payment",
+    "Active": "27 Jun 2026 to 08 Oct 2026",
+    "Scam websites": "14",
+    "UPI collection accounts": "5",
+    "Phone numbers": "4",
+    "Victim reports": "8",
+    "Indicators in this case": "38"
+  },
+  "top_actions": [
+    "Ask the payment providers (demobank, examplepay, testupi) to place a debit freeze on the 5 UPI IDs and preserve their records.",
+    "Request suspension of the 14 scam websites (draft emails included).",
+    "Report the 4 phone numbers used to contact victims for verification and blocking."
+  ],
+  "indicators": [
+    {
+      "type": "upi",
+      "value": "challan.desk2468@examplepay",
+      "value_defanged": "challan.desk2468@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00408",
+        "ev-00420",
+        "ev-00479"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "fine.collect211@examplepay",
+      "value_defanged": "fine.collect211@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00406",
+        "ev-00409",
+        "ev-00448",
+        "ev-00486"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "fine.collect7739@demobank",
+      "value_defanged": "fine.collect7739@demobank",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00410",
+        "ev-00412",
+        "ev-00440",
+        "ev-00494"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "fine.collect9068@testupi",
+      "value_defanged": "fine.collect9068@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00411",
+        "ev-00427",
+        "ev-00434"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "penalty.pay6880@examplepay",
+      "value_defanged": "penalty.pay6880@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00407",
+        "ev-00413",
+        "ev-00455",
+        "ev-00463"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55354 64559",
+      "value_defanged": "+91 55354 64559",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00406",
+        "ev-00407",
+        "ev-00487",
+        "ev-00507"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55377 20208",
+      "value_defanged": "+91 55377 20208",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00408",
+        "ev-00409",
+        "ev-00441"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55685 58864",
+      "value_defanged": "+91 55685 58864",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00410",
+        "ev-00411",
+        "ev-00456",
+        "ev-00464"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55837 51934",
+      "value_defanged": "+91 55837 51934",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00412",
+        "ev-00413",
+        "ev-00421",
+        "ev-00472"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "challan-pay-online61.example",
+      "value_defanged": "challan-pay-online61[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-09-02",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00466",
+        "ev-00467",
+        "ev-00468",
+        "ev-00469"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "challan-pay-portal6.example",
+      "value_defanged": "challan-pay-portal6[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-07-26",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00423",
+        "ev-00424",
+        "ev-00425",
+        "ev-00426"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "challan-pay-portal71.example",
+      "value_defanged": "challan-pay-portal71[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-08-24",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00415",
+        "ev-00416",
+        "ev-00417",
+        "ev-00418"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "challan-pay-portal75.example",
+      "value_defanged": "challan-pay-portal75[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-09-10",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00443",
+        "ev-00444",
+        "ev-00445",
+        "ev-00446"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "challan-pay-portal93.example",
+      "value_defanged": "challan-pay-portal93[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00500",
+        "ev-00501"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "echallan-now14.example",
+      "value_defanged": "echallan-now14[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-07-18",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00429",
+        "ev-00430",
+        "ev-00431",
+        "ev-00432"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "echallan-online60.example",
+      "value_defanged": "echallan-online60[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-07-03",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00450",
+        "ev-00451",
+        "ev-00452",
+        "ev-00453"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "echallan-portal44.example",
+      "value_defanged": "echallan-portal44[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-09-11",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00506",
+        "ev-00507"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "fine-settle-clear23.example",
+      "value_defanged": "fine-settle-clear23[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-08-28",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00481",
+        "ev-00482",
+        "ev-00483",
+        "ev-00484"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "fine-settle-help23.example",
+      "value_defanged": "fine-settle-help23[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-09-06",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00489",
+        "ev-00490",
+        "ev-00491",
+        "ev-00492"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "rto-penalty-india26.example",
+      "value_defanged": "rto-penalty-india26[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-07-09",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00512",
+        "ev-00513"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "rto-penalty-online49.example",
+      "value_defanged": "rto-penalty-online49[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-08-11",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00458",
+        "ev-00459",
+        "ev-00460",
+        "ev-00461"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "traffic-fine-clear91.example",
+      "value_defanged": "traffic-fine-clear91[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-09-12",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00436",
+        "ev-00437",
+        "ev-00438",
+        "ev-00439"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "traffic-fine-now31.example",
+      "value_defanged": "traffic-fine-now31[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-09-10",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00474",
+        "ev-00475",
+        "ev-00476",
+        "ev-00477"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "192.0.2.229",
+      "value_defanged": "192.0.2.229",
+      "role": "Hosting server",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00429",
+        "ev-00450",
+        "ev-00474"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "192.0.2.251",
+      "value_defanged": "192.0.2.251",
+      "role": "Hosting server",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00423",
+        "ev-00443",
+        "ev-00466",
+        "ev-00489"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "198.51.100.28",
+      "value_defanged": "198.51.100.28",
+      "role": "Hosting server",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00415",
+        "ev-00436",
+        "ev-00458",
+        "ev-00481"
+      ]
+    },
+    {
+      "type": "nameserver",
+      "value": "ns1.fastzone39-dns.example",
+      "value_defanged": "ns1[.]fastzone39-dns[.]example",
+      "role": "DNS provider",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00416",
+        "ev-00424",
+        "ev-00430",
+        "ev-00437"
+      ]
+    },
+    {
+      "type": "nameserver",
+      "value": "ns2.fastzone39-dns.example",
+      "value_defanged": "ns2[.]fastzone39-dns[.]example",
+      "role": "DNS provider",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00417",
+        "ev-00425",
+        "ev-00431",
+        "ev-00438"
+      ]
+    },
+    {
+      "type": "analytics",
+      "value": "G-EX78293320",
+      "value_defanged": "G-EX78293320",
+      "role": "Tracking ID (shared by the operator's sites)",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00419",
+        "ev-00433",
+        "ev-00447",
+        "ev-00454"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-0c15a73f4a27ba52",
+      "value_defanged": "sha256-0c15a73f4a27ba52",
+      "role": "TLS certificate",
+      "first_seen": "2026-09-06",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00492"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-13a66d899731cf41",
+      "value_defanged": "sha256-13a66d899731cf41",
+      "role": "TLS certificate",
+      "first_seen": "2026-09-11",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00506"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-4c21d4798acaae87",
+      "value_defanged": "sha256-4c21d4798acaae87",
+      "role": "TLS certificate",
+      "first_seen": "2026-07-26",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00426",
+        "ev-00432"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-7ebf6740d07b0a0c",
+      "value_defanged": "sha256-7ebf6740d07b0a0c",
+      "role": "TLS certificate",
+      "first_seen": "2026-08-24",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00418"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-9cff82c5bcb5e18e",
+      "value_defanged": "sha256-9cff82c5bcb5e18e",
+      "role": "TLS certificate",
+      "first_seen": "2026-07-09",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00512"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-bc19850ce73e3430",
+      "value_defanged": "sha256-bc19850ce73e3430",
+      "role": "TLS certificate",
+      "first_seen": "2026-09-12",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00439",
+        "ev-00446"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-cbc3f75e2190a832",
+      "value_defanged": "sha256-cbc3f75e2190a832",
+      "role": "TLS certificate",
+      "first_seen": "2026-06-27",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00500"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-d5b6588e4179fdf1",
+      "value_defanged": "sha256-d5b6588e4179fdf1",
+      "role": "TLS certificate",
+      "first_seen": "2026-07-03",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00453",
+        "ev-00461",
+        "ev-00469",
+        "ev-00477"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-f0a64a5a10443b2b",
+      "value_defanged": "sha256-f0a64a5a10443b2b",
+      "role": "TLS certificate",
+      "first_seen": "2026-08-28",
+      "last_seen": "2026-10-08",
+      "evidence_ids": [
+        "ev-00484"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-06-27",
+      "event": "First scam website seen: challan-pay-portal93[.]example",
+      "evidence_ids": []
+    },
+    {
+      "date": "2026-07-02",
+      "event": "3 victim report(s) linking a phone to a UPI ID (Jul 2026)",
+      "evidence_ids": [
+        "ev-00409",
+        "ev-00411",
+        "ev-00406"
+      ]
+    },
+    {
+      "date": "2026-08-02",
+      "event": "3 victim report(s) linking a phone to a UPI ID (Aug 2026)",
+      "evidence_ids": [
+        "ev-00413",
+        "ev-00410",
+        "ev-00412"
+      ]
+    },
+    {
+      "date": "2026-08-12",
+      "event": "4 payment page(s) captured collecting to UPI IDs (Aug 2026)",
+      "evidence_ids": [
+        "ev-00427",
+        "ev-00434",
+        "ev-00455",
+        "ev-00463"
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "event": "1 victim report(s) linking a phone to a UPI ID (Sep 2026)",
+      "evidence_ids": [
+        "ev-00408"
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "event": "5 payment page(s) captured collecting to UPI IDs (Sep 2026)",
+      "evidence_ids": [
+        "ev-00420",
+        "ev-00471",
+        "ev-00486",
+        "ev-00440",
+        "ev-00494"
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "event": "2 payment page(s) captured collecting to UPI IDs (Oct 2026)",
+      "evidence_ids": [
+        "ev-00479",
+        "ev-00448"
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "event": "1 victim report(s) linking a phone to a UPI ID (Oct 2026)",
+      "evidence_ids": [
+        "ev-00407"
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "event": "Last activity seen: challan-pay-portal93[.]example",
+      "evidence_ids": []
+    }
+  ],
+  "actions": [
+    {
+      "party": "Cyber police / 1930 helpline",
+      "action": "Ask the payment providers (demobank, examplepay, testupi) to place a debit freeze on the 5 UPI IDs and preserve their records.",
+      "indicators": [
+        "challan.desk2468@examplepay",
+        "fine.collect211@examplepay",
+        "fine.collect7739@demobank",
+        "fine.collect9068@testupi",
+        "penalty.pay6880@examplepay"
+      ],
+      "priority": 1
+    },
+    {
+      "party": "Domain registrars and hosting providers",
+      "action": "Request suspension of the 14 scam websites (draft emails included).",
+      "indicators": [
+        "challan-pay-online61.example",
+        "challan-pay-portal6.example",
+        "challan-pay-portal71.example",
+        "challan-pay-portal75.example",
+        "challan-pay-portal93.example",
+        "echallan-now14.example",
+        "echallan-online60.example",
+        "echallan-portal44.example",
+        "fine-settle-clear23.example",
+        "fine-settle-help23.example",
+        "rto-penalty-india26.example",
+        "rto-penalty-online49.example",
+        "traffic-fine-clear91.example",
+        "traffic-fine-now31.example"
+      ],
+      "priority": 2
+    },
+    {
+      "party": "Telecom operators (via Chakshu / Sanchar Saathi)",
+      "action": "Report the 4 phone numbers used to contact victims for verification and blocking.",
+      "indicators": [
+        "+91 55354 64559",
+        "+91 55377 20208",
+        "+91 55685 58864",
+        "+91 55837 51934"
+      ],
+      "priority": 3
+    },
+    {
+      "party": "DNS provider",
+      "action": "Ask the DNS provider to stop serving the operator's zones.",
+      "indicators": [
+        "ns1.fastzone39-dns.example",
+        "ns2.fastzone39-dns.example"
+      ],
+      "priority": 4
+    },
+    {
+      "party": "Public awareness teams",
+      "action": "Warn the public about \"Fake e-challan payment\" messages, using defanged examples from this file.",
+      "indicators": [
+        "challan-pay-online61.example",
+        "challan-pay-portal6.example",
+        "challan-pay-portal71.example"
+      ],
+      "priority": 5
+    }
+  ],
+  "takedown_drafts": [
+    {
+      "to": "abuse@demobank.example",
+      "subject": "[Fake e-challan payment] Request to freeze and review 1 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Fake e-challan payment\" scam:\n\n  - fine.collect7739@demobank\n\nEvidence references: ev-00410, ev-00412, ev-00440, ev-00494.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@examplepay.example",
+      "subject": "[Fake e-challan payment] Request to freeze and review 3 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Fake e-challan payment\" scam:\n\n  - challan.desk2468@examplepay\n  - fine.collect211@examplepay\n  - penalty.pay6880@examplepay\n\nEvidence references: ev-00406, ev-00407, ev-00408, ev-00409, ev-00413, ev-00420.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@testupi.example",
+      "subject": "[Fake e-challan payment] Request to freeze and review 1 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Fake e-challan payment\" scam:\n\n  - fine.collect9068@testupi\n\nEvidence references: ev-00411, ev-00427, ev-00434.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@fastzone39-dns.example",
+      "subject": "[Fake e-challan payment] 14 phishing domains on your service",
+      "body": "Hello,\n\nThe domains below impersonate official services and collect payments from victims. They share a tracking ID, certificates and payment accounts, which indicates a single operation:\n\n  - challan-pay-online61[.]example\n  - challan-pay-portal6[.]example\n  - challan-pay-portal71[.]example\n  - challan-pay-portal75[.]example\n  - challan-pay-portal93[.]example\n  - echallan-now14[.]example\n  - echallan-online60[.]example\n  - echallan-portal44[.]example\n  - fine-settle-clear23[.]example\n  - fine-settle-help23[.]example\n  - rto-penalty-india26[.]example\n  - rto-penalty-online49[.]example\n  - traffic-fine-clear91[.]example\n  - traffic-fine-now31[.]example\n\nEvidence references: ev-00415, ev-00416, ev-00417, ev-00418, ev-00419, ev-00420.\n\nPlease review and suspend them under your abuse policy, and preserve logs.\n\nThank you."
+    }
+  ],
+  "not_included": {
+    "Sites only sharing a busy hosting server or kit": 77,
+    "Awareness pages that only mention a number as a warning": 2
+  },
+  "not_included_examples": [
+    "account-reactivate-online21[.]example: only link is shared ip 192.0.2.115, used by 35 others",
+    "cyber-safety-hub[.]example: only names penalty.pay6880@examplepay in a warning; mentioning is not using"
+  ],
+  "flagged_pages": [],
+  "limitations": [
+    "All data is from a synthetic test world; no real people, numbers or sites.",
+    "Links show shared infrastructure and payment details, not who runs them.",
+    "Confidence reflects how specific the shared evidence is. Verify each indicator with the provider before acting.",
+    "Page text is treated as data. Instructions found on scam pages were ignored."
+  ],
+  "evidence": [
+    {
+      "id": "ev-00406",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55354 64559",
+      "object": "fine.collect211@examplepay",
+      "observed_at": "2026-07-25",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00407",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55354 64559",
+      "object": "penalty.pay6880@examplepay",
+      "observed_at": "2026-10-07",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00408",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55377 20208",
+      "object": "challan.desk2468@examplepay",
+      "observed_at": "2026-09-01",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00409",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55377 20208",
+      "object": "fine.collect211@examplepay",
+      "observed_at": "2026-07-02",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00410",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55685 58864",
+      "object": "fine.collect7739@demobank",
+      "observed_at": "2026-08-17",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00411",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55685 58864",
+      "object": "fine.collect9068@testupi",
+      "observed_at": "2026-07-05",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00412",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55837 51934",
+      "object": "fine.collect7739@demobank",
+      "observed_at": "2026-08-25",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00413",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55837 51934",
+      "object": "penalty.pay6880@examplepay",
+      "observed_at": "2026-08-02",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00415",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "challan-pay-portal71.example",
+      "object": "198.51.100.28",
+      "observed_at": "2026-09-11",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00416",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "challan-pay-portal71.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-09-29",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00417",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "challan-pay-portal71.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-09-12",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00418",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "challan-pay-portal71.example",
+      "object": "sha256-7ebf6740d07b0a0c",
+      "observed_at": "2026-09-12",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00419",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "challan-pay-portal71.example",
+      "object": "G-EX78293320",
+      "observed_at": "2026-09-26",
+      "detail": ""
+    },
+    {
+      "id": "ev-00420",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "challan-pay-portal71.example",
+      "object": "challan.desk2468@examplepay",
+      "observed_at": "2026-09-08",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00421",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "challan-pay-portal71.example",
+      "object": "+91 55837 51934",
+      "observed_at": "2026-08-27",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00423",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "challan-pay-portal6.example",
+      "object": "192.0.2.251",
+      "observed_at": "2026-09-22",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00424",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "challan-pay-portal6.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-08-05",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00425",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "challan-pay-portal6.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-10-08",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00426",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "challan-pay-portal6.example",
+      "object": "sha256-4c21d4798acaae87",
+      "observed_at": "2026-08-04",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00427",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "challan-pay-portal6.example",
+      "object": "fine.collect9068@testupi",
+      "observed_at": "2026-08-12",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00429",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "echallan-now14.example",
+      "object": "192.0.2.229",
+      "observed_at": "2026-09-08",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00430",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "echallan-now14.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-08-02",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00431",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "echallan-now14.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-09-24",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00432",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "echallan-now14.example",
+      "object": "sha256-4c21d4798acaae87",
+      "observed_at": "2026-08-13",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00433",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "echallan-now14.example",
+      "object": "G-EX78293320",
+      "observed_at": "2026-09-15",
+      "detail": ""
+    },
+    {
+      "id": "ev-00434",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "echallan-now14.example",
+      "object": "fine.collect9068@testupi",
+      "observed_at": "2026-08-20",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00436",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "traffic-fine-clear91.example",
+      "object": "198.51.100.28",
+      "observed_at": "2026-09-16",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00437",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "traffic-fine-clear91.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-09-14",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00438",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "traffic-fine-clear91.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-10-04",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00439",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "traffic-fine-clear91.example",
+      "object": "sha256-bc19850ce73e3430",
+      "observed_at": "2026-09-13",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00440",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "traffic-fine-clear91.example",
+      "object": "fine.collect7739@demobank",
+      "observed_at": "2026-09-19",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00441",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "traffic-fine-clear91.example",
+      "object": "+91 55377 20208",
+      "observed_at": "2026-10-08",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00443",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "challan-pay-portal75.example",
+      "object": "192.0.2.251",
+      "observed_at": "2026-09-12",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00444",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "challan-pay-portal75.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-09-16",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00445",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "challan-pay-portal75.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-10-08",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00446",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "challan-pay-portal75.example",
+      "object": "sha256-bc19850ce73e3430",
+      "observed_at": "2026-10-05",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00447",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "challan-pay-portal75.example",
+      "object": "G-EX78293320",
+      "observed_at": "2026-10-08",
+      "detail": ""
+    },
+    {
+      "id": "ev-00448",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "challan-pay-portal75.example",
+      "object": "fine.collect211@examplepay",
+      "observed_at": "2026-10-07",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00450",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "echallan-online60.example",
+      "object": "192.0.2.229",
+      "observed_at": "2026-10-03",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00451",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "echallan-online60.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-08-22",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00452",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "echallan-online60.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-09-04",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00453",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "echallan-online60.example",
+      "object": "sha256-d5b6588e4179fdf1",
+      "observed_at": "2026-07-14",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00454",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "echallan-online60.example",
+      "object": "G-EX78293320",
+      "observed_at": "2026-07-20",
+      "detail": ""
+    },
+    {
+      "id": "ev-00455",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "echallan-online60.example",
+      "object": "penalty.pay6880@examplepay",
+      "observed_at": "2026-08-25",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00456",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "echallan-online60.example",
+      "object": "+91 55685 58864",
+      "observed_at": "2026-09-08",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00458",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "rto-penalty-online49.example",
+      "object": "198.51.100.28",
+      "observed_at": "2026-09-02",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00459",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "rto-penalty-online49.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-10-08",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00460",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "rto-penalty-online49.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-09-16",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00461",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "rto-penalty-online49.example",
+      "object": "sha256-d5b6588e4179fdf1",
+      "observed_at": "2026-09-04",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00462",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "rto-penalty-online49.example",
+      "object": "G-EX78293320",
+      "observed_at": "2026-08-12",
+      "detail": ""
+    },
+    {
+      "id": "ev-00463",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "rto-penalty-online49.example",
+      "object": "penalty.pay6880@examplepay",
+      "observed_at": "2026-08-31",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00464",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "rto-penalty-online49.example",
+      "object": "+91 55685 58864",
+      "observed_at": "2026-08-12",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00466",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "challan-pay-online61.example",
+      "object": "192.0.2.251",
+      "observed_at": "2026-09-12",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00467",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "challan-pay-online61.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-09-08",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00468",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "challan-pay-online61.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-09-17",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00469",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "challan-pay-online61.example",
+      "object": "sha256-d5b6588e4179fdf1",
+      "observed_at": "2026-09-19",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00470",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "challan-pay-online61.example",
+      "object": "G-EX78293320",
+      "observed_at": "2026-09-05",
+      "detail": ""
+    },
+    {
+      "id": "ev-00471",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "challan-pay-online61.example",
+      "object": "penalty.pay6880@examplepay",
+      "observed_at": "2026-09-16",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00472",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "challan-pay-online61.example",
+      "object": "+91 55837 51934",
+      "observed_at": "2026-09-26",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00474",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "traffic-fine-now31.example",
+      "object": "192.0.2.229",
+      "observed_at": "2026-10-02",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00475",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "traffic-fine-now31.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-10-02",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00476",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "traffic-fine-now31.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-09-21",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00477",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "traffic-fine-now31.example",
+      "object": "sha256-d5b6588e4179fdf1",
+      "observed_at": "2026-09-28",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00478",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "traffic-fine-now31.example",
+      "object": "G-EX78293320",
+      "observed_at": "2026-09-16",
+      "detail": ""
+    },
+    {
+      "id": "ev-00479",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "traffic-fine-now31.example",
+      "object": "challan.desk2468@examplepay",
+      "observed_at": "2026-10-06",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00481",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "fine-settle-clear23.example",
+      "object": "198.51.100.28",
+      "observed_at": "2026-09-11",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00482",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "fine-settle-clear23.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-10-05",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00483",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "fine-settle-clear23.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-09-11",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00484",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "fine-settle-clear23.example",
+      "object": "sha256-f0a64a5a10443b2b",
+      "observed_at": "2026-09-22",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00485",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "fine-settle-clear23.example",
+      "object": "G-EX78293320",
+      "observed_at": "2026-09-18",
+      "detail": ""
+    },
+    {
+      "id": "ev-00486",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "fine-settle-clear23.example",
+      "object": "fine.collect211@examplepay",
+      "observed_at": "2026-09-16",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00487",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "fine-settle-clear23.example",
+      "object": "+91 55354 64559",
+      "observed_at": "2026-09-07",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00489",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "fine-settle-help23.example",
+      "object": "192.0.2.251",
+      "observed_at": "2026-09-30",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00490",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "fine-settle-help23.example",
+      "object": "ns1.fastzone39-dns.example",
+      "observed_at": "2026-09-25",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00491",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "fine-settle-help23.example",
+      "object": "ns2.fastzone39-dns.example",
+      "observed_at": "2026-09-24",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00492",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "fine-settle-help23.example",
+      "object": "sha256-0c15a73f4a27ba52",
+      "observed_at": "2026-09-27",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00493",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "fine-settle-help23.example",
+      "object": "G-EX78293320",
+      "observed_at": "2026-09-22",
+      "detail": ""
+    },
+    {
+      "id": "ev-00494",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "fine-settle-help23.example",
+      "object": "fine.collect7739@demobank",
+      "observed_at": "2026-09-19",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00495",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "fine-settle-help23.example",
+      "object": "+91 55837 51934",
+      "observed_at": "2026-09-10",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00500",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "challan-pay-portal93.example",
+      "object": "sha256-cbc3f75e2190a832",
+      "observed_at": "2026-08-09",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00501",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "challan-pay-portal93.example",
+      "object": "+91 55685 58864",
+      "observed_at": "2026-08-14",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00506",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "echallan-portal44.example",
+      "object": "sha256-13a66d899731cf41",
+      "observed_at": "2026-09-22",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00507",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "echallan-portal44.example",
+      "object": "+91 55354 64559",
+      "observed_at": "2026-09-13",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00512",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "rto-penalty-india26.example",
+      "object": "sha256-9cff82c5bcb5e18e",
+      "observed_at": "2026-09-06",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00513",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "rto-penalty-india26.example",
+      "object": "+91 55837 51934",
+      "observed_at": "2026-08-12",
+      "detail": "phone on payment page"
+    }
+  ]
+}

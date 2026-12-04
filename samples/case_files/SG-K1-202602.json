@@ -1,0 +1,1581 @@
+{
+  "case_id": "SG-K1-202602",
+  "generated_on": "2026-12-04",
+  "title": "Bank KYC update: coordinated scam infrastructure",
+  "assessment": "Likely coordinated operation (infrastructure evidence; not a finding of guilt)",
+  "summary": "Between 16 Feb 2026 and 26 Apr 2026, an operation ran 14 look-alike websites for a \"Bank KYC update\" scam. Victims were asked to pay into 7 UPI IDs and were contacted from 4 phone numbers. 10 victim reports tie these numbers to these accounts. The websites are linked to each other through shared TLS certificates, the same UPI collection accounts and victim reports linking phones to UPI IDs, so they are very likely run by one operation. Shared hosting used by unrelated sites was deliberately left out.",
+  "key_facts": {
+    "Scam type": "Bank KYC update",
+    "Active": "16 Feb 2026 to 26 Apr 2026",
+    "Scam websites": "14",
+    "UPI collection accounts": "7",
+    "Phone numbers": "4",
+    "Victim reports": "10",
+    "Indicators in this case": "40"
+  },
+  "top_actions": [
+    "Ask the payment providers (examplepay, testupi) to place a debit freeze on the 7 UPI IDs and preserve their records.",
+    "Request suspension of the 14 scam websites (draft emails included).",
+    "Report the 4 phone numbers used to contact victims for verification and blocking."
+  ],
+  "indicators": [
+    {
+      "type": "upi",
+      "value": "acct.renew2842@examplepay",
+      "value_defanged": "acct.renew2842@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00514",
+        "ev-00521",
+        "ev-00558",
+        "ev-00565"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "kyc.fee2425@examplepay",
+      "value_defanged": "kyc.fee2425@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00515",
+        "ev-00543",
+        "ev-00551",
+        "ev-00578"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "kyc.fee2432@testupi",
+      "value_defanged": "kyc.fee2432@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00517",
+        "ev-00522"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "kyc.fee7143@examplepay",
+      "value_defanged": "kyc.fee7143@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00516",
+        "ev-00529",
+        "ev-00536"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "kyc.fee8477@testupi",
+      "value_defanged": "kyc.fee8477@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00518",
+        "ev-00572"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "kyc.verify3167@examplepay",
+      "value_defanged": "kyc.verify3167@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00520",
+        "ev-00593"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "kyc.verify6946@examplepay",
+      "value_defanged": "kyc.verify6946@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00519",
+        "ev-00523",
+        "ev-00612"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55189 60868",
+      "value_defanged": "+91 55189 60868",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00514",
+        "ev-00515",
+        "ev-00516",
+        "ev-00559"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55427 18783",
+      "value_defanged": "+91 55427 18783",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00517",
+        "ev-00518",
+        "ev-00519",
+        "ev-00587"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55665 52746",
+      "value_defanged": "+91 55665 52746",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00520",
+        "ev-00530",
+        "ev-00618"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55669 62082",
+      "value_defanged": "+91 55669 62082",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00521",
+        "ev-00522",
+        "ev-00523",
+        "ev-00544"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "account-reactivate-help71.example",
+      "value_defanged": "account-reactivate-help71[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-10",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00545",
+        "ev-00546",
+        "ev-00547",
+        "ev-00548"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "account-reactivate-online21.example",
+      "value_defanged": "account-reactivate-online21[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00613",
+        "ev-00617",
+        "ev-00618"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "bank-kyc-now67.example",
+      "value_defanged": "bank-kyc-now67[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-04-05",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00566",
+        "ev-00567",
+        "ev-00568",
+        "ev-00569"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "bank-kyc-secure87.example",
+      "value_defanged": "bank-kyc-secure87[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00594",
+        "ev-00595",
+        "ev-00596",
+        "ev-00597"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "bank-kyc-service43.example",
+      "value_defanged": "bank-kyc-service43[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-29",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00573",
+        "ev-00574",
+        "ev-00575",
+        "ev-00576"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "ekyc-renew-help68.example",
+      "value_defanged": "ekyc-renew-help68[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-09",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00601",
+        "ev-00605",
+        "ev-00606"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "ekyc-renew-help80.example",
+      "value_defanged": "ekyc-renew-help80[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-02-20",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00580",
+        "ev-00581",
+        "ev-00582",
+        "ev-00583"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "ekyc-renew-online53.example",
+      "value_defanged": "ekyc-renew-online53[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-04",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00524",
+        "ev-00525",
+        "ev-00526",
+        "ev-00527"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "ekyc-renew-portal82.example",
+      "value_defanged": "ekyc-renew-portal82[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-15",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00588",
+        "ev-00589",
+        "ev-00590",
+        "ev-00591"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "ekyc-renew-service77.example",
+      "value_defanged": "ekyc-renew-service77[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-26",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00560",
+        "ev-00561",
+        "ev-00562",
+        "ev-00563"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "kyc-update-centre30.example",
+      "value_defanged": "kyc-update-centre30[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-02-24",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00531",
+        "ev-00532",
+        "ev-00533",
+        "ev-00534"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "kyc-update-portal57.example",
+      "value_defanged": "kyc-update-portal57[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-12",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00607",
+        "ev-00611",
+        "ev-00612"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "kyc-update-portal7.example",
+      "value_defanged": "kyc-update-portal7[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-11",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00537",
+        "ev-00538",
+        "ev-00539",
+        "ev-00540"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "kyc-verify-portal49.example",
+      "value_defanged": "kyc-verify-portal49[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-03-10",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00552",
+        "ev-00553",
+        "ev-00554",
+        "ev-00555"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "192.0.2.105",
+      "value_defanged": "192.0.2.105",
+      "role": "Hosting server",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00538",
+        "ev-00561",
+        "ev-00581"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "192.0.2.143",
+      "value_defanged": "192.0.2.143",
+      "role": "Hosting server",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-11-30",
+      "evidence_ids": [
+        "ev-00525",
+        "ev-00546",
+        "ev-00567",
+        "ev-00589"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "203.0.113.247",
+      "value_defanged": "203.0.113.247",
+      "role": "Hosting server",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00532",
+        "ev-00553",
+        "ev-00574",
+        "ev-00595"
+      ]
+    },
+    {
+      "type": "nameserver",
+      "value": "ns1.fastzone20-dns.example",
+      "value_defanged": "ns1[.]fastzone20-dns[.]example",
+      "role": "DNS provider",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00526",
+        "ev-00533",
+        "ev-00539",
+        "ev-00547"
+      ]
+    },
+    {
+      "type": "nameserver",
+      "value": "ns2.fastzone20-dns.example",
+      "value_defanged": "ns2[.]fastzone20-dns[.]example",
+      "role": "DNS provider",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00527",
+        "ev-00534",
+        "ev-00540",
+        "ev-00548"
+      ]
+    },
+    {
+      "type": "analytics",
+      "value": "G-EX14661179",
+      "value_defanged": "G-EX14661179",
+      "role": "Tracking ID (shared by the operator's sites)",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00542",
+        "ev-00550",
+        "ev-00557",
+        "ev-00571"
+      ]
+    },
+    {
+      "type": "kit",
+      "value": "kit-bd71cdf7f92c",
+      "value_defanged": "kit-bd71cdf7f92c",
+      "role": "Phishing kit fingerprint",
+      "first_seen": "2026-02-16",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00524",
+        "ev-00531",
+        "ev-00537",
+        "ev-00545"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-09d384d33933f668",
+      "value_defanged": "sha256-09d384d33933f668",
+      "role": "TLS certificate",
+      "first_seen": "2026-03-12",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00611"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-0f98dcc16a7fb955",
+      "value_defanged": "sha256-0f98dcc16a7fb955",
+      "role": "TLS certificate",
+      "first_seen": "2026-04-05",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00570",
+        "ev-00577"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-158c4c1ca71f8b0a",
+      "value_defanged": "sha256-158c4c1ca71f8b0a",
+      "role": "TLS certificate",
+      "first_seen": "2026-03-04",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00528"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-3f422387e98e1351",
+      "value_defanged": "sha256-3f422387e98e1351",
+      "role": "TLS certificate",
+      "first_seen": "2026-02-18",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00617"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-446ade4a52fa5a10",
+      "value_defanged": "sha256-446ade4a52fa5a10",
+      "role": "TLS certificate",
+      "first_seen": "2026-02-20",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00584",
+        "ev-00592",
+        "ev-00598"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-5c07746053b1c811",
+      "value_defanged": "sha256-5c07746053b1c811",
+      "role": "TLS certificate",
+      "first_seen": "2026-03-09",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00605"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-c1567768d00f4507",
+      "value_defanged": "sha256-c1567768d00f4507",
+      "role": "TLS certificate",
+      "first_seen": "2026-03-10",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00549",
+        "ev-00556",
+        "ev-00564"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-d26e6dfb1529c405",
+      "value_defanged": "sha256-d26e6dfb1529c405",
+      "role": "TLS certificate",
+      "first_seen": "2026-02-24",
+      "last_seen": "2026-04-26",
+      "evidence_ids": [
+        "ev-00535",
+        "ev-00541"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-02-16",
+      "event": "First scam website seen: bank-kyc-secure87[.]example",
+      "evidence_ids": []
+    },
+    {
+      "date": "2026-02-17",
+      "event": "3 victim report(s) linking a phone to a UPI ID (Feb 2026)",
+      "evidence_ids": [
+        "ev-00514",
+        "ev-00521",
+        "ev-00523"
+      ]
+    },
+    {
+      "date": "2026-03-01",
+      "event": "4 victim report(s) linking a phone to a UPI ID (Mar 2026)",
+      "evidence_ids": [
+        "ev-00522",
+        "ev-00517",
+        "ev-00520",
+        "ev-00519"
+      ]
+    },
+    {
+      "date": "2026-03-08",
+      "event": "5 payment page(s) captured collecting to UPI IDs (Mar 2026)",
+      "evidence_ids": [
+        "ev-00536",
+        "ev-00558",
+        "ev-00586",
+        "ev-00529",
+        "ev-00600"
+      ]
+    },
+    {
+      "date": "2026-04-03",
+      "event": "7 payment page(s) captured collecting to UPI IDs (Apr 2026)",
+      "evidence_ids": [
+        "ev-00543",
+        "ev-00612",
+        "ev-00593",
+        "ev-00578",
+        "ev-00565"
+      ]
+    },
+    {
+      "date": "2026-04-10",
+      "event": "3 victim report(s) linking a phone to a UPI ID (Apr 2026)",
+      "evidence_ids": [
+        "ev-00516",
+        "ev-00518",
+        "ev-00515"
+      ]
+    },
+    {
+      "date": "2026-04-26",
+      "event": "Last activity seen: bank-kyc-secure87[.]example",
+      "evidence_ids": []
+    }
+  ],
+  "actions": [
+    {
+      "party": "Cyber police / 1930 helpline",
+      "action": "Ask the payment providers (examplepay, testupi) to place a debit freeze on the 7 UPI IDs and preserve their records.",
+      "indicators": [
+        "acct.renew2842@examplepay",
+        "kyc.fee2425@examplepay",
+        "kyc.fee2432@testupi",
+        "kyc.fee7143@examplepay",
+        "kyc.fee8477@testupi",
+        "kyc.verify3167@examplepay",
+        "kyc.verify6946@examplepay"
+      ],
+      "priority": 1
+    },
+    {
+      "party": "Domain registrars and hosting providers",
+      "action": "Request suspension of the 14 scam websites (draft emails included).",
+      "indicators": [
+        "account-reactivate-help71.example",
+        "account-reactivate-online21.example",
+        "bank-kyc-now67.example",
+        "bank-kyc-secure87.example",
+        "bank-kyc-service43.example",
+        "ekyc-renew-help68.example",
+        "ekyc-renew-help80.example",
+        "ekyc-renew-online53.example",
+        "ekyc-renew-portal82.example",
+        "ekyc-renew-service77.example",
+        "kyc-update-centre30.example",
+        "kyc-update-portal57.example",
+        "kyc-update-portal7.example",
+        "kyc-verify-portal49.example"
+      ],
+      "priority": 2
+    },
+    {
+      "party": "Telecom operators (via Chakshu / Sanchar Saathi)",
+      "action": "Report the 4 phone numbers used to contact victims for verification and blocking.",
+      "indicators": [
+        "+91 55189 60868",
+        "+91 55427 18783",
+        "+91 55665 52746",
+        "+91 55669 62082"
+      ],
+      "priority": 3
+    },
+    {
+      "party": "DNS provider",
+      "action": "Ask the DNS provider to stop serving the operator's zones.",
+      "indicators": [
+        "ns1.fastzone20-dns.example",
+        "ns2.fastzone20-dns.example"
+      ],
+      "priority": 4
+    },
+    {
+      "party": "Public awareness teams",
+      "action": "Warn the public about \"Bank KYC update\" messages, using defanged examples from this file.",
+      "indicators": [
+        "account-reactivate-help71.example",
+        "account-reactivate-online21.example",
+        "bank-kyc-now67.example"
+      ],
+      "priority": 5
+    }
+  ],
+  "takedown_drafts": [
+    {
+      "to": "abuse@examplepay.example",
+      "subject": "[Bank KYC update] Request to freeze and review 5 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Bank KYC update\" scam:\n\n  - acct.renew2842@examplepay\n  - kyc.fee2425@examplepay\n  - kyc.fee7143@examplepay\n  - kyc.verify3167@examplepay\n  - kyc.verify6946@examplepay\n\nEvidence references: ev-00514, ev-00515, ev-00516, ev-00519, ev-00520, ev-00521.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@testupi.example",
+      "subject": "[Bank KYC update] Request to freeze and review 2 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Bank KYC update\" scam:\n\n  - kyc.fee2432@testupi\n  - kyc.fee8477@testupi\n\nEvidence references: ev-00517, ev-00518, ev-00522, ev-00572.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@fastzone20-dns.example",
+      "subject": "[Bank KYC update] 14 phishing domains on your service",
+      "body": "Hello,\n\nThe domains below impersonate official services and collect payments from victims. They share a tracking ID, certificates and payment accounts, which indicates a single operation:\n\n  - account-reactivate-help71[.]example\n  - account-reactivate-online21[.]example\n  - bank-kyc-now67[.]example\n  - bank-kyc-secure87[.]example\n  - bank-kyc-service43[.]example\n  - ekyc-renew-help68[.]example\n  - ekyc-renew-help80[.]example\n  - ekyc-renew-online53[.]example\n  - ekyc-renew-portal82[.]example\n  - ekyc-renew-service77[.]example\n  - kyc-update-centre30[.]example\n  - kyc-update-portal57[.]example\n  - kyc-update-portal7[.]example\n  - kyc-verify-portal49[.]example\n\nEvidence references: ev-00524, ev-00525, ev-00526, ev-00527, ev-00528, ev-00529.\n\nPlease review and suspend them under your abuse policy, and preserve logs.\n\nThank you."
+    }
+  ],
+  "not_included": {
+    "Sites only sharing a busy hosting server or kit": 32,
+    "Sites using the same server at a different time": 6,
+    "Awareness pages that only mention a number as a warning": 1
+  },
+  "not_included_examples": [
+    "ace-driving-school-india[.]example: only link is shared ip 192.0.2.115, used by 35 others",
+    "city-dental-27[.]example: used 192.0.2.143 at a different time than account-reactivate-help71.example",
+    "fraud-watch-india[.]example: only names kyc.fee2432@testupi in a warning; mentioning is not using"
+  ],
+  "flagged_pages": [],
+  "limitations": [
+    "All data is from a synthetic test world; no real people, numbers or sites.",
+    "Links show shared infrastructure and payment details, not who runs them.",
+    "Confidence reflects how specific the shared evidence is. Verify each indicator with the provider before acting.",
+    "Page text is treated as data. Instructions found on scam pages were ignored."
+  ],
+  "evidence": [
+    {
+      "id": "ev-00514",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55189 60868",
+      "object": "acct.renew2842@examplepay",
+      "observed_at": "2026-02-17",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00515",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55189 60868",
+      "object": "kyc.fee2425@examplepay",
+      "observed_at": "2026-04-23",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00516",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55189 60868",
+      "object": "kyc.fee7143@examplepay",
+      "observed_at": "2026-04-10",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00517",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55427 18783",
+      "object": "kyc.fee2432@testupi",
+      "observed_at": "2026-03-02",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00518",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55427 18783",
+      "object": "kyc.fee8477@testupi",
+      "observed_at": "2026-04-10",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00519",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55427 18783",
+      "object": "kyc.verify6946@examplepay",
+      "observed_at": "2026-03-07",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00520",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55665 52746",
+      "object": "kyc.verify3167@examplepay",
+      "observed_at": "2026-03-06",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00521",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55669 62082",
+      "object": "acct.renew2842@examplepay",
+      "observed_at": "2026-02-28",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00522",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55669 62082",
+      "object": "kyc.fee2432@testupi",
+      "observed_at": "2026-03-01",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00523",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55669 62082",
+      "object": "kyc.verify6946@examplepay",
+      "observed_at": "2026-02-28",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00524",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "ekyc-renew-online53.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-03-28",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00525",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "ekyc-renew-online53.example",
+      "object": "192.0.2.143",
+      "observed_at": "2026-04-09",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00526",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "ekyc-renew-online53.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-04-11",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00527",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "ekyc-renew-online53.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-04-03",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00528",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "ekyc-renew-online53.example",
+      "object": "sha256-158c4c1ca71f8b0a",
+      "observed_at": "2026-04-25",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00529",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "ekyc-renew-online53.example",
+      "object": "kyc.fee7143@examplepay",
+      "observed_at": "2026-03-23",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00530",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "ekyc-renew-online53.example",
+      "object": "+91 55665 52746",
+      "observed_at": "2026-04-04",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00531",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "kyc-update-centre30.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-03-15",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00532",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "kyc-update-centre30.example",
+      "object": "203.0.113.247",
+      "observed_at": "2026-04-14",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00533",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "kyc-update-centre30.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-04-17",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00534",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "kyc-update-centre30.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-03-16",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00535",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "kyc-update-centre30.example",
+      "object": "sha256-d26e6dfb1529c405",
+      "observed_at": "2026-03-08",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00536",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "kyc-update-centre30.example",
+      "object": "kyc.fee7143@examplepay",
+      "observed_at": "2026-03-08",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00537",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "kyc-update-portal7.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-04-25",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00538",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "kyc-update-portal7.example",
+      "object": "192.0.2.105",
+      "observed_at": "2026-04-03",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00539",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "kyc-update-portal7.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-04-09",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00540",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "kyc-update-portal7.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-04-12",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00541",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "kyc-update-portal7.example",
+      "object": "sha256-d26e6dfb1529c405",
+      "observed_at": "2026-03-18",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00542",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "kyc-update-portal7.example",
+      "object": "G-EX14661179",
+      "observed_at": "2026-03-26",
+      "detail": ""
+    },
+    {
+      "id": "ev-00543",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "kyc-update-portal7.example",
+      "object": "kyc.fee2425@examplepay",
+      "observed_at": "2026-04-03",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00544",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "kyc-update-portal7.example",
+      "object": "+91 55669 62082",
+      "observed_at": "2026-04-08",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00545",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "account-reactivate-help71.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-04-01",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00546",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "account-reactivate-help71.example",
+      "object": "192.0.2.143",
+      "observed_at": "2026-04-26",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00547",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "account-reactivate-help71.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-04-23",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00548",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "account-reactivate-help71.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-03-15",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00549",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "account-reactivate-help71.example",
+      "object": "sha256-c1567768d00f4507",
+      "observed_at": "2026-03-26",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00550",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "account-reactivate-help71.example",
+      "object": "G-EX14661179",
+      "observed_at": "2026-03-29",
+      "detail": ""
+    },
+    {
+      "id": "ev-00551",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "account-reactivate-help71.example",
+      "object": "kyc.fee2425@examplepay",
+      "observed_at": "2026-04-24",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00552",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "kyc-verify-portal49.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-04-08",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00553",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "kyc-verify-portal49.example",
+      "object": "203.0.113.247",
+      "observed_at": "2026-04-08",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00554",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "kyc-verify-portal49.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-03-29",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00555",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "kyc-verify-portal49.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-04-22",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00556",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "kyc-verify-portal49.example",
+      "object": "sha256-c1567768d00f4507",
+      "observed_at": "2026-04-18",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00557",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "kyc-verify-portal49.example",
+      "object": "G-EX14661179",
+      "observed_at": "2026-03-16",
+      "detail": ""
+    },
+    {
+      "id": "ev-00558",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "kyc-verify-portal49.example",
+      "object": "acct.renew2842@examplepay",
+      "observed_at": "2026-03-10",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00559",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "kyc-verify-portal49.example",
+      "object": "+91 55189 60868",
+      "observed_at": "2026-04-21",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00560",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "ekyc-renew-service77.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-04-13",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00561",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "ekyc-renew-service77.example",
+      "object": "192.0.2.105",
+      "observed_at": "2026-04-25",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00562",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "ekyc-renew-service77.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-03-30",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00563",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "ekyc-renew-service77.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-04-16",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00564",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "ekyc-renew-service77.example",
+      "object": "sha256-c1567768d00f4507",
+      "observed_at": "2026-04-15",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00565",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "ekyc-renew-service77.example",
+      "object": "acct.renew2842@examplepay",
+      "observed_at": "2026-04-11",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00566",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "bank-kyc-now67.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-04-12",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00567",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "bank-kyc-now67.example",
+      "object": "192.0.2.143",
+      "observed_at": "2026-04-26",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00568",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "bank-kyc-now67.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-04-15",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00569",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "bank-kyc-now67.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-04-26",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00570",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "bank-kyc-now67.example",
+      "object": "sha256-0f98dcc16a7fb955",
+      "observed_at": "2026-04-14",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00571",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "bank-kyc-now67.example",
+      "object": "G-EX14661179",
+      "observed_at": "2026-04-09",
+      "detail": ""
+    },
+    {
+      "id": "ev-00572",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "bank-kyc-now67.example",
+      "object": "kyc.fee8477@testupi",
+      "observed_at": "2026-04-13",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00573",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "bank-kyc-service43.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-03-31",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00574",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "bank-kyc-service43.example",
+      "object": "203.0.113.247",
+      "observed_at": "2026-04-05",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00575",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "bank-kyc-service43.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-04-21",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00576",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "bank-kyc-service43.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-04-25",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00577",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "bank-kyc-service43.example",
+      "object": "sha256-0f98dcc16a7fb955",
+      "observed_at": "2026-04-23",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00578",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "bank-kyc-service43.example",
+      "object": "kyc.fee2425@examplepay",
+      "observed_at": "2026-04-09",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00579",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "bank-kyc-service43.example",
+      "object": "+91 55669 62082",
+      "observed_at": "2026-04-07",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00580",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "ekyc-renew-help80.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-04-21",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00581",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "ekyc-renew-help80.example",
+      "object": "192.0.2.105",
+      "observed_at": "2026-04-09",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00582",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "ekyc-renew-help80.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-03-30",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00583",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "ekyc-renew-help80.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-04-13",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00584",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "ekyc-renew-help80.example",
+      "object": "sha256-446ade4a52fa5a10",
+      "observed_at": "2026-04-18",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00585",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "ekyc-renew-help80.example",
+      "object": "G-EX14661179",
+      "observed_at": "2026-03-13",
+      "detail": ""
+    },
+    {
+      "id": "ev-00586",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "ekyc-renew-help80.example",
+      "object": "kyc.fee2425@examplepay",
+      "observed_at": "2026-03-12",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00587",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "ekyc-renew-help80.example",
+      "object": "+91 55427 18783",
+      "observed_at": "2026-03-03",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00588",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "ekyc-renew-portal82.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-04-09",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00589",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "ekyc-renew-portal82.example",
+      "object": "192.0.2.143",
+      "observed_at": "2026-04-08",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00590",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "ekyc-renew-portal82.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-03-15",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00591",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "ekyc-renew-portal82.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-03-17",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00592",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "ekyc-renew-portal82.example",
+      "object": "sha256-446ade4a52fa5a10",
+      "observed_at": "2026-04-07",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00593",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "ekyc-renew-portal82.example",
+      "object": "kyc.verify3167@examplepay",
+      "observed_at": "2026-04-04",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00594",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "bank-kyc-secure87.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-03-19",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00595",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "bank-kyc-secure87.example",
+      "object": "203.0.113.247",
+      "observed_at": "2026-03-27",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00596",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "bank-kyc-secure87.example",
+      "object": "ns1.fastzone20-dns.example",
+      "observed_at": "2026-03-04",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00597",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "bank-kyc-secure87.example",
+      "object": "ns2.fastzone20-dns.example",
+      "observed_at": "2026-03-01",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00598",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "bank-kyc-secure87.example",
+      "object": "sha256-446ade4a52fa5a10",
+      "observed_at": "2026-03-27",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00599",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "bank-kyc-secure87.example",
+      "object": "G-EX14661179",
+      "observed_at": "2026-02-21",
+      "detail": ""
+    },
+    {
+      "id": "ev-00600",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "bank-kyc-secure87.example",
+      "object": "kyc.fee2425@examplepay",
+      "observed_at": "2026-03-26",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00601",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "ekyc-renew-help68.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-04-05",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00605",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "ekyc-renew-help68.example",
+      "object": "sha256-5c07746053b1c811",
+      "observed_at": "2026-04-20",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00606",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "ekyc-renew-help68.example",
+      "object": "+91 55189 60868",
+      "observed_at": "2026-03-10",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00607",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "kyc-update-portal57.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-03-19",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00611",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "kyc-update-portal57.example",
+      "object": "sha256-09d384d33933f668",
+      "observed_at": "2026-04-14",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00612",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "kyc-update-portal57.example",
+      "object": "kyc.verify6946@examplepay",
+      "observed_at": "2026-04-03",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00613",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "account-reactivate-online21.example",
+      "object": "kit-bd71cdf7f92c",
+      "observed_at": "2026-04-22",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00617",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "account-reactivate-online21.example",
+      "object": "sha256-3f422387e98e1351",
+      "observed_at": "2026-03-27",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00618",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "account-reactivate-online21.example",
+      "object": "+91 55665 52746",
+      "observed_at": "2026-03-30",
+      "detail": "phone on payment page"
+    }
+  ]
+}

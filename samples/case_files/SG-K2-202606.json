@@ -1,0 +1,1638 @@
+{
+  "case_id": "SG-K2-202606",
+  "generated_on": "2026-12-04",
+  "title": "Part-time task job: coordinated scam infrastructure",
+  "assessment": "Likely coordinated operation (infrastructure evidence; not a finding of guilt)",
+  "summary": "Between 11 Jun 2026 and 07 Sep 2026, an operation ran 14 look-alike websites for a \"Part-time task job\" scam. Victims were asked to pay into 7 UPI IDs and were contacted from 4 phone numbers. 10 victim reports tie these numbers to these accounts. The websites are linked to each other through shared TLS certificates, the same UPI collection accounts and victim reports linking phones to UPI IDs, so they are very likely run by one operation. Shared hosting used by unrelated sites was deliberately left out.",
+  "key_facts": {
+    "Scam type": "Part-time task job",
+    "Active": "11 Jun 2026 to 07 Sep 2026",
+    "Scam websites": "14",
+    "UPI collection accounts": "7",
+    "Phone numbers": "4",
+    "Victim reports": "10",
+    "Indicators in this case": "40"
+  },
+  "top_actions": [
+    "Ask the payment providers (demobank, examplepay, testupi) to place a debit freeze on the 7 UPI IDs and preserve their records.",
+    "Request suspension of the 14 scam websites (draft emails included).",
+    "Report the 4 phone numbers used to contact victims for verification and blocking."
+  ],
+  "indicators": [
+    {
+      "type": "upi",
+      "value": "earn.wallet7140@testupi",
+      "value_defanged": "earn.wallet7140@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00716",
+        "ev-00719",
+        "ev-00750"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "task.deposit1210@examplepay",
+      "value_defanged": "task.deposit1210@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00721",
+        "ev-00729",
+        "ev-00736",
+        "ev-00744"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "task.deposit2529@examplepay",
+      "value_defanged": "task.deposit2529@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00717",
+        "ev-00766",
+        "ev-00788"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "task.deposit4137@testupi",
+      "value_defanged": "task.deposit4137@testupi",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00720",
+        "ev-00802",
+        "ev-00809"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "task.deposit9430@examplepay",
+      "value_defanged": "task.deposit9430@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00713",
+        "ev-00718",
+        "ev-00722"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "vip.upgrade5444@examplepay",
+      "value_defanged": "vip.upgrade5444@examplepay",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00714",
+        "ev-00774",
+        "ev-00781",
+        "ev-00796"
+      ]
+    },
+    {
+      "type": "upi",
+      "value": "vip.upgrade6688@demobank",
+      "value_defanged": "vip.upgrade6688@demobank",
+      "role": "Collection account (UPI)",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00715",
+        "ev-00758",
+        "ev-00815"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55117 61052",
+      "value_defanged": "+91 55117 61052",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00713",
+        "ev-00714",
+        "ev-00715",
+        "ev-00759"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55543 51471",
+      "value_defanged": "+91 55543 51471",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00716",
+        "ev-00717",
+        "ev-00718",
+        "ev-00767"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55745 63011",
+      "value_defanged": "+91 55745 63011",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00719",
+        "ev-00720",
+        "ev-00730",
+        "ev-00737"
+      ]
+    },
+    {
+      "type": "phone",
+      "value": "+91 55789 25506",
+      "value_defanged": "+91 55789 25506",
+      "role": "Contact number used on scam pages / in calls",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00721",
+        "ev-00722",
+        "ev-00775"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "earn-daily-india87.example",
+      "value_defanged": "earn-daily-india87[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-08-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00783",
+        "ev-00784",
+        "ev-00785",
+        "ev-00786"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "like-and-earn-hub1.example",
+      "value_defanged": "like-and-earn-hub1[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00804",
+        "ev-00808",
+        "ev-00809"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "like-and-earn-work45.example",
+      "value_defanged": "like-and-earn-work45[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-07-31",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00810",
+        "ev-00814",
+        "ev-00815"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "parttime-tasks-pro47.example",
+      "value_defanged": "parttime-tasks-pro47[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-06-28",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00738",
+        "ev-00739",
+        "ev-00740",
+        "ev-00741"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "parttime-tasks-pro76.example",
+      "value_defanged": "parttime-tasks-pro76[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-06-20",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00768",
+        "ev-00769",
+        "ev-00770",
+        "ev-00771"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "parttime-tasks-work19.example",
+      "value_defanged": "parttime-tasks-work19[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-07-04",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00790",
+        "ev-00791",
+        "ev-00792",
+        "ev-00793"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "rate-and-earn-club37.example",
+      "value_defanged": "rate-and-earn-club37[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-08-06",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00723",
+        "ev-00724",
+        "ev-00725",
+        "ev-00726"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "rate-and-earn-hub34.example",
+      "value_defanged": "rate-and-earn-hub34[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-06-20",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00745",
+        "ev-00746",
+        "ev-00747",
+        "ev-00748"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "rate-and-earn-zone67.example",
+      "value_defanged": "rate-and-earn-zone67[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-07-17",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00816",
+        "ev-00820",
+        "ev-00821"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-club24.example",
+      "value_defanged": "task-earn-club24[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-06-17",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00731",
+        "ev-00732",
+        "ev-00733",
+        "ev-00734"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-hub10.example",
+      "value_defanged": "task-earn-hub10[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-08-15",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00776",
+        "ev-00777",
+        "ev-00778",
+        "ev-00779"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-online62.example",
+      "value_defanged": "task-earn-online62[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-07-29",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00797",
+        "ev-00798",
+        "ev-00799",
+        "ev-00800"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-online66.example",
+      "value_defanged": "task-earn-online66[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-06-28",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00760",
+        "ev-00761",
+        "ev-00762",
+        "ev-00763"
+      ]
+    },
+    {
+      "type": "domain",
+      "value": "task-earn-pro51.example",
+      "value_defanged": "task-earn-pro51[.]example",
+      "role": "Scam website",
+      "first_seen": "2026-07-09",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00752",
+        "ev-00753",
+        "ev-00754",
+        "ev-00755"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "192.0.2.33",
+      "value_defanged": "192.0.2.33",
+      "role": "Hosting server",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00739",
+        "ev-00761",
+        "ev-00784"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "198.51.100.179",
+      "value_defanged": "198.51.100.179",
+      "role": "Hosting server",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00732",
+        "ev-00753",
+        "ev-00777",
+        "ev-00798"
+      ]
+    },
+    {
+      "type": "ip",
+      "value": "203.0.113.97",
+      "value_defanged": "203.0.113.97",
+      "role": "Hosting server",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00724",
+        "ev-00746",
+        "ev-00769",
+        "ev-00791"
+      ]
+    },
+    {
+      "type": "nameserver",
+      "value": "ns1.edge15-dns.example",
+      "value_defanged": "ns1[.]edge15-dns[.]example",
+      "role": "DNS provider",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00725",
+        "ev-00733",
+        "ev-00740",
+        "ev-00747"
+      ]
+    },
+    {
+      "type": "nameserver",
+      "value": "ns2.edge15-dns.example",
+      "value_defanged": "ns2[.]edge15-dns[.]example",
+      "role": "DNS provider",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00726",
+        "ev-00734",
+        "ev-00741",
+        "ev-00748"
+      ]
+    },
+    {
+      "type": "analytics",
+      "value": "G-EX37592422",
+      "value_defanged": "G-EX37592422",
+      "role": "Tracking ID (shared by the operator's sites)",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00728",
+        "ev-00743",
+        "ev-00757",
+        "ev-00765"
+      ]
+    },
+    {
+      "type": "kit",
+      "value": "kit-96a2350266d3",
+      "value_defanged": "kit-96a2350266d3",
+      "role": "Phishing kit fingerprint",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00723",
+        "ev-00731",
+        "ev-00738",
+        "ev-00745"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-1454141585c0926e",
+      "value_defanged": "sha256-1454141585c0926e",
+      "role": "TLS certificate",
+      "first_seen": "2026-08-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00787"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-4c949b04310c296b",
+      "value_defanged": "sha256-4c949b04310c296b",
+      "role": "TLS certificate",
+      "first_seen": "2026-08-06",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00727"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-6ca15c024fd2287b",
+      "value_defanged": "sha256-6ca15c024fd2287b",
+      "role": "TLS certificate",
+      "first_seen": "2026-07-31",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00814"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-961751b70528cbcc",
+      "value_defanged": "sha256-961751b70528cbcc",
+      "role": "TLS certificate",
+      "first_seen": "2026-07-17",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00820"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-adb34d88db8c6df5",
+      "value_defanged": "sha256-adb34d88db8c6df5",
+      "role": "TLS certificate",
+      "first_seen": "2026-06-11",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00808"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-c4306d435f132f40",
+      "value_defanged": "sha256-c4306d435f132f40",
+      "role": "TLS certificate",
+      "first_seen": "2026-07-04",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00794",
+        "ev-00801"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-f728b716bcfe11a3",
+      "value_defanged": "sha256-f728b716bcfe11a3",
+      "role": "TLS certificate",
+      "first_seen": "2026-06-28",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00764",
+        "ev-00772",
+        "ev-00780"
+      ]
+    },
+    {
+      "type": "cert",
+      "value": "sha256-fab473926afea94b",
+      "value_defanged": "sha256-fab473926afea94b",
+      "role": "TLS certificate",
+      "first_seen": "2026-06-17",
+      "last_seen": "2026-09-07",
+      "evidence_ids": [
+        "ev-00735",
+        "ev-00742",
+        "ev-00749",
+        "ev-00756"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-06-11",
+      "event": "First scam website seen: like-and-earn-hub1[.]example",
+      "evidence_ids": []
+    },
+    {
+      "date": "2026-06-16",
+      "event": "4 victim report(s) linking a phone to a UPI ID (Jun 2026)",
+      "evidence_ids": [
+        "ev-00716",
+        "ev-00714",
+        "ev-00717",
+        "ev-00720"
+      ]
+    },
+    {
+      "date": "2026-07-08",
+      "event": "3 payment page(s) captured collecting to UPI IDs (Jul 2026)",
+      "evidence_ids": [
+        "ev-00736",
+        "ev-00796",
+        "ev-00766"
+      ]
+    },
+    {
+      "date": "2026-07-18",
+      "event": "2 victim report(s) linking a phone to a UPI ID (Jul 2026)",
+      "evidence_ids": [
+        "ev-00721",
+        "ev-00718"
+      ]
+    },
+    {
+      "date": "2026-08-02",
+      "event": "7 payment page(s) captured collecting to UPI IDs (Aug 2026)",
+      "evidence_ids": [
+        "ev-00744",
+        "ev-00802",
+        "ev-00809",
+        "ev-00729",
+        "ev-00758"
+      ]
+    },
+    {
+      "date": "2026-08-14",
+      "event": "3 victim report(s) linking a phone to a UPI ID (Aug 2026)",
+      "evidence_ids": [
+        "ev-00719",
+        "ev-00715",
+        "ev-00713"
+      ]
+    },
+    {
+      "date": "2026-09-05",
+      "event": "3 payment page(s) captured collecting to UPI IDs (Sep 2026)",
+      "evidence_ids": [
+        "ev-00774",
+        "ev-00781",
+        "ev-00788"
+      ]
+    },
+    {
+      "date": "2026-09-06",
+      "event": "1 victim report(s) linking a phone to a UPI ID (Sep 2026)",
+      "evidence_ids": [
+        "ev-00722"
+      ]
+    },
+    {
+      "date": "2026-09-07",
+      "event": "Last activity seen: like-and-earn-hub1[.]example",
+      "evidence_ids": []
+    }
+  ],
+  "actions": [
+    {
+      "party": "Cyber police / 1930 helpline",
+      "action": "Ask the payment providers (demobank, examplepay, testupi) to place a debit freeze on the 7 UPI IDs and preserve their records.",
+      "indicators": [
+        "earn.wallet7140@testupi",
+        "task.deposit1210@examplepay",
+        "task.deposit2529@examplepay",
+        "task.deposit4137@testupi",
+        "task.deposit9430@examplepay",
+        "vip.upgrade5444@examplepay",
+        "vip.upgrade6688@demobank"
+      ],
+      "priority": 1
+    },
+    {
+      "party": "Domain registrars and hosting providers",
+      "action": "Request suspension of the 14 scam websites (draft emails included).",
+      "indicators": [
+        "earn-daily-india87.example",
+        "like-and-earn-hub1.example",
+        "like-and-earn-work45.example",
+        "parttime-tasks-pro47.example",
+        "parttime-tasks-pro76.example",
+        "parttime-tasks-work19.example",
+        "rate-and-earn-club37.example",
+        "rate-and-earn-hub34.example",
+        "rate-and-earn-zone67.example",
+        "task-earn-club24.example",
+        "task-earn-hub10.example",
+        "task-earn-online62.example",
+        "task-earn-online66.example",
+        "task-earn-pro51.example"
+      ],
+      "priority": 2
+    },
+    {
+      "party": "Telecom operators (via Chakshu / Sanchar Saathi)",
+      "action": "Report the 4 phone numbers used to contact victims for verification and blocking.",
+      "indicators": [
+        "+91 55117 61052",
+        "+91 55543 51471",
+        "+91 55745 63011",
+        "+91 55789 25506"
+      ],
+      "priority": 3
+    },
+    {
+      "party": "DNS provider",
+      "action": "Ask the DNS provider to stop serving the operator's zones.",
+      "indicators": [
+        "ns1.edge15-dns.example",
+        "ns2.edge15-dns.example"
+      ],
+      "priority": 4
+    },
+    {
+      "party": "Public awareness teams",
+      "action": "Warn the public about \"Part-time task job\" messages, using defanged examples from this file.",
+      "indicators": [
+        "earn-daily-india87.example",
+        "like-and-earn-hub1.example",
+        "like-and-earn-work45.example"
+      ],
+      "priority": 5
+    }
+  ],
+  "takedown_drafts": [
+    {
+      "to": "abuse@demobank.example",
+      "subject": "[Part-time task job] Request to freeze and review 1 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Part-time task job\" scam:\n\n  - vip.upgrade6688@demobank\n\nEvidence references: ev-00715, ev-00758, ev-00815.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@examplepay.example",
+      "subject": "[Part-time task job] Request to freeze and review 4 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Part-time task job\" scam:\n\n  - task.deposit1210@examplepay\n  - task.deposit2529@examplepay\n  - task.deposit9430@examplepay\n  - vip.upgrade5444@examplepay\n\nEvidence references: ev-00713, ev-00714, ev-00717, ev-00718, ev-00721, ev-00722.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@testupi.example",
+      "subject": "[Part-time task job] Request to freeze and review 2 UPI IDs",
+      "body": "Hello,\n\nThe following UPI IDs were captured on scam payment pages and/or named in victim reports as part of a coordinated \"Part-time task job\" scam:\n\n  - earn.wallet7140@testupi\n  - task.deposit4137@testupi\n\nEvidence references: ev-00716, ev-00719, ev-00720, ev-00750, ev-00802, ev-00809.\n\nWe request that you review these accounts, apply your fraud controls, and preserve transaction records for law enforcement. Please treat this as an unverified report until you confirm it on your side.\n\nThank you."
+    },
+    {
+      "to": "abuse@edge15-dns.example",
+      "subject": "[Part-time task job] 14 phishing domains on your service",
+      "body": "Hello,\n\nThe domains below impersonate official services and collect payments from victims. They share a tracking ID, certificates and payment accounts, which indicates a single operation:\n\n  - earn-daily-india87[.]example\n  - like-and-earn-hub1[.]example\n  - like-and-earn-work45[.]example\n  - parttime-tasks-pro47[.]example\n  - parttime-tasks-pro76[.]example\n  - parttime-tasks-work19[.]example\n  - rate-and-earn-club37[.]example\n  - rate-and-earn-hub34[.]example\n  - rate-and-earn-zone67[.]example\n  - task-earn-club24[.]example\n  - task-earn-hub10[.]example\n  - task-earn-online62[.]example\n  - task-earn-online66[.]example\n  - task-earn-pro51[.]example\n\nEvidence references: ev-00723, ev-00724, ev-00725, ev-00726, ev-00727, ev-00728.\n\nPlease review and suspend them under your abuse policy, and preserve logs.\n\nThank you."
+    }
+  ],
+  "not_included": {
+    "Sites only sharing a busy hosting server or kit": 65,
+    "Awareness pages that only mention a number as a warning": 2
+  },
+  "not_included_examples": [
+    "ace-driving-school[.]example: only link is shared ip 203.0.113.147, used by 28 others",
+    "cyber-safety-hub[.]example: only names vip.upgrade5444@examplepay in a warning; mentioning is not using"
+  ],
+  "flagged_pages": [
+    "earn-daily-india87.example"
+  ],
+  "limitations": [
+    "All data is from a synthetic test world; no real people, numbers or sites.",
+    "Links show shared infrastructure and payment details, not who runs them.",
+    "Confidence reflects how specific the shared evidence is. Verify each indicator with the provider before acting.",
+    "Page text is treated as data. Instructions found on scam pages were ignored."
+  ],
+  "evidence": [
+    {
+      "id": "ev-00713",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55117 61052",
+      "object": "task.deposit9430@examplepay",
+      "observed_at": "2026-08-29",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00714",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55117 61052",
+      "object": "vip.upgrade5444@examplepay",
+      "observed_at": "2026-06-19",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00715",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55117 61052",
+      "object": "vip.upgrade6688@demobank",
+      "observed_at": "2026-08-24",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00716",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55543 51471",
+      "object": "earn.wallet7140@testupi",
+      "observed_at": "2026-06-16",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00717",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55543 51471",
+      "object": "task.deposit2529@examplepay",
+      "observed_at": "2026-06-20",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00718",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55543 51471",
+      "object": "task.deposit9430@examplepay",
+      "observed_at": "2026-07-26",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00719",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55745 63011",
+      "object": "earn.wallet7140@testupi",
+      "observed_at": "2026-08-14",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00720",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55745 63011",
+      "object": "task.deposit4137@testupi",
+      "observed_at": "2026-06-24",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00721",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55789 25506",
+      "object": "task.deposit1210@examplepay",
+      "observed_at": "2026-07-18",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00722",
+      "source": "victim_report",
+      "relation": "phone_linked_upi",
+      "subject": "+91 55789 25506",
+      "object": "task.deposit9430@examplepay",
+      "observed_at": "2026-09-06",
+      "detail": "victim report: caller asked for payment to this UPI ID"
+    },
+    {
+      "id": "ev-00723",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "rate-and-earn-club37.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-08-30",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00724",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "rate-and-earn-club37.example",
+      "object": "203.0.113.97",
+      "observed_at": "2026-09-05",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00725",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "rate-and-earn-club37.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-08-16",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00726",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "rate-and-earn-club37.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-08-20",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00727",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "rate-and-earn-club37.example",
+      "object": "sha256-4c949b04310c296b",
+      "observed_at": "2026-08-19",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00728",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "rate-and-earn-club37.example",
+      "object": "G-EX37592422",
+      "observed_at": "2026-09-07",
+      "detail": ""
+    },
+    {
+      "id": "ev-00729",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "rate-and-earn-club37.example",
+      "object": "task.deposit1210@examplepay",
+      "observed_at": "2026-08-15",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00730",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "rate-and-earn-club37.example",
+      "object": "+91 55745 63011",
+      "observed_at": "2026-08-20",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00731",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "task-earn-club24.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-08-26",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00732",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "task-earn-club24.example",
+      "object": "198.51.100.179",
+      "observed_at": "2026-07-24",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00733",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "task-earn-club24.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-06-25",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00734",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "task-earn-club24.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-07-19",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00735",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "task-earn-club24.example",
+      "object": "sha256-fab473926afea94b",
+      "observed_at": "2026-07-27",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00736",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "task-earn-club24.example",
+      "object": "task.deposit1210@examplepay",
+      "observed_at": "2026-07-08",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00737",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "task-earn-club24.example",
+      "object": "+91 55745 63011",
+      "observed_at": "2026-07-18",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00738",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "parttime-tasks-pro47.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-08-09",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00739",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "parttime-tasks-pro47.example",
+      "object": "192.0.2.33",
+      "observed_at": "2026-08-24",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00740",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parttime-tasks-pro47.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-08-12",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00741",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parttime-tasks-pro47.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-08-06",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00742",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "parttime-tasks-pro47.example",
+      "object": "sha256-fab473926afea94b",
+      "observed_at": "2026-07-11",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00743",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "parttime-tasks-pro47.example",
+      "object": "G-EX37592422",
+      "observed_at": "2026-07-08",
+      "detail": ""
+    },
+    {
+      "id": "ev-00744",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "parttime-tasks-pro47.example",
+      "object": "task.deposit1210@examplepay",
+      "observed_at": "2026-08-02",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00745",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "rate-and-earn-hub34.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-06-29",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00746",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "rate-and-earn-hub34.example",
+      "object": "203.0.113.97",
+      "observed_at": "2026-09-02",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00747",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "rate-and-earn-hub34.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-09-02",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00748",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "rate-and-earn-hub34.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-08-10",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00749",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "rate-and-earn-hub34.example",
+      "object": "sha256-fab473926afea94b",
+      "observed_at": "2026-07-17",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00750",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "rate-and-earn-hub34.example",
+      "object": "earn.wallet7140@testupi",
+      "observed_at": "2026-08-29",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00751",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "rate-and-earn-hub34.example",
+      "object": "+91 55745 63011",
+      "observed_at": "2026-08-28",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00752",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "task-earn-pro51.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-09-04",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00753",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "task-earn-pro51.example",
+      "object": "198.51.100.179",
+      "observed_at": "2026-07-17",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00754",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "task-earn-pro51.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-08-07",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00755",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "task-earn-pro51.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-08-10",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00756",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "task-earn-pro51.example",
+      "object": "sha256-fab473926afea94b",
+      "observed_at": "2026-08-03",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00757",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "task-earn-pro51.example",
+      "object": "G-EX37592422",
+      "observed_at": "2026-07-09",
+      "detail": ""
+    },
+    {
+      "id": "ev-00758",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "task-earn-pro51.example",
+      "object": "vip.upgrade6688@demobank",
+      "observed_at": "2026-08-20",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00759",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "task-earn-pro51.example",
+      "object": "+91 55117 61052",
+      "observed_at": "2026-08-29",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00760",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "task-earn-online66.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-08-24",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00761",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "task-earn-online66.example",
+      "object": "192.0.2.33",
+      "observed_at": "2026-07-16",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00762",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "task-earn-online66.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-08-28",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00763",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "task-earn-online66.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-08-12",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00764",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "task-earn-online66.example",
+      "object": "sha256-f728b716bcfe11a3",
+      "observed_at": "2026-09-02",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00765",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "task-earn-online66.example",
+      "object": "G-EX37592422",
+      "observed_at": "2026-08-02",
+      "detail": ""
+    },
+    {
+      "id": "ev-00766",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "task-earn-online66.example",
+      "object": "task.deposit2529@examplepay",
+      "observed_at": "2026-07-31",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00767",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "task-earn-online66.example",
+      "object": "+91 55543 51471",
+      "observed_at": "2026-07-20",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00768",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "parttime-tasks-pro76.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-08-25",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00769",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "parttime-tasks-pro76.example",
+      "object": "203.0.113.97",
+      "observed_at": "2026-07-18",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00770",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parttime-tasks-pro76.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-08-25",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00771",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parttime-tasks-pro76.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-08-10",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00772",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "parttime-tasks-pro76.example",
+      "object": "sha256-f728b716bcfe11a3",
+      "observed_at": "2026-08-03",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00773",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "parttime-tasks-pro76.example",
+      "object": "G-EX37592422",
+      "observed_at": "2026-08-20",
+      "detail": ""
+    },
+    {
+      "id": "ev-00774",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "parttime-tasks-pro76.example",
+      "object": "vip.upgrade5444@examplepay",
+      "observed_at": "2026-09-05",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00775",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "parttime-tasks-pro76.example",
+      "object": "+91 55789 25506",
+      "observed_at": "2026-07-07",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00776",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "task-earn-hub10.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-09-04",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00777",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "task-earn-hub10.example",
+      "object": "198.51.100.179",
+      "observed_at": "2026-08-19",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00778",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "task-earn-hub10.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-08-20",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00779",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "task-earn-hub10.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-08-20",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00780",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "task-earn-hub10.example",
+      "object": "sha256-f728b716bcfe11a3",
+      "observed_at": "2026-09-06",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00781",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "task-earn-hub10.example",
+      "object": "vip.upgrade5444@examplepay",
+      "observed_at": "2026-09-05",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00782",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "task-earn-hub10.example",
+      "object": "+91 55543 51471",
+      "observed_at": "2026-08-25",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00783",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "earn-daily-india87.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-08-26",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00784",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "earn-daily-india87.example",
+      "object": "192.0.2.33",
+      "observed_at": "2026-08-31",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00785",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "earn-daily-india87.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-09-06",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00786",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "earn-daily-india87.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-08-24",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00787",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "earn-daily-india87.example",
+      "object": "sha256-1454141585c0926e",
+      "observed_at": "2026-08-30",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00788",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "earn-daily-india87.example",
+      "object": "task.deposit2529@examplepay",
+      "observed_at": "2026-09-07",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00789",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "earn-daily-india87.example",
+      "object": "+91 55543 51471",
+      "observed_at": "2026-08-18",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00790",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "parttime-tasks-work19.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-09-07",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00791",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "parttime-tasks-work19.example",
+      "object": "203.0.113.97",
+      "observed_at": "2026-08-16",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00792",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parttime-tasks-work19.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-08-31",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00793",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "parttime-tasks-work19.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-07-12",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00794",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "parttime-tasks-work19.example",
+      "object": "sha256-c4306d435f132f40",
+      "observed_at": "2026-08-28",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00795",
+      "source": "page_crawl",
+      "relation": "embeds_analytics",
+      "subject": "parttime-tasks-work19.example",
+      "object": "G-EX37592422",
+      "observed_at": "2026-08-20",
+      "detail": ""
+    },
+    {
+      "id": "ev-00796",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "parttime-tasks-work19.example",
+      "object": "vip.upgrade5444@examplepay",
+      "observed_at": "2026-07-09",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00797",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "task-earn-online62.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-08-20",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00798",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "task-earn-online62.example",
+      "object": "198.51.100.179",
+      "observed_at": "2026-08-25",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-00799",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "task-earn-online62.example",
+      "object": "ns1.edge15-dns.example",
+      "observed_at": "2026-08-06",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00800",
+      "source": "dns_snapshot",
+      "relation": "uses_nameserver",
+      "subject": "task-earn-online62.example",
+      "object": "ns2.edge15-dns.example",
+      "observed_at": "2026-08-14",
+      "detail": "NS record"
+    },
+    {
+      "id": "ev-00801",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "task-earn-online62.example",
+      "object": "sha256-c4306d435f132f40",
+      "observed_at": "2026-08-12",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00802",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "task-earn-online62.example",
+      "object": "task.deposit4137@testupi",
+      "observed_at": "2026-08-03",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00803",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "task-earn-online62.example",
+      "object": "+91 55745 63011",
+      "observed_at": "2026-09-01",
+      "detail": "phone on payment page"
+    },
+    {
+      "id": "ev-00804",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "like-and-earn-hub1.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-08-23",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00808",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "like-and-earn-hub1.example",
+      "object": "sha256-adb34d88db8c6df5",
+      "observed_at": "2026-07-28",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00809",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "like-and-earn-hub1.example",
+      "object": "task.deposit4137@testupi",
+      "observed_at": "2026-08-11",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00810",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "like-and-earn-work45.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-08-08",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00814",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "like-and-earn-work45.example",
+      "object": "sha256-6ca15c024fd2287b",
+      "observed_at": "2026-08-05",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00815",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "like-and-earn-work45.example",
+      "object": "vip.upgrade6688@demobank",
+      "observed_at": "2026-08-24",
+      "detail": "UPI ID on payment page"
+    },
+    {
+      "id": "ev-00816",
+      "source": "page_crawl",
+      "relation": "uses_kit",
+      "subject": "rate-and-earn-zone67.example",
+      "object": "kit-96a2350266d3",
+      "observed_at": "2026-08-31",
+      "detail": "page template hash"
+    },
+    {
+      "id": "ev-00820",
+      "source": "tls_scan",
+      "relation": "serves_cert",
+      "subject": "rate-and-earn-zone67.example",
+      "object": "sha256-961751b70528cbcc",
+      "observed_at": "2026-08-23",
+      "detail": "TLS certificate"
+    },
+    {
+      "id": "ev-00821",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "rate-and-earn-zone67.example",
+      "object": "+91 55745 63011",
+      "observed_at": "2026-07-17",
+      "detail": "phone on payment page"
+    }
+  ]
+}
