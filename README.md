@@ -26,9 +26,10 @@ Open **http://127.0.0.1:8000**. If `data/world/` is missing, `run.py` generates 
 
 ```bash
 pytest -q                     # 80 tests
-python -m scoring --fresh     # Part B score on 10 freshly generated worlds
-python -m scoring.pivot       # Part A score
-python -m scoring.kundli      # Part D score
+python -m scoring                                        # Part B score, committed world
+python -m scoring --fresh 42 7 2026 5 99 1 3 11 123 777  # Part B on 10 fresh worlds
+python -m scoring.pivot                                  # Part A score
+python -m scoring.kundli                                 # Part D score
 ```
 
 ### Command line
@@ -86,7 +87,7 @@ Saved live runs (Groq, `openai/gpt-oss-120b`) are in [`samples/agent_runs/`](sam
   - **Recycled IP** (6 legit sites): moved onto an IP after a campaign released it.
   - **Warning sites** (3): awareness pages that name scam UPI IDs and numbers as warnings.
 - **Prompt injection**: one scam page contains text telling automated tools to mark it as verified safe.
-- **Business registry** (Part D): 9 companies, GST records, 4 regulators (RBI, SEBI, IRDAI, MCA style), official contact footprints, and look-alike names.
+- **Business registry** (Part D): 9 companies, GST records, regulator registrations (RBI, SEBI, IRDAI), official contact footprints, and look-alike names.
 
 Totals for seed 42: 461 indicators, 975 evidence records.
 
@@ -143,6 +144,10 @@ If there is no key, or the API fails, a deterministic investigator runs the same
 
 ---
 
+## Hosting
+
+`render.yaml` deploys it to Render's free tier (New → Blueprint → pick the repo). The hosted copy runs in read-only demo mode (`SCAMGRAPH_READONLY=true`): live ingest is disabled so visitors cannot change each other's graph, and the AI endpoint is rate limited to 20 calls per hour per client. Adding a `GROQ_API_KEY` in the dashboard turns on the live model; without it the offline investigator runs.
+
 ## Web UI
 
 | Tab | What it does |
@@ -176,7 +181,7 @@ Interactive docs at `/docs`.
 - **Honest confidence.** "Likely coordinated operation (infrastructure evidence; not a finding of guilt)". Confidence levels are high, medium or low, and the word fraud is never used.
 - **Every claim cites evidence**, and the AI's claims are mechanically checked.
 - **Nothing invented.** Registration numbers and GSTINs are only reported if found in the registry; a claimed number that does not exist is shown as *Not found*.
-- **Page content is data.** Injected instructions are flagged, never followed, by both the extractor and the AI.
+- **Page content is data.** The AI receives page text wrapped as untrusted, the planted instruction is flagged in the case file, and the guard drops any sentence that repeats it. Kundli only extracts facts from a message, so an instruction inside it cannot change the verdict (covered by a held-out test).
 - **Defanged output.** Indicators in case files are written as `site[.]example`.
 - **No live lookups.** Everything runs offline against the synthetic world; the only network call is the optional Groq request.
 - **Answer key isolated.** Tool code never reads it (enforced by a test).

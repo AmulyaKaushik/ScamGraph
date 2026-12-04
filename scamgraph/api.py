@@ -1,6 +1,9 @@
 """HTTP API and static web UI."""
 
-from fastapi import FastAPI, HTTPException, Query, Response
+import time
+from collections import defaultdict, deque
+
+from fastapi import FastAPI, HTTPException, Query, Request, Response
 from fastapi.staticfiles import StaticFiles
 
 from pydantic import BaseModel
@@ -8,7 +11,7 @@ from pydantic import BaseModel
 from scamgraph import __version__
 from scamgraph.agent import InvestigationRun, Investigator
 from scamgraph.business import KundliReport
-from scamgraph.config import SAMPLES_DIR, WEB_DIR
+from scamgraph.config import AI_LIMIT_PER_HOUR, READ_ONLY, SAMPLES_DIR, WEB_DIR
 from scamgraph.casefile import CaseFile
 from scamgraph.casefile_pdf import render_pdf
 from scamgraph.cluster import CampaignProfile
@@ -25,7 +28,7 @@ app = FastAPI(title="ScamGraph", version=__version__)
 
 @app.get("/api/health")
 def health() -> dict:
-    return {"status": "ok", "version": __version__}
+    return {"status": "ok", "version": __version__, "read_only": READ_ONLY}
 
 
 @app.get("/api/pivot", response_model=PivotResult)
@@ -111,8 +114,24 @@ class InvestigateRequest(BaseModel):
     seed: str
 
 
+_ai_calls: dict[str, deque] = defaultdict(deque)
+
+
+def _within_ai_limit(client: str) -> bool:
+    """Sliding one-hour window per client, so a public demo cannot drain the API quota."""
+    now, calls = time.time(), _ai_calls[client]
+    while calls and now - calls[0] > 3600:
+        calls.popleft()
+    if len(calls) >= AI_LIMIT_PER_HOUR:
+        return False
+    calls.append(now)
+    return True
+
+
 @app.post("/api/investigate", response_model=InvestigationRun)
-def investigate(request: InvestigateRequest):
+def investigate(request: InvestigateRequest, http: Request):
+    if not _within_ai_limit(http.client.host if http.client else "unknown"):
+        raise HTTPException(status_code=429, detail="AI investigator limit reached for this hour. Try again later.")
     if resolve_seed(get_graph(), request.seed) is None:
         raise HTTPException(status_code=404, detail=f"Unknown indicator: {request.seed}")
     return Investigator().run(request.seed)
@@ -126,6 +145,8 @@ class IngestRequest(BaseModel):
 @app.post("/api/ingest")
 def ingest_records(request: IngestRequest) -> dict:
     """Bonus: add new observations to the running graph without rebuilding it."""
+    if READ_ONLY:
+        raise HTTPException(status_code=403, detail="Adding data is disabled on the public demo. Run it locally to try it.")
     try:
         return ingest(request.indicators, request.evidence)
     except ValueError as exc:

@@ -1,0 +1,16 @@
+# One-click deploy on Render: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: scamgraph
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py --host 0.0.0.0
+    healthCheckPath: /api/health
+    envVars:
+      - key: SCAMGRAPH_READONLY
+        value: "true"
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: GROQ_API_KEY      # optional: leave empty and the AI runs in offline mode
+        sync: false

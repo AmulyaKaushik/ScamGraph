@@ -1,6 +1,7 @@
 """One-command start: python run.py"""
 
 import argparse
+import os
 
 import uvicorn
 
@@ -9,8 +10,8 @@ from scamgraph.loader import world_exists
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Start ScamGraph.")
-    parser.add_argument("--host", default="127.0.0.1")
-    parser.add_argument("--port", type=int, default=8000)
+    parser.add_argument("--host", default=os.getenv("HOST", "127.0.0.1"))
+    parser.add_argument("--port", type=int, default=int(os.getenv("PORT", "8000")))
     parser.add_argument("--regenerate", action="store_true", help="rebuild the world first")
     parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()

@@ -59,3 +59,20 @@ def test_ingest_rejects_dangling_evidence(fresh_graph):
                          "subject": "domain:nowhere.example", "object": "ip:192.0.2.1",
                          "observed_at": "2026-12-01"}]}
     assert client.post("/api/ingest", json=bad).status_code == 422
+
+
+def test_public_demo_mode_blocks_ingest(monkeypatch):
+    import scamgraph.api as api
+    monkeypatch.setattr(api, "READ_ONLY", True)
+    assert client.post("/api/ingest", json={}).status_code == 403
+    assert client.get("/api/health").json()["read_only"] is True
+
+
+def test_ai_endpoint_is_rate_limited(monkeypatch):
+    import scamgraph.api as api
+    monkeypatch.setattr(api, "AI_LIMIT_PER_HOUR", 2)
+    api._ai_calls.clear()
+    seed = "earn-daily-india87.example"
+    codes = [client.post("/api/investigate", json={"seed": seed}).status_code for _ in range(3)]
+    api._ai_calls.clear()
+    assert codes == [200, 200, 429]
