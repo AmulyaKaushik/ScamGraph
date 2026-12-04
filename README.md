@@ -4,6 +4,10 @@
 
 **Live demo: https://scamgraph-jkjg.onrender.com/** (read-only public copy; the free instance sleeps when idle, so the first load can take a minute)
 
+[![ScamGraph demo preview](demo/preview.gif)](demo/ScamGraph-demo.mp4)
+
+**Demo video:** [demo/ScamGraph-demo.mp4](demo/ScamGraph-demo.mp4), a 2-minute walkthrough of all four parts (recorded from a local run, so the AI step shows the offline mode). Click the preview above to open it.
+
 Paste a scam link, UPI ID or phone number. ScamGraph maps everything it is linked to, shows the evidence for every link, refuses links that only *look* related, groups the infrastructure into campaigns, and writes a case file a police officer can act on. It also checks whether a business named in a message is real.
 
 Built for the EnfoldAI hackathon, Scam Graph track. **All four parts (A, B, C, D) work**, plus an AI investigator, an interactive graph explorer, takedown email drafts and live data ingest.
@@ -27,7 +31,7 @@ Open **http://127.0.0.1:8000**. If `data/world/` is missing, `run.py` generates 
 **Optional AI:** copy `.env.example` to `.env` and add a `GROQ_API_KEY`. Without a key, the AI investigator runs in offline mode with the same tools, so nothing breaks.
 
 ```bash
-pytest -q                     # 82 tests
+pytest -q                     # 84 tests
 python -m scoring                                        # Part B score, committed world
 python -m scoring --fresh 42 7 2026 5 99 1 3 11 123 777  # Part B on 10 fresh worlds
 python -m scoring.pivot                                  # Part A score
@@ -209,8 +213,9 @@ scamgraph/            the tool: graph, pivot, cluster, casefile(+pdf), business,
 scoring/              B-cubed (Part B), pivot (Part A), Kundli (Part D), stress test
 results/              saved Part B scores
 samples/              case files (PDF + JSON), Kundli reports, saved AI runs
+demo/                 2-minute walkthrough video and a preview GIF
 web/                  UI (HTML/CSS/JS, vendored Cytoscape.js)
-tests/                82 tests
+tests/                84 tests
 ```
 
 Stack: Python 3.12, FastAPI, NetworkX, ReportLab, Pydantic, Groq (optional), Cytoscape.js.

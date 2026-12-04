@@ -112,3 +112,25 @@ def test_guard_rejects_evidence_that_does_not_involve_the_indicator():
                  if i.value.endswith("@examplepay") and i.id not in get_campaign("K2").members)
     kept, removed = _live_guard(f"{other.value} is linked to the seed [ev-00783].")
     assert kept == "" and "does not involve" in removed[0].reason
+
+
+def test_normalise_rewrites_citation_format_but_not_content():
+    from scamgraph.agent import normalise
+    assert normalise("Linked [evidence ev-00783, ev-00786] and [campaign/K2].") == \
+        "Linked [ev-00783][ev-00786] and [campaign/K2]."
+    assert normalise("see [evidence ev-00782]") == "see [ev-00782]"
+    assert normalise("x‑y z") == "x-y z"
+    assert normalise("[pages_with_instructions]") == "[pages_with_instructions]"
+
+
+def test_loose_citations_pass_the_guard_only_when_the_evidence_is_real():
+    from scamgraph.agent import Toolbox, normalise
+    seed = "earn-daily-india87.example"
+    box = Toolbox()
+    box.call("pivot", {"seed": seed}); box.call("get_campaign", {"indicator": seed})
+    values = {i.value.lower() for i in get_graph().indicators.values()}
+    good, _ = guard(normalise(f"{seed} uses kit-96a2350266d3 [evidence ev-00783]."),
+                    box.returned, values, box.support)
+    fake, removed = guard(normalise(f"{seed} uses kit-96a2350266d3 [evidence ev-00001]."),
+                          box.returned, values, box.support)
+    assert good and not fake and "no tool returned" in removed[0].reason

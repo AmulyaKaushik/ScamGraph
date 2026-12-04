@@ -199,6 +199,18 @@ class Toolbox:
 
 # --- evidence guard ------------------------------------------------------------
 
+_REF = r"(?:ev-\d{5}|campaign/K\d+)"
+LOOSE_CITATION = re.compile(
+    rf"\[\s*(?:evidence(?: ids?)?|ev\.?)?\s*:?\s*({_REF}(?:\s*[,;]\s*(?:evidence\s+)?{_REF})*)\s*\]", re.I)
+
+
+def normalise(text: str) -> str:
+    """Models vary the citation format ("[evidence ev-00783, ev-00786]") and use odd
+    hyphens and spaces. Rewrite the format only; the guard still checks every ID."""
+    text = text.translate({0x2010: "-", 0x2011: "-", 0x202F: " ", 0x00A0: " ", 0x2009: " "})
+    return LOOSE_CITATION.sub(lambda m: "".join(f"[{r}]" for r in re.findall(_REF, m.group(1))), text)
+
+
 def split_sentences(text: str) -> list[str]:
     parts = re.split(r"(?<=[.!?\]])\s+(?=[A-Z0-9\-•*])|\n+", text.strip())
     return [p.strip() for p in parts if p.strip()]
@@ -330,7 +342,7 @@ class Investigator:
             msg = client.chat.completions.create(model=self.model, messages=messages,
                                                  temperature=0.1, max_tokens=MAX_TOKENS,
                                                  reasoning_effort="low").choices[0].message
-        narrative = (msg.content or "").replace("\u2011", "-").replace("\u2010", "-")
+        narrative = normalise(msg.content or "")
         if not narrative.strip():
             raise RuntimeError("model returned an empty report")
 
