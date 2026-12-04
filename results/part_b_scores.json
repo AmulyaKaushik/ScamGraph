@@ -1,0 +1,130 @@
+{
+  "seed 42": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "campaigns_planted": 5,
+    "campaigns_found": 5,
+    "decoys_pulled_in": 0,
+    "background_pulled_in": 0,
+    "naive_f1": 0.1701,
+    "f1_with_3_false_reports": 1.0,
+    "f1_with_10_false_reports": 0.9688
+  },
+  "seed 7": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "campaigns_planted": 5,
+    "campaigns_found": 5,
+    "decoys_pulled_in": 0,
+    "background_pulled_in": 0,
+    "naive_f1": 0.1707,
+    "f1_with_3_false_reports": 1.0,
+    "f1_with_10_false_reports": 0.993
+  },
+  "seed 2026": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "campaigns_planted": 5,
+    "campaigns_found": 5,
+    "decoys_pulled_in": 0,
+    "background_pulled_in": 0,
+    "naive_f1": 0.1708,
+    "f1_with_3_false_reports": 0.993,
+    "f1_with_10_false_reports": 1.0
+  },
+  "seed 5": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "campaigns_planted": 5,
+    "campaigns_found": 5,
+    "decoys_pulled_in": 0,
+    "background_pulled_in": 0,
+    "naive_f1": 0.1771,
+    "f1_with_3_false_reports": 1.0,
+    "f1_with_10_false_reports": 0.9933
+  },
+  "seed 99": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "campaigns_planted": 5,
+    "campaigns_found": 5,
+    "decoys_pulled_in": 0,
+    "background_pulled_in": 0,
+    "naive_f1": 0.1738,
+    "f1_with_3_false_reports": 1.0,
+    "f1_with_10_false_reports": 1.0
+  },
+  "seed 1": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "campaigns_planted": 5,
+    "campaigns_found": 5,
+    "decoys_pulled_in": 0,
+    "background_pulled_in": 0,
+    "naive_f1": 0.1687,
+    "f1_with_3_false_reports": 1.0,
+    "f1_with_10_false_reports": 1.0
+  },
+  "seed 3": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "campaigns_planted": 5,
+    "campaigns_found": 5,
+    "decoys_pulled_in": 0,
+    "background_pulled_in": 0,
+    "naive_f1": 0.1692,
+    "f1_with_3_false_reports": 1.0,
+    "f1_with_10_false_reports": 1.0
+  },
+  "seed 11": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "campaigns_planted": 5,
+    "campaigns_found": 5,
+    "decoys_pulled_in": 0,
+    "background_pulled_in": 0,
+    "naive_f1": 0.1728,
+    "f1_with_3_false_reports": 1.0,
+    "f1_with_10_false_reports": 1.0
+  },
+  "seed 123": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "campaigns_planted": 5,
+    "campaigns_found": 5,
+    "decoys_pulled_in": 0,
+    "background_pulled_in": 0,
+    "naive_f1": 0.1725,
+    "f1_with_3_false_reports": 0.9931,
+    "f1_with_10_false_reports": 0.9931
+  },
+  "seed 777": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "campaigns_planted": 5,
+    "campaigns_found": 5,
+    "decoys_pulled_in": 0,
+    "background_pulled_in": 0,
+    "naive_f1": 0.1695,
+    "f1_with_3_false_reports": 1.0,
+    "f1_with_10_false_reports": 1.0
+  },
+  "mean": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "naive_f1": 0.1715,
+    "f1_with_3_false_reports": 0.9986,
+    "f1_with_10_false_reports": 0.9948
+  }
+}
