@@ -2,6 +2,8 @@
 
 **From one scam link to the operation behind it.**
 
+**Live demo: https://scamgraph-jkjg.onrender.com/** (read-only public copy; the free instance sleeps when idle, so the first load can take a minute)
+
 Paste a scam link, UPI ID or phone number. ScamGraph maps everything it is linked to, shows the evidence for every link, refuses links that only *look* related, groups the infrastructure into campaigns, and writes a case file a police officer can act on. It also checks whether a business named in a message is real.
 
 Built for the EnfoldAI hackathon, Scam Graph track. **All four parts (A, B, C, D) work**, plus an AI investigator, an interactive graph explorer, takedown email drafts and live data ingest.
@@ -25,7 +27,7 @@ Open **http://127.0.0.1:8000**. If `data/world/` is missing, `run.py` generates 
 **Optional AI:** copy `.env.example` to `.env` and add a `GROQ_API_KEY`. Without a key, the AI investigator runs in offline mode with the same tools, so nothing breaks.
 
 ```bash
-pytest -q                     # 80 tests
+pytest -q                     # 82 tests
 python -m scoring                                        # Part B score, committed world
 python -m scoring --fresh 42 7 2026 5 99 1 3 11 123 777  # Part B on 10 fresh worlds
 python -m scoring.pivot                                  # Part A score
@@ -157,7 +159,7 @@ If there is no key, or the API fails, a deterministic investigator runs the same
 | Business Kundli | Paste a message or pick a sample; verdict, trust score, every check with its source |
 | Add data | Live ingest |
 
-Cytoscape.js is vendored in `web/vendor/` (MIT), so the UI needs no internet. All API text is escaped before display, so scam page content is never rendered as markup.
+On the live demo, *Add data* is disabled and the AI endpoint is rate limited; run it locally to use live ingest. Cytoscape.js is vendored in `web/vendor/` (MIT), so the UI needs no internet. All API text is escaped before display, so scam page content is never rendered as markup.
 
 ### API
 
@@ -208,7 +210,7 @@ scoring/              B-cubed (Part B), pivot (Part A), Kundli (Part D), stress 
 results/              saved Part B scores
 samples/              case files (PDF + JSON), Kundli reports, saved AI runs
 web/                  UI (HTML/CSS/JS, vendored Cytoscape.js)
-tests/                80 tests
+tests/                82 tests
 ```
 
 Stack: Python 3.12, FastAPI, NetworkX, ReportLab, Pydantic, Groq (optional), Cytoscape.js.
