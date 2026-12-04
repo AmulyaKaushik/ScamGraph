@@ -4,7 +4,11 @@
 
 **Live demo: https://scamgraph-jkjg.onrender.com/** (read-only public copy; the free instance sleeps when idle, so the first load can take a minute)
 
-[![ScamGraph demo preview](demo/preview.gif)](demo/ScamGraph-demo.mp4)
+
+
+https://github.com/user-attachments/assets/7d32d029-d956-40c6-a3b7-f24c9b0bf2a4
+
+
 
 **Demo video:** [demo/ScamGraph-demo.mp4](demo/ScamGraph-demo.mp4), a 2-minute walkthrough of all four parts (recorded from a local run, so the AI step shows the offline mode). Click the preview above to open it.
 
