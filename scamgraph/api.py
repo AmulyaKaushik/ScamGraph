@@ -15,9 +15,10 @@ from scamgraph.cluster import CampaignProfile
 from scamgraph.pivot import PivotResult
 from scamgraph.pivot import resolve_seed
 from scamgraph.service import (
-    build_case, campaign_of, check_business, get_campaign, get_campaigns, get_graph,
-    get_pivoter,
+    build_case, campaign_graph, campaign_of, check_business, get_campaign, get_campaigns,
+    get_graph, get_pivoter, ingest,
 )
+from scamgraph.models import Evidence, Indicator
 
 app = FastAPI(title="ScamGraph", version=__version__)
 
@@ -46,6 +47,14 @@ def campaign(campaign_id: str):
     if profile is None:
         raise HTTPException(status_code=404, detail=f"Unknown campaign: {campaign_id}")
     return profile
+
+
+@app.get("/api/campaigns/{campaign_id}/graph")
+def campaign_graph_view(campaign_id: str) -> dict:
+    try:
+        return campaign_graph(campaign_id)
+    except KeyError as exc:
+        raise HTTPException(status_code=404, detail=str(exc.args[0])) from exc
 
 
 def _case(campaign_id: str) -> CaseFile:
@@ -107,6 +116,36 @@ def investigate(request: InvestigateRequest):
     if resolve_seed(get_graph(), request.seed) is None:
         raise HTTPException(status_code=404, detail=f"Unknown indicator: {request.seed}")
     return Investigator().run(request.seed)
+
+
+class IngestRequest(BaseModel):
+    indicators: list[Indicator] = []
+    evidence: list[Evidence] = []
+
+
+@app.post("/api/ingest")
+def ingest_records(request: IngestRequest) -> dict:
+    """Bonus: add new observations to the running graph without rebuilding it."""
+    try:
+        return ingest(request.indicators, request.evidence)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
+
+
+@app.get("/api/ingest/sample")
+def ingest_sample() -> dict:
+    import json
+    return json.loads((SAMPLES_DIR / "ingest_example.json").read_text(encoding="utf-8"))
+
+
+@app.get("/api/evidence/{evidence_id}")
+def evidence(evidence_id: str) -> dict:
+    graph = get_graph()
+    ev = graph.evidence.get(evidence_id)
+    if ev is None:
+        raise HTTPException(status_code=404, detail=f"Unknown evidence: {evidence_id}")
+    return {**ev.model_dump(mode="json"), "subject_value": graph.indicators[ev.subject].value,
+            "object_value": graph.indicators[ev.object].value}
 
 
 @app.get("/api/indicators")

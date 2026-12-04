@@ -1,0 +1,64 @@
+{
+  "description": "New observations from a later crawl. The first site reuses a known collection UPI ID and phone, so it should join an existing campaign. The second only shares a busy hosting server, so it should stay out.",
+  "indicators": [
+    {
+      "id": "domain:kyc-verify-desk42.example",
+      "type": "domain",
+      "value": "kyc-verify-desk42.example",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "ip:198.51.100.214",
+      "type": "ip",
+      "value": "198.51.100.214",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "domain:sunrise-tuition-centre.example",
+      "type": "domain",
+      "value": "sunrise-tuition-centre.example",
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-02"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-10001",
+      "source": "payment_page_capture",
+      "relation": "collects_to",
+      "subject": "domain:kyc-verify-desk42.example",
+      "object": "upi:acct.renew2842@examplepay",
+      "observed_at": "2026-12-01",
+      "detail": "Payment page asks for KYC renewal fee"
+    },
+    {
+      "id": "ev-10002",
+      "source": "page_crawl",
+      "relation": "lists_contact",
+      "subject": "domain:kyc-verify-desk42.example",
+      "object": "phone:+91 55189 60868",
+      "observed_at": "2026-12-01",
+      "detail": "Helpline number in page footer"
+    },
+    {
+      "id": "ev-10003",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "domain:kyc-verify-desk42.example",
+      "object": "ip:198.51.100.214",
+      "observed_at": "2026-12-01",
+      "detail": "A record"
+    },
+    {
+      "id": "ev-10004",
+      "source": "dns_snapshot",
+      "relation": "hosted_on",
+      "subject": "domain:sunrise-tuition-centre.example",
+      "object": "ip:192.0.2.115",
+      "observed_at": "2026-12-01",
+      "detail": "A record"
+    }
+  ]
+}

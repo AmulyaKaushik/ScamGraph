@@ -4,9 +4,160 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ScamGraph</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>ScamGraph</h1>
-  <p>From one scam link to the operation behind it.</p>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">◈</span>
+      <div>
+        <h1>ScamGraph</h1>
+        <p>From one scam link to the operation behind it</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-view="investigate">Investigate</button>
+      <button class="tab" data-view="campaigns">Campaigns</button>
+      <button class="tab" data-view="kundli">Business Kundli</button>
+      <button class="tab" data-view="ingest">Add data</button>
+    </nav>
+    <span class="world-note">Synthetic test world · no real people, sites or numbers</span>
+  </header>
+
+  <main>
+    <!-- Part A + AI investigator -->
+    <section id="view-investigate" class="view active">
+      <form id="seed-form" class="searchbar" autocomplete="off">
+        <input id="seed-input" list="seed-suggestions" placeholder="Paste a scam link, UPI ID or phone number" required>
+        <datalist id="seed-suggestions"></datalist>
+        <button type="submit" class="primary">Pivot</button>
+        <button type="button" id="ask-ai" class="secondary">Ask AI investigator</button>
+      </form>
+      <div class="examples">Try:
+        <button class="chip" data-seed="hxxps://earn-daily-india87[.]example/join">defanged scam link</button>
+        <button class="chip" data-seed="+91 55837 51934">phone number</button>
+        <button class="chip" data-seed="acct.renew2842@examplepay">UPI ID</button>
+        <button class="chip" data-seed="sunrise-tuition-centre.example">a legit site</button>
+      </div>
+
+      <div id="pivot-empty" class="empty">Enter an indicator to see what it is linked to, how strongly, and why.</div>
+
+      <div id="pivot-result" class="hidden">
+        <div class="summary-row" id="pivot-summary"></div>
+        <div class="split">
+          <div class="graph-card card">
+            <div class="card-head">
+              <h3>Evidence graph</h3>
+              <div class="legend" id="pivot-legend"></div>
+            </div>
+            <div id="pivot-graph" class="graph"></div>
+            <p class="hint">Click a node or edge to see the evidence. Thicker edges carry stronger relations.</p>
+          </div>
+          <aside class="card detail" id="pivot-detail">
+            <h3>Details</h3>
+            <p class="muted">Select something in the graph.</p>
+          </aside>
+        </div>
+
+        <div class="split two">
+          <div class="card">
+            <h3>Linked indicators</h3>
+            <table class="table" id="links-table"></table>
+          </div>
+          <div class="card">
+            <h3>Why not linked?</h3>
+            <p class="muted small">Things that touch this seed but were deliberately not treated as evidence.</p>
+            <div id="rejected-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="ai-panel" class="card hidden">
+        <div class="card-head">
+          <h3>AI investigator</h3>
+          <span id="ai-mode" class="badge"></span>
+        </div>
+        <ol id="ai-steps" class="steps"></ol>
+        <div id="ai-report" class="report"></div>
+        <details id="ai-removed-wrap">
+          <summary>Removed by the evidence guard (<span id="ai-removed-count">0</span>)</summary>
+          <ul id="ai-removed"></ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- Part B + C -->
+    <section id="view-campaigns" class="view">
+      <div id="campaign-cards" class="cards"></div>
+      <div id="campaign-detail" class="hidden">
+        <div class="split">
+          <div class="graph-card card">
+            <div class="card-head">
+              <h3 id="campaign-title"></h3>
+              <div class="actions">
+                <a id="case-pdf" class="button primary" href="#">Case file (PDF)</a>
+                <a id="case-json" class="button secondary" href="#" target="_blank">JSON</a>
+              </div>
+            </div>
+            <div id="campaign-graph" class="graph tall"></div>
+          </div>
+          <aside class="card detail" id="campaign-side"></aside>
+        </div>
+        <div class="split two">
+          <div class="card">
+            <h3>Do these three things first</h3>
+            <ol id="campaign-actions" class="numbered"></ol>
+            <h3>Deliberately not included</h3>
+            <ul id="campaign-excluded" class="plain"></ul>
+          </div>
+          <div class="card">
+            <h3>Takedown drafts</h3>
+            <div id="campaign-drafts"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Part D -->
+    <section id="view-kundli" class="view">
+      <div class="split two">
+        <div class="card">
+          <h3>Check a business</h3>
+          <p class="muted small">Enter a business name, or paste the message you received.</p>
+          <textarea id="kundli-text" rows="6" placeholder="e.g. Suraksha Capital Advisors (SEBI Reg. ...) - Join our VIP group..."></textarea>
+          <div class="row">
+            <button id="kundli-run" class="primary">Check</button>
+          </div>
+          <h4>Sample messages</h4>
+          <div id="kundli-samples" class="sample-list"></div>
+        </div>
+        <div class="card" id="kundli-result">
+          <p class="muted">The verdict, trust score and every source checked will appear here.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bonus: ingest without rebuilding -->
+    <section id="view-ingest" class="view">
+      <div class="split two">
+        <div class="card">
+          <h3>Add new observations</h3>
+          <p class="muted small">Paste indicators and evidence records as JSON. They are added to the running graph and campaigns are recomputed, with no rebuild or restart.</p>
+          <textarea id="ingest-text" rows="18" spellcheck="false"></textarea>
+          <div class="row">
+            <button id="ingest-load" class="secondary">Load sample</button>
+            <button id="ingest-run" class="primary">Add to graph</button>
+          </div>
+        </div>
+        <div class="card" id="ingest-result">
+          <p class="muted">Load the sample: one new site reuses a known payment ID and phone, the other only shares busy hosting. Only the first should join a campaign.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="vendor/cytoscape.min.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
