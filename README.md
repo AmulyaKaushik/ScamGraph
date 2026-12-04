@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/7d32d029-d956-40c6-a3b7-f24c9b0bf2a4
 
 
 
-**Demo video:** [demo/ScamGraph-demo.mp4](demo/ScamGraph-demo.mp4), a 2-minute walkthrough of all four parts (recorded from a local run, so the AI step shows the offline mode). Click the preview above to open it.
+**Demo video:** [demo/ScamGraph-demo.mp4](demo/ScamGraph-demo.mp4), a 2-minute walkthrough of all four parts (recorded from a local run, so the AI step shows the offline mode).
 
 Paste a scam link, UPI ID or phone number. ScamGraph maps everything it is linked to, shows the evidence for every link, refuses links that only *look* related, groups the infrastructure into campaigns, and writes a case file a police officer can act on. It also checks whether a business named in a message is real.
 
@@ -217,7 +217,7 @@ scamgraph/            the tool: graph, pivot, cluster, casefile(+pdf), business,
 scoring/              B-cubed (Part B), pivot (Part A), Kundli (Part D), stress test
 results/              saved Part B scores
 samples/              case files (PDF + JSON), Kundli reports, saved AI runs
-demo/                 2-minute walkthrough video and a preview GIF
+demo/                 2-minute walkthrough video
 web/                  UI (HTML/CSS/JS, vendored Cytoscape.js)
 tests/                84 tests
 ```
