@@ -1,0 +1,3250 @@
+[
+  {
+    "id": "analytics:G-EX10359129",
+    "type": "analytics",
+    "value": "G-EX10359129",
+    "first_seen": "2025-07-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX14661179",
+    "type": "analytics",
+    "value": "G-EX14661179",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "analytics:G-EX21307671",
+    "type": "analytics",
+    "value": "G-EX21307671",
+    "first_seen": "2025-08-13",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX23298711",
+    "type": "analytics",
+    "value": "G-EX23298711",
+    "first_seen": "2026-02-20",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX23747542",
+    "type": "analytics",
+    "value": "G-EX23747542",
+    "first_seen": "2025-06-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX24428014",
+    "type": "analytics",
+    "value": "G-EX24428014",
+    "first_seen": "2025-11-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX24524825",
+    "type": "analytics",
+    "value": "G-EX24524825",
+    "first_seen": "2026-01-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX25119192",
+    "type": "analytics",
+    "value": "G-EX25119192",
+    "first_seen": "2025-09-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX28185096",
+    "type": "analytics",
+    "value": "G-EX28185096",
+    "first_seen": "2026-02-22",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX28574987",
+    "type": "analytics",
+    "value": "G-EX28574987",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "analytics:G-EX30594121",
+    "type": "analytics",
+    "value": "G-EX30594121",
+    "first_seen": "2025-11-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX33414716",
+    "type": "analytics",
+    "value": "G-EX33414716",
+    "first_seen": "2025-08-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX34084236",
+    "type": "analytics",
+    "value": "G-EX34084236",
+    "first_seen": "2026-02-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX35583290",
+    "type": "analytics",
+    "value": "G-EX35583290",
+    "first_seen": "2026-02-04",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX36347197",
+    "type": "analytics",
+    "value": "G-EX36347197",
+    "first_seen": "2025-07-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX37592422",
+    "type": "analytics",
+    "value": "G-EX37592422",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "analytics:G-EX39598969",
+    "type": "analytics",
+    "value": "G-EX39598969",
+    "first_seen": "2025-08-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX42655866",
+    "type": "analytics",
+    "value": "G-EX42655866",
+    "first_seen": "2026-02-09",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX45966597",
+    "type": "analytics",
+    "value": "G-EX45966597",
+    "first_seen": "2025-11-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX49652241",
+    "type": "analytics",
+    "value": "G-EX49652241",
+    "first_seen": "2025-07-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX49680122",
+    "type": "analytics",
+    "value": "G-EX49680122",
+    "first_seen": "2025-08-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX50550084",
+    "type": "analytics",
+    "value": "G-EX50550084",
+    "first_seen": "2025-08-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX52704903",
+    "type": "analytics",
+    "value": "G-EX52704903",
+    "first_seen": "2025-10-20",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX54087376",
+    "type": "analytics",
+    "value": "G-EX54087376",
+    "first_seen": "2025-12-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX54699966",
+    "type": "analytics",
+    "value": "G-EX54699966",
+    "first_seen": "2025-12-23",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX54735895",
+    "type": "analytics",
+    "value": "G-EX54735895",
+    "first_seen": "2025-07-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX61559717",
+    "type": "analytics",
+    "value": "G-EX61559717",
+    "first_seen": "2025-12-30",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX62049575",
+    "type": "analytics",
+    "value": "G-EX62049575",
+    "first_seen": "2025-12-02",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX64023778",
+    "type": "analytics",
+    "value": "G-EX64023778",
+    "first_seen": "2025-10-23",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX65902739",
+    "type": "analytics",
+    "value": "G-EX65902739",
+    "first_seen": "2025-08-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX67279295",
+    "type": "analytics",
+    "value": "G-EX67279295",
+    "first_seen": "2025-08-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX68238367",
+    "type": "analytics",
+    "value": "G-EX68238367",
+    "first_seen": "2026-02-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX68978194",
+    "type": "analytics",
+    "value": "G-EX68978194",
+    "first_seen": "2025-07-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX69533928",
+    "type": "analytics",
+    "value": "G-EX69533928",
+    "first_seen": "2025-08-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX70873663",
+    "type": "analytics",
+    "value": "G-EX70873663",
+    "first_seen": "2025-11-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX76118957",
+    "type": "analytics",
+    "value": "G-EX76118957",
+    "first_seen": "2025-08-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX77946127",
+    "type": "analytics",
+    "value": "G-EX77946127",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "analytics:G-EX78093604",
+    "type": "analytics",
+    "value": "G-EX78093604",
+    "first_seen": "2025-08-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX78293320",
+    "type": "analytics",
+    "value": "G-EX78293320",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "analytics:G-EX83330690",
+    "type": "analytics",
+    "value": "G-EX83330690",
+    "first_seen": "2025-10-24",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX83715012",
+    "type": "analytics",
+    "value": "G-EX83715012",
+    "first_seen": "2025-11-16",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX85686878",
+    "type": "analytics",
+    "value": "G-EX85686878",
+    "first_seen": "2025-07-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX93851247",
+    "type": "analytics",
+    "value": "G-EX93851247",
+    "first_seen": "2026-01-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX94426338",
+    "type": "analytics",
+    "value": "G-EX94426338",
+    "first_seen": "2026-02-19",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX95295586",
+    "type": "analytics",
+    "value": "G-EX95295586",
+    "first_seen": "2025-12-18",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX98195059",
+    "type": "analytics",
+    "value": "G-EX98195059",
+    "first_seen": "2025-08-13",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "analytics:G-EX98824290",
+    "type": "analytics",
+    "value": "G-EX98824290",
+    "first_seen": "2025-06-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-0478265c332f10c2",
+    "type": "cert",
+    "value": "sha256-0478265c332f10c2",
+    "first_seen": "2026-04-09",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "cert:sha256-06eb1ff00d00890d",
+    "type": "cert",
+    "value": "sha256-06eb1ff00d00890d",
+    "first_seen": "2025-08-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-080589ab054c2402",
+    "type": "cert",
+    "value": "sha256-080589ab054c2402",
+    "first_seen": "2025-10-21",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-099f4efbacea67c7",
+    "type": "cert",
+    "value": "sha256-099f4efbacea67c7",
+    "first_seen": "2025-10-20",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-09d384d33933f668",
+    "type": "cert",
+    "value": "sha256-09d384d33933f668",
+    "first_seen": "2026-03-12",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "cert:sha256-0c15a73f4a27ba52",
+    "type": "cert",
+    "value": "sha256-0c15a73f4a27ba52",
+    "first_seen": "2026-09-06",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "cert:sha256-0d273e34f98dff7e",
+    "type": "cert",
+    "value": "sha256-0d273e34f98dff7e",
+    "first_seen": "2026-02-04",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-0df3dbe4d58fed8a",
+    "type": "cert",
+    "value": "sha256-0df3dbe4d58fed8a",
+    "first_seen": "2026-02-28",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-0f98dcc16a7fb955",
+    "type": "cert",
+    "value": "sha256-0f98dcc16a7fb955",
+    "first_seen": "2026-04-05",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "cert:sha256-113e035ee0d64958",
+    "type": "cert",
+    "value": "sha256-113e035ee0d64958",
+    "first_seen": "2025-08-06",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-128edfed863bd39f",
+    "type": "cert",
+    "value": "sha256-128edfed863bd39f",
+    "first_seen": "2025-11-14",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-13a66d899731cf41",
+    "type": "cert",
+    "value": "sha256-13a66d899731cf41",
+    "first_seen": "2026-09-11",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "cert:sha256-1454141585c0926e",
+    "type": "cert",
+    "value": "sha256-1454141585c0926e",
+    "first_seen": "2026-08-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "cert:sha256-158c4c1ca71f8b0a",
+    "type": "cert",
+    "value": "sha256-158c4c1ca71f8b0a",
+    "first_seen": "2026-03-04",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "cert:sha256-171ce761497aa794",
+    "type": "cert",
+    "value": "sha256-171ce761497aa794",
+    "first_seen": "2025-09-14",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-19530405fb85b483",
+    "type": "cert",
+    "value": "sha256-19530405fb85b483",
+    "first_seen": "2025-07-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-1a2418c2f568c037",
+    "type": "cert",
+    "value": "sha256-1a2418c2f568c037",
+    "first_seen": "2026-04-22",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "cert:sha256-1cad303877ebce4b",
+    "type": "cert",
+    "value": "sha256-1cad303877ebce4b",
+    "first_seen": "2025-07-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-1ccda1086e7b669e",
+    "type": "cert",
+    "value": "sha256-1ccda1086e7b669e",
+    "first_seen": "2026-03-04",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "cert:sha256-1db212f19d54dbce",
+    "type": "cert",
+    "value": "sha256-1db212f19d54dbce",
+    "first_seen": "2025-06-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-1e2a8a3c0ed16bfe",
+    "type": "cert",
+    "value": "sha256-1e2a8a3c0ed16bfe",
+    "first_seen": "2025-11-16",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-20864d3979317de2",
+    "type": "cert",
+    "value": "sha256-20864d3979317de2",
+    "first_seen": "2026-01-28",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-231645ae36f2e1e4",
+    "type": "cert",
+    "value": "sha256-231645ae36f2e1e4",
+    "first_seen": "2025-07-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-2815a064c2957cac",
+    "type": "cert",
+    "value": "sha256-2815a064c2957cac",
+    "first_seen": "2025-06-22",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-2a3c984a24b9c429",
+    "type": "cert",
+    "value": "sha256-2a3c984a24b9c429",
+    "first_seen": "2025-12-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-2ce8343cbab46c11",
+    "type": "cert",
+    "value": "sha256-2ce8343cbab46c11",
+    "first_seen": "2025-12-23",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-2d33e5901a19bbd4",
+    "type": "cert",
+    "value": "sha256-2d33e5901a19bbd4",
+    "first_seen": "2025-06-19",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-306f247e00a3d4f2",
+    "type": "cert",
+    "value": "sha256-306f247e00a3d4f2",
+    "first_seen": "2025-06-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-309ffea518f32cf2",
+    "type": "cert",
+    "value": "sha256-309ffea518f32cf2",
+    "first_seen": "2025-10-28",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-32feb3e719e01fcd",
+    "type": "cert",
+    "value": "sha256-32feb3e719e01fcd",
+    "first_seen": "2025-08-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-3b41a3dbd199b364",
+    "type": "cert",
+    "value": "sha256-3b41a3dbd199b364",
+    "first_seen": "2026-01-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-3c701f4b275f2a11",
+    "type": "cert",
+    "value": "sha256-3c701f4b275f2a11",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-3f422387e98e1351",
+    "type": "cert",
+    "value": "sha256-3f422387e98e1351",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "cert:sha256-446ade4a52fa5a10",
+    "type": "cert",
+    "value": "sha256-446ade4a52fa5a10",
+    "first_seen": "2026-02-20",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "cert:sha256-45a102186d0f99f7",
+    "type": "cert",
+    "value": "sha256-45a102186d0f99f7",
+    "first_seen": "2025-11-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-4aabc4b3a7e38e74",
+    "type": "cert",
+    "value": "sha256-4aabc4b3a7e38e74",
+    "first_seen": "2025-12-30",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-4c21d4798acaae87",
+    "type": "cert",
+    "value": "sha256-4c21d4798acaae87",
+    "first_seen": "2026-07-26",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "cert:sha256-4c949b04310c296b",
+    "type": "cert",
+    "value": "sha256-4c949b04310c296b",
+    "first_seen": "2026-08-06",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "cert:sha256-51cf591093a9ef4e",
+    "type": "cert",
+    "value": "sha256-51cf591093a9ef4e",
+    "first_seen": "2025-09-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-5425feeaa4e2fe98",
+    "type": "cert",
+    "value": "sha256-5425feeaa4e2fe98",
+    "first_seen": "2025-08-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-564b858f9a3e247c",
+    "type": "cert",
+    "value": "sha256-564b858f9a3e247c",
+    "first_seen": "2025-08-07",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-56af67442931a4c4",
+    "type": "cert",
+    "value": "sha256-56af67442931a4c4",
+    "first_seen": "2026-01-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-5924a37935b4cd4c",
+    "type": "cert",
+    "value": "sha256-5924a37935b4cd4c",
+    "first_seen": "2025-12-18",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-5c07746053b1c811",
+    "type": "cert",
+    "value": "sha256-5c07746053b1c811",
+    "first_seen": "2026-03-09",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "cert:sha256-5eb2d37dc2c9a7a5",
+    "type": "cert",
+    "value": "sha256-5eb2d37dc2c9a7a5",
+    "first_seen": "2025-12-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-5f4d38663c6e6a3d",
+    "type": "cert",
+    "value": "sha256-5f4d38663c6e6a3d",
+    "first_seen": "2026-04-11",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "cert:sha256-62af5f391c21abdd",
+    "type": "cert",
+    "value": "sha256-62af5f391c21abdd",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-6337c6675d3bed35",
+    "type": "cert",
+    "value": "sha256-6337c6675d3bed35",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-659bafe2c9e45adc",
+    "type": "cert",
+    "value": "sha256-659bafe2c9e45adc",
+    "first_seen": "2026-03-23",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "cert:sha256-6c917fc37f20ba4c",
+    "type": "cert",
+    "value": "sha256-6c917fc37f20ba4c",
+    "first_seen": "2025-10-24",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-6ca15c024fd2287b",
+    "type": "cert",
+    "value": "sha256-6ca15c024fd2287b",
+    "first_seen": "2026-07-31",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "cert:sha256-6df146afca5eab8f",
+    "type": "cert",
+    "value": "sha256-6df146afca5eab8f",
+    "first_seen": "2025-06-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-6edc0668235ba6e3",
+    "type": "cert",
+    "value": "sha256-6edc0668235ba6e3",
+    "first_seen": "2025-09-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-6f03be771ac3c890",
+    "type": "cert",
+    "value": "sha256-6f03be771ac3c890",
+    "first_seen": "2026-03-27",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "cert:sha256-6fa5ca9f7ac8cb36",
+    "type": "cert",
+    "value": "sha256-6fa5ca9f7ac8cb36",
+    "first_seen": "2025-11-19",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-6fbf3eea29130a35",
+    "type": "cert",
+    "value": "sha256-6fbf3eea29130a35",
+    "first_seen": "2025-08-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-6fc9a5138f96b163",
+    "type": "cert",
+    "value": "sha256-6fc9a5138f96b163",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-7009edc77eb48631",
+    "type": "cert",
+    "value": "sha256-7009edc77eb48631",
+    "first_seen": "2025-08-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-713daf3405dff69a",
+    "type": "cert",
+    "value": "sha256-713daf3405dff69a",
+    "first_seen": "2025-10-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-7462667a40844853",
+    "type": "cert",
+    "value": "sha256-7462667a40844853",
+    "first_seen": "2025-09-17",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-7a3d7fbc4105ff52",
+    "type": "cert",
+    "value": "sha256-7a3d7fbc4105ff52",
+    "first_seen": "2026-03-06",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "cert:sha256-7cee9d9136682575",
+    "type": "cert",
+    "value": "sha256-7cee9d9136682575",
+    "first_seen": "2025-07-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-7d52b20cf1cb80b2",
+    "type": "cert",
+    "value": "sha256-7d52b20cf1cb80b2",
+    "first_seen": "2025-08-13",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-7ebf6740d07b0a0c",
+    "type": "cert",
+    "value": "sha256-7ebf6740d07b0a0c",
+    "first_seen": "2026-08-24",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "cert:sha256-80ae414a19fb2a75",
+    "type": "cert",
+    "value": "sha256-80ae414a19fb2a75",
+    "first_seen": "2026-03-09",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "cert:sha256-812cb504e1427bbc",
+    "type": "cert",
+    "value": "sha256-812cb504e1427bbc",
+    "first_seen": "2025-11-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-86d3748421599e3e",
+    "type": "cert",
+    "value": "sha256-86d3748421599e3e",
+    "first_seen": "2025-10-23",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-87305fc388e69f63",
+    "type": "cert",
+    "value": "sha256-87305fc388e69f63",
+    "first_seen": "2025-08-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-893ccb49192be8f6",
+    "type": "cert",
+    "value": "sha256-893ccb49192be8f6",
+    "first_seen": "2025-09-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-898736a3566f8936",
+    "type": "cert",
+    "value": "sha256-898736a3566f8936",
+    "first_seen": "2026-02-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-8a880627df7ffe02",
+    "type": "cert",
+    "value": "sha256-8a880627df7ffe02",
+    "first_seen": "2026-02-09",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-8cb37f0a72e9d341",
+    "type": "cert",
+    "value": "sha256-8cb37f0a72e9d341",
+    "first_seen": "2025-08-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-93ee8f6a04105398",
+    "type": "cert",
+    "value": "sha256-93ee8f6a04105398",
+    "first_seen": "2026-05-16",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "cert:sha256-961751b70528cbcc",
+    "type": "cert",
+    "value": "sha256-961751b70528cbcc",
+    "first_seen": "2026-07-17",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "cert:sha256-970b6ddc75cc782d",
+    "type": "cert",
+    "value": "sha256-970b6ddc75cc782d",
+    "first_seen": "2026-04-19",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "cert:sha256-98f425d8d9f2b87f",
+    "type": "cert",
+    "value": "sha256-98f425d8d9f2b87f",
+    "first_seen": "2026-02-22",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-990c801f97b76843",
+    "type": "cert",
+    "value": "sha256-990c801f97b76843",
+    "first_seen": "2025-07-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-9955b73647f0bbe4",
+    "type": "cert",
+    "value": "sha256-9955b73647f0bbe4",
+    "first_seen": "2025-11-11",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-9af9f0ba3d90f871",
+    "type": "cert",
+    "value": "sha256-9af9f0ba3d90f871",
+    "first_seen": "2026-02-19",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-9ceb98bfe3fa6bad",
+    "type": "cert",
+    "value": "sha256-9ceb98bfe3fa6bad",
+    "first_seen": "2025-09-13",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-9cff82c5bcb5e18e",
+    "type": "cert",
+    "value": "sha256-9cff82c5bcb5e18e",
+    "first_seen": "2026-07-09",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "cert:sha256-9ddc24829264ac29",
+    "type": "cert",
+    "value": "sha256-9ddc24829264ac29",
+    "first_seen": "2025-06-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-a30fd54c7b2c1d0e",
+    "type": "cert",
+    "value": "sha256-a30fd54c7b2c1d0e",
+    "first_seen": "2025-11-02",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-a3e3e04d42f8ac2a",
+    "type": "cert",
+    "value": "sha256-a3e3e04d42f8ac2a",
+    "first_seen": "2025-08-17",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-a80270815fe85df2",
+    "type": "cert",
+    "value": "sha256-a80270815fe85df2",
+    "first_seen": "2025-07-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-ac9ed336de7daecd",
+    "type": "cert",
+    "value": "sha256-ac9ed336de7daecd",
+    "first_seen": "2025-08-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-aca08ef7bcd5c297",
+    "type": "cert",
+    "value": "sha256-aca08ef7bcd5c297",
+    "first_seen": "2025-11-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-adb34d88db8c6df5",
+    "type": "cert",
+    "value": "sha256-adb34d88db8c6df5",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "cert:sha256-b1e6d3791e8b2e37",
+    "type": "cert",
+    "value": "sha256-b1e6d3791e8b2e37",
+    "first_seen": "2026-02-09",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-b2618c1266f6a906",
+    "type": "cert",
+    "value": "sha256-b2618c1266f6a906",
+    "first_seen": "2025-10-09",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-b83425ded302b2ac",
+    "type": "cert",
+    "value": "sha256-b83425ded302b2ac",
+    "first_seen": "2025-12-02",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-b85a99834d184474",
+    "type": "cert",
+    "value": "sha256-b85a99834d184474",
+    "first_seen": "2026-01-06",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-bafe8e45ed9bf72e",
+    "type": "cert",
+    "value": "sha256-bafe8e45ed9bf72e",
+    "first_seen": "2026-05-23",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "cert:sha256-bc19850ce73e3430",
+    "type": "cert",
+    "value": "sha256-bc19850ce73e3430",
+    "first_seen": "2026-09-12",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "cert:sha256-bcadd49c5f7794e1",
+    "type": "cert",
+    "value": "sha256-bcadd49c5f7794e1",
+    "first_seen": "2025-08-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-bce779212cccf105",
+    "type": "cert",
+    "value": "sha256-bce779212cccf105",
+    "first_seen": "2026-02-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-c1567768d00f4507",
+    "type": "cert",
+    "value": "sha256-c1567768d00f4507",
+    "first_seen": "2026-03-10",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "cert:sha256-c4306d435f132f40",
+    "type": "cert",
+    "value": "sha256-c4306d435f132f40",
+    "first_seen": "2026-07-04",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "cert:sha256-c7fa8ffe5b54f511",
+    "type": "cert",
+    "value": "sha256-c7fa8ffe5b54f511",
+    "first_seen": "2025-12-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-c8beec0190490976",
+    "type": "cert",
+    "value": "sha256-c8beec0190490976",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-ca25fab6856f6778",
+    "type": "cert",
+    "value": "sha256-ca25fab6856f6778",
+    "first_seen": "2026-04-25",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "cert:sha256-cbc3f75e2190a832",
+    "type": "cert",
+    "value": "sha256-cbc3f75e2190a832",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "cert:sha256-cda2c354fa708c7e",
+    "type": "cert",
+    "value": "sha256-cda2c354fa708c7e",
+    "first_seen": "2025-06-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-ce1e6af41e3a2517",
+    "type": "cert",
+    "value": "sha256-ce1e6af41e3a2517",
+    "first_seen": "2025-07-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-d26e6dfb1529c405",
+    "type": "cert",
+    "value": "sha256-d26e6dfb1529c405",
+    "first_seen": "2026-02-24",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "cert:sha256-d5b6588e4179fdf1",
+    "type": "cert",
+    "value": "sha256-d5b6588e4179fdf1",
+    "first_seen": "2026-07-03",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "cert:sha256-d81b6ee7b3bb1c86",
+    "type": "cert",
+    "value": "sha256-d81b6ee7b3bb1c86",
+    "first_seen": "2026-01-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-df49784dc2efcd1b",
+    "type": "cert",
+    "value": "sha256-df49784dc2efcd1b",
+    "first_seen": "2025-09-16",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-df5543cacd78ca9e",
+    "type": "cert",
+    "value": "sha256-df5543cacd78ca9e",
+    "first_seen": "2026-04-08",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "cert:sha256-e1b0f46cfdfdef52",
+    "type": "cert",
+    "value": "sha256-e1b0f46cfdfdef52",
+    "first_seen": "2025-08-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-e22c8befa02eb2c6",
+    "type": "cert",
+    "value": "sha256-e22c8befa02eb2c6",
+    "first_seen": "2025-08-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-e4d27eb0d1cb7c2b",
+    "type": "cert",
+    "value": "sha256-e4d27eb0d1cb7c2b",
+    "first_seen": "2026-02-20",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-e779f6bee9cd5648",
+    "type": "cert",
+    "value": "sha256-e779f6bee9cd5648",
+    "first_seen": "2025-12-04",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-e8524e98be0c50b7",
+    "type": "cert",
+    "value": "sha256-e8524e98be0c50b7",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-e95c939b774f4ebd",
+    "type": "cert",
+    "value": "sha256-e95c939b774f4ebd",
+    "first_seen": "2025-12-02",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-eb454d134955a7b9",
+    "type": "cert",
+    "value": "sha256-eb454d134955a7b9",
+    "first_seen": "2025-07-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-eb64de62343cbda4",
+    "type": "cert",
+    "value": "sha256-eb64de62343cbda4",
+    "first_seen": "2025-08-13",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-eca5ffb82d2d59a3",
+    "type": "cert",
+    "value": "sha256-eca5ffb82d2d59a3",
+    "first_seen": "2025-08-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-f0a64a5a10443b2b",
+    "type": "cert",
+    "value": "sha256-f0a64a5a10443b2b",
+    "first_seen": "2026-08-28",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "cert:sha256-f47e8e80e952eb9d",
+    "type": "cert",
+    "value": "sha256-f47e8e80e952eb9d",
+    "first_seen": "2025-08-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-f49ada332145163f",
+    "type": "cert",
+    "value": "sha256-f49ada332145163f",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-f542e196161a9cf8",
+    "type": "cert",
+    "value": "sha256-f542e196161a9cf8",
+    "first_seen": "2025-11-21",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-f728b716bcfe11a3",
+    "type": "cert",
+    "value": "sha256-f728b716bcfe11a3",
+    "first_seen": "2026-06-28",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "cert:sha256-f7abe60cb481fe9f",
+    "type": "cert",
+    "value": "sha256-f7abe60cb481fe9f",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-f81b7206f2e1bdb1",
+    "type": "cert",
+    "value": "sha256-f81b7206f2e1bdb1",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-f9f02ce76b119ff9",
+    "type": "cert",
+    "value": "sha256-f9f02ce76b119ff9",
+    "first_seen": "2025-11-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "cert:sha256-fab473926afea94b",
+    "type": "cert",
+    "value": "sha256-fab473926afea94b",
+    "first_seen": "2026-06-17",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:account-reactivate-help71.example",
+    "type": "domain",
+    "value": "account-reactivate-help71.example",
+    "first_seen": "2026-03-10",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:account-reactivate-online21.example",
+    "type": "domain",
+    "value": "account-reactivate-online21.example",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:ace-driving-school-india.example",
+    "type": "domain",
+    "value": "ace-driving-school-india.example",
+    "first_seen": "2025-08-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:ace-driving-school.example",
+    "type": "domain",
+    "value": "ace-driving-school.example",
+    "first_seen": "2025-07-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:annapurna-tiffins-delhi.example",
+    "type": "domain",
+    "value": "annapurna-tiffins-delhi.example",
+    "first_seen": "2026-01-28",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:annapurna-tiffins.example",
+    "type": "domain",
+    "value": "annapurna-tiffins.example",
+    "first_seen": "2026-02-20",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:bank-kyc-now67.example",
+    "type": "domain",
+    "value": "bank-kyc-now67.example",
+    "first_seen": "2026-04-05",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:bank-kyc-secure87.example",
+    "type": "domain",
+    "value": "bank-kyc-secure87.example",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:bank-kyc-service43.example",
+    "type": "domain",
+    "value": "bank-kyc-service43.example",
+    "first_seen": "2026-03-29",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:bright-optics-delhi.example",
+    "type": "domain",
+    "value": "bright-optics-delhi.example",
+    "first_seen": "2025-07-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:bright-optics-official.example",
+    "type": "domain",
+    "value": "bright-optics-official.example",
+    "first_seen": "2025-12-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:care-clinic-india.example",
+    "type": "domain",
+    "value": "care-clinic-india.example",
+    "first_seen": "2025-11-11",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:care-clinic-store.example",
+    "type": "domain",
+    "value": "care-clinic-store.example",
+    "first_seen": "2025-08-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:cash-advance-go43.example",
+    "type": "domain",
+    "value": "cash-advance-go43.example",
+    "first_seen": "2026-03-23",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:cash-advance-india44.example",
+    "type": "domain",
+    "value": "cash-advance-india44.example",
+    "first_seen": "2026-04-05",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:cash-advance-now97.example",
+    "type": "domain",
+    "value": "cash-advance-now97.example",
+    "first_seen": "2026-05-02",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:chai-point-corner-noida.example",
+    "type": "domain",
+    "value": "chai-point-corner-noida.example",
+    "first_seen": "2025-07-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:chai-point-corner.example",
+    "type": "domain",
+    "value": "chai-point-corner.example",
+    "first_seen": "2025-06-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:challan-pay-online61.example",
+    "type": "domain",
+    "value": "challan-pay-online61.example",
+    "first_seen": "2026-09-02",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:challan-pay-portal6.example",
+    "type": "domain",
+    "value": "challan-pay-portal6.example",
+    "first_seen": "2026-07-26",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:challan-pay-portal71.example",
+    "type": "domain",
+    "value": "challan-pay-portal71.example",
+    "first_seen": "2026-08-24",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:challan-pay-portal75.example",
+    "type": "domain",
+    "value": "challan-pay-portal75.example",
+    "first_seen": "2026-09-10",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:challan-pay-portal93.example",
+    "type": "domain",
+    "value": "challan-pay-portal93.example",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:city-dental-27.example",
+    "type": "domain",
+    "value": "city-dental-27.example",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:city-dental-delhi.example",
+    "type": "domain",
+    "value": "city-dental-delhi.example",
+    "first_seen": "2025-10-23",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:city-dental-noida.example",
+    "type": "domain",
+    "value": "city-dental-noida.example",
+    "first_seen": "2025-07-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:classic-furnishers-india.example",
+    "type": "domain",
+    "value": "classic-furnishers-india.example",
+    "first_seen": "2025-08-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:classic-furnishers-official.example",
+    "type": "domain",
+    "value": "classic-furnishers-official.example",
+    "first_seen": "2025-12-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:comfort-shoes-official.example",
+    "type": "domain",
+    "value": "comfort-shoes-official.example",
+    "first_seen": "2025-09-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:comfort-shoes-store.example",
+    "type": "domain",
+    "value": "comfort-shoes-store.example",
+    "first_seen": "2025-12-18",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:courier-redeliver-desk66.example",
+    "type": "domain",
+    "value": "courier-redeliver-desk66.example",
+    "first_seen": "2026-03-09",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:courier-redeliver-service70.example",
+    "type": "domain",
+    "value": "courier-redeliver-service70.example",
+    "first_seen": "2026-03-04",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:customs-clear-help71.example",
+    "type": "domain",
+    "value": "customs-clear-help71.example",
+    "first_seen": "2026-04-12",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:customs-clear-now90.example",
+    "type": "domain",
+    "value": "customs-clear-now90.example",
+    "first_seen": "2026-04-06",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:cyber-safety-hub.example",
+    "type": "domain",
+    "value": "cyber-safety-hub.example",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:daily-needs-mart-delhi.example",
+    "type": "domain",
+    "value": "daily-needs-mart-delhi.example",
+    "first_seen": "2025-12-02",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:daily-needs-mart-noida.example",
+    "type": "domain",
+    "value": "daily-needs-mart-noida.example",
+    "first_seen": "2026-02-22",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:earn-daily-india87.example",
+    "type": "domain",
+    "value": "earn-daily-india87.example",
+    "first_seen": "2026-08-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:easy-rupee-india93.example",
+    "type": "domain",
+    "value": "easy-rupee-india93.example",
+    "first_seen": "2026-03-30",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:easy-rupee-online41.example",
+    "type": "domain",
+    "value": "easy-rupee-online41.example",
+    "first_seen": "2026-05-17",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:easy-rupee-plus89.example",
+    "type": "domain",
+    "value": "easy-rupee-plus89.example",
+    "first_seen": "2026-05-16",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:echallan-now14.example",
+    "type": "domain",
+    "value": "echallan-now14.example",
+    "first_seen": "2026-07-18",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:echallan-online60.example",
+    "type": "domain",
+    "value": "echallan-online60.example",
+    "first_seen": "2026-07-03",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:echallan-portal44.example",
+    "type": "domain",
+    "value": "echallan-portal44.example",
+    "first_seen": "2026-09-11",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:ekyc-renew-help68.example",
+    "type": "domain",
+    "value": "ekyc-renew-help68.example",
+    "first_seen": "2026-03-09",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:ekyc-renew-help80.example",
+    "type": "domain",
+    "value": "ekyc-renew-help80.example",
+    "first_seen": "2026-02-20",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:ekyc-renew-online53.example",
+    "type": "domain",
+    "value": "ekyc-renew-online53.example",
+    "first_seen": "2026-03-04",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:ekyc-renew-portal82.example",
+    "type": "domain",
+    "value": "ekyc-renew-portal82.example",
+    "first_seen": "2026-03-15",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:ekyc-renew-service77.example",
+    "type": "domain",
+    "value": "ekyc-renew-service77.example",
+    "first_seen": "2026-03-26",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:evergreen-nursery-india.example",
+    "type": "domain",
+    "value": "evergreen-nursery-india.example",
+    "first_seen": "2025-08-13",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:evergreen-nursery-store.example",
+    "type": "domain",
+    "value": "evergreen-nursery-store.example",
+    "first_seen": "2025-10-24",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:family-diagnostics-noida.example",
+    "type": "domain",
+    "value": "family-diagnostics-noida.example",
+    "first_seen": "2025-06-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:family-diagnostics-store.example",
+    "type": "domain",
+    "value": "family-diagnostics-store.example",
+    "first_seen": "2025-08-06",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:fine-settle-clear23.example",
+    "type": "domain",
+    "value": "fine-settle-clear23.example",
+    "first_seen": "2026-08-28",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:fine-settle-help23.example",
+    "type": "domain",
+    "value": "fine-settle-help23.example",
+    "first_seen": "2026-09-06",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:fraud-watch-india.example",
+    "type": "domain",
+    "value": "fraud-watch-india.example",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:fresh-farm-dairy-delhi.example",
+    "type": "domain",
+    "value": "fresh-farm-dairy-delhi.example",
+    "first_seen": "2026-01-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:fresh-farm-dairy-india.example",
+    "type": "domain",
+    "value": "fresh-farm-dairy-india.example",
+    "first_seen": "2025-09-17",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:galaxy-mobiles-official.example",
+    "type": "domain",
+    "value": "galaxy-mobiles-official.example",
+    "first_seen": "2025-12-04",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:galaxy-mobiles.example",
+    "type": "domain",
+    "value": "galaxy-mobiles.example",
+    "first_seen": "2026-01-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:golden-bakery-india.example",
+    "type": "domain",
+    "value": "golden-bakery-india.example",
+    "first_seen": "2025-11-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:golden-bakery-official.example",
+    "type": "domain",
+    "value": "golden-bakery-official.example",
+    "first_seen": "2025-12-30",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:green-leaf-cafe-official.example",
+    "type": "domain",
+    "value": "green-leaf-cafe-official.example",
+    "first_seen": "2026-02-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:green-leaf-cafe.example",
+    "type": "domain",
+    "value": "green-leaf-cafe.example",
+    "first_seen": "2025-10-28",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:gupta-jewellers-india.example",
+    "type": "domain",
+    "value": "gupta-jewellers-india.example",
+    "first_seen": "2025-12-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:gupta-jewellers-store.example",
+    "type": "domain",
+    "value": "gupta-jewellers-store.example",
+    "first_seen": "2025-09-13",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:happy-kids-school-india.example",
+    "type": "domain",
+    "value": "happy-kids-school-india.example",
+    "first_seen": "2025-09-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:happy-kids-school-noida.example",
+    "type": "domain",
+    "value": "happy-kids-school-noida.example",
+    "first_seen": "2025-06-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:harmony-music-class-india.example",
+    "type": "domain",
+    "value": "harmony-music-class-india.example",
+    "first_seen": "2025-09-16",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:harmony-music-class-official.example",
+    "type": "domain",
+    "value": "harmony-music-class-official.example",
+    "first_seen": "2025-11-19",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:instant-loan-app87.example",
+    "type": "domain",
+    "value": "instant-loan-app87.example",
+    "first_seen": "2026-05-13",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:instant-loan-go35.example",
+    "type": "domain",
+    "value": "instant-loan-go35.example",
+    "first_seen": "2026-03-20",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:instant-loan-now2.example",
+    "type": "domain",
+    "value": "instant-loan-now2.example",
+    "first_seen": "2026-04-22",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:kiran-electricals-delhi.example",
+    "type": "domain",
+    "value": "kiran-electricals-delhi.example",
+    "first_seen": "2025-08-07",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:kiran-electricals-store.example",
+    "type": "domain",
+    "value": "kiran-electricals-store.example",
+    "first_seen": "2025-08-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:kyc-update-centre30.example",
+    "type": "domain",
+    "value": "kyc-update-centre30.example",
+    "first_seen": "2026-02-24",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:kyc-update-portal57.example",
+    "type": "domain",
+    "value": "kyc-update-portal57.example",
+    "first_seen": "2026-03-12",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:kyc-update-portal7.example",
+    "type": "domain",
+    "value": "kyc-update-portal7.example",
+    "first_seen": "2026-03-11",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:kyc-verify-portal49.example",
+    "type": "domain",
+    "value": "kyc-verify-portal49.example",
+    "first_seen": "2026-03-10",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "domain:like-and-earn-hub1.example",
+    "type": "domain",
+    "value": "like-and-earn-hub1.example",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:like-and-earn-work45.example",
+    "type": "domain",
+    "value": "like-and-earn-work45.example",
+    "first_seen": "2026-07-31",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:loan-approve-india83.example",
+    "type": "domain",
+    "value": "loan-approve-india83.example",
+    "first_seen": "2026-04-09",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:loan-approve-now32.example",
+    "type": "domain",
+    "value": "loan-approve-now32.example",
+    "first_seen": "2026-05-23",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:loan-approve-online46.example",
+    "type": "domain",
+    "value": "loan-approve-online46.example",
+    "first_seen": "2026-04-25",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:lotus-yoga-noida.example",
+    "type": "domain",
+    "value": "lotus-yoga-noida.example",
+    "first_seen": "2026-01-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:lotus-yoga.example",
+    "type": "domain",
+    "value": "lotus-yoga.example",
+    "first_seen": "2025-10-21",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:metro-books-6.example",
+    "type": "domain",
+    "value": "metro-books-6.example",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:metro-books-noida.example",
+    "type": "domain",
+    "value": "metro-books-noida.example",
+    "first_seen": "2025-08-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:metro-books-official.example",
+    "type": "domain",
+    "value": "metro-books-official.example",
+    "first_seen": "2025-07-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:neelkanth-printers-noida.example",
+    "type": "domain",
+    "value": "neelkanth-printers-noida.example",
+    "first_seen": "2025-08-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:neelkanth-printers-official.example",
+    "type": "domain",
+    "value": "neelkanth-printers-official.example",
+    "first_seen": "2026-02-09",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:noida-tutors-noida.example",
+    "type": "domain",
+    "value": "noida-tutors-noida.example",
+    "first_seen": "2025-11-16",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:noida-tutors-official.example",
+    "type": "domain",
+    "value": "noida-tutors-official.example",
+    "first_seen": "2025-07-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:orchid-florist-noida.example",
+    "type": "domain",
+    "value": "orchid-florist-noida.example",
+    "first_seen": "2025-09-14",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:orchid-florist.example",
+    "type": "domain",
+    "value": "orchid-florist.example",
+    "first_seen": "2025-08-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:parcel-hold-india49.example",
+    "type": "domain",
+    "value": "parcel-hold-india49.example",
+    "first_seen": "2026-03-11",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:parcel-hold-india52.example",
+    "type": "domain",
+    "value": "parcel-hold-india52.example",
+    "first_seen": "2026-03-28",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:parcel-hold-now46.example",
+    "type": "domain",
+    "value": "parcel-hold-now46.example",
+    "first_seen": "2026-04-11",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:parcel-track-fast6.example",
+    "type": "domain",
+    "value": "parcel-track-fast6.example",
+    "first_seen": "2026-03-06",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:parcel-track-fast85.example",
+    "type": "domain",
+    "value": "parcel-track-fast85.example",
+    "first_seen": "2026-04-08",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:parcel-track-status69.example",
+    "type": "domain",
+    "value": "parcel-track-status69.example",
+    "first_seen": "2026-03-27",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:parttime-tasks-pro47.example",
+    "type": "domain",
+    "value": "parttime-tasks-pro47.example",
+    "first_seen": "2026-06-28",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:parttime-tasks-pro76.example",
+    "type": "domain",
+    "value": "parttime-tasks-pro76.example",
+    "first_seen": "2026-06-20",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:parttime-tasks-work19.example",
+    "type": "domain",
+    "value": "parttime-tasks-work19.example",
+    "first_seen": "2026-07-04",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:pixel-photo-studio-delhi.example",
+    "type": "domain",
+    "value": "pixel-photo-studio-delhi.example",
+    "first_seen": "2025-08-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:pixel-photo-studio-official.example",
+    "type": "domain",
+    "value": "pixel-photo-studio-official.example",
+    "first_seen": "2025-11-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:prime-realty-india.example",
+    "type": "domain",
+    "value": "prime-realty-india.example",
+    "first_seen": "2025-09-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:prime-realty-store.example",
+    "type": "domain",
+    "value": "prime-realty-store.example",
+    "first_seen": "2025-10-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:quick-credit-fast37.example",
+    "type": "domain",
+    "value": "quick-credit-fast37.example",
+    "first_seen": "2026-04-19",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "domain:rapid-laundry-noida.example",
+    "type": "domain",
+    "value": "rapid-laundry-noida.example",
+    "first_seen": "2025-11-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:rapid-laundry-official.example",
+    "type": "domain",
+    "value": "rapid-laundry-official.example",
+    "first_seen": "2025-07-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:rate-and-earn-club37.example",
+    "type": "domain",
+    "value": "rate-and-earn-club37.example",
+    "first_seen": "2026-08-06",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:rate-and-earn-hub34.example",
+    "type": "domain",
+    "value": "rate-and-earn-hub34.example",
+    "first_seen": "2026-06-20",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:rate-and-earn-zone67.example",
+    "type": "domain",
+    "value": "rate-and-earn-zone67.example",
+    "first_seen": "2026-07-17",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:royal-tailors-86.example",
+    "type": "domain",
+    "value": "royal-tailors-86.example",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:royal-tailors-india.example",
+    "type": "domain",
+    "value": "royal-tailors-india.example",
+    "first_seen": "2026-02-04",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:royal-tailors.example",
+    "type": "domain",
+    "value": "royal-tailors.example",
+    "first_seen": "2025-10-20",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:rto-penalty-india26.example",
+    "type": "domain",
+    "value": "rto-penalty-india26.example",
+    "first_seen": "2026-07-09",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:rto-penalty-online49.example",
+    "type": "domain",
+    "value": "rto-penalty-online49.example",
+    "first_seen": "2026-08-11",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:scam-alert-noida.example",
+    "type": "domain",
+    "value": "scam-alert-noida.example",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:sharma-sweets-delhi.example",
+    "type": "domain",
+    "value": "sharma-sweets-delhi.example",
+    "first_seen": "2026-02-28",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:sharma-sweets.example",
+    "type": "domain",
+    "value": "sharma-sweets.example",
+    "first_seen": "2026-02-09",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:shipment-release-service7.example",
+    "type": "domain",
+    "value": "shipment-release-service7.example",
+    "first_seen": "2026-03-16",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:shipment-release-status62.example",
+    "type": "domain",
+    "value": "shipment-release-status62.example",
+    "first_seen": "2026-04-08",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "domain:shiv-motors-store.example",
+    "type": "domain",
+    "value": "shiv-motors-store.example",
+    "first_seen": "2026-02-19",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:shiv-motors.example",
+    "type": "domain",
+    "value": "shiv-motors.example",
+    "first_seen": "2025-12-23",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:silver-oak-hotel-india.example",
+    "type": "domain",
+    "value": "silver-oak-hotel-india.example",
+    "first_seen": "2025-11-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:silver-oak-hotel-store.example",
+    "type": "domain",
+    "value": "silver-oak-hotel-store.example",
+    "first_seen": "2025-06-22",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:smart-coaching-91.example",
+    "type": "domain",
+    "value": "smart-coaching-91.example",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:smart-coaching-store.example",
+    "type": "domain",
+    "value": "smart-coaching-store.example",
+    "first_seen": "2025-08-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:smart-coaching.example",
+    "type": "domain",
+    "value": "smart-coaching.example",
+    "first_seen": "2025-08-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:spice-route-kitchen-noida.example",
+    "type": "domain",
+    "value": "spice-route-kitchen-noida.example",
+    "first_seen": "2026-02-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:spice-route-kitchen-official.example",
+    "type": "domain",
+    "value": "spice-route-kitchen-official.example",
+    "first_seen": "2025-08-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:star-travels-india.example",
+    "type": "domain",
+    "value": "star-travels-india.example",
+    "first_seen": "2025-12-02",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:star-travels-noida.example",
+    "type": "domain",
+    "value": "star-travels-noida.example",
+    "first_seen": "2025-06-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:sunrise-pharmacy-india.example",
+    "type": "domain",
+    "value": "sunrise-pharmacy-india.example",
+    "first_seen": "2025-08-17",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:sunrise-pharmacy-official.example",
+    "type": "domain",
+    "value": "sunrise-pharmacy-official.example",
+    "first_seen": "2025-06-19",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:task-earn-club24.example",
+    "type": "domain",
+    "value": "task-earn-club24.example",
+    "first_seen": "2026-06-17",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:task-earn-hub10.example",
+    "type": "domain",
+    "value": "task-earn-hub10.example",
+    "first_seen": "2026-08-15",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:task-earn-online62.example",
+    "type": "domain",
+    "value": "task-earn-online62.example",
+    "first_seen": "2026-07-29",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:task-earn-online66.example",
+    "type": "domain",
+    "value": "task-earn-online66.example",
+    "first_seen": "2026-06-28",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:task-earn-pro51.example",
+    "type": "domain",
+    "value": "task-earn-pro51.example",
+    "first_seen": "2026-07-09",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "domain:tech-repair-hub-43.example",
+    "type": "domain",
+    "value": "tech-repair-hub-43.example",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:tech-repair-hub-india.example",
+    "type": "domain",
+    "value": "tech-repair-hub-india.example",
+    "first_seen": "2025-08-29",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:tech-repair-hub-noida.example",
+    "type": "domain",
+    "value": "tech-repair-hub-noida.example",
+    "first_seen": "2025-10-09",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:traffic-fine-clear91.example",
+    "type": "domain",
+    "value": "traffic-fine-clear91.example",
+    "first_seen": "2026-09-12",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:traffic-fine-now31.example",
+    "type": "domain",
+    "value": "traffic-fine-now31.example",
+    "first_seen": "2026-09-10",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "domain:urban-salon-delhi.example",
+    "type": "domain",
+    "value": "urban-salon-delhi.example",
+    "first_seen": "2025-11-14",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:urban-salon-noida.example",
+    "type": "domain",
+    "value": "urban-salon-noida.example",
+    "first_seen": "2025-11-02",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:vardhman-hardware-delhi.example",
+    "type": "domain",
+    "value": "vardhman-hardware-delhi.example",
+    "first_seen": "2025-11-21",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:vardhman-hardware-noida.example",
+    "type": "domain",
+    "value": "vardhman-hardware-noida.example",
+    "first_seen": "2025-08-13",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:wellness-physio-delhi.example",
+    "type": "domain",
+    "value": "wellness-physio-delhi.example",
+    "first_seen": "2025-06-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:wellness-physio-india.example",
+    "type": "domain",
+    "value": "wellness-physio-india.example",
+    "first_seen": "2025-07-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:zen-spa-25.example",
+    "type": "domain",
+    "value": "zen-spa-25.example",
+    "first_seen": "2026-05-26",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:zen-spa-india.example",
+    "type": "domain",
+    "value": "zen-spa-india.example",
+    "first_seen": "2026-01-06",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "domain:zen-spa-official.example",
+    "type": "domain",
+    "value": "zen-spa-official.example",
+    "first_seen": "2025-08-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "ip:192.0.2.105",
+    "type": "ip",
+    "value": "192.0.2.105",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "ip:192.0.2.115",
+    "type": "ip",
+    "value": "192.0.2.115",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "ip:192.0.2.143",
+    "type": "ip",
+    "value": "192.0.2.143",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "ip:192.0.2.224",
+    "type": "ip",
+    "value": "192.0.2.224",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "ip:192.0.2.229",
+    "type": "ip",
+    "value": "192.0.2.229",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "ip:192.0.2.239",
+    "type": "ip",
+    "value": "192.0.2.239",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "ip:192.0.2.251",
+    "type": "ip",
+    "value": "192.0.2.251",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "ip:192.0.2.26",
+    "type": "ip",
+    "value": "192.0.2.26",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "ip:192.0.2.31",
+    "type": "ip",
+    "value": "192.0.2.31",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "ip:192.0.2.33",
+    "type": "ip",
+    "value": "192.0.2.33",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "ip:192.0.2.90",
+    "type": "ip",
+    "value": "192.0.2.90",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "ip:192.0.2.96",
+    "type": "ip",
+    "value": "192.0.2.96",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "ip:198.51.100.179",
+    "type": "ip",
+    "value": "198.51.100.179",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "ip:198.51.100.28",
+    "type": "ip",
+    "value": "198.51.100.28",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "ip:203.0.113.10",
+    "type": "ip",
+    "value": "203.0.113.10",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "ip:203.0.113.109",
+    "type": "ip",
+    "value": "203.0.113.109",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "ip:203.0.113.147",
+    "type": "ip",
+    "value": "203.0.113.147",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "ip:203.0.113.185",
+    "type": "ip",
+    "value": "203.0.113.185",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "ip:203.0.113.247",
+    "type": "ip",
+    "value": "203.0.113.247",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "ip:203.0.113.51",
+    "type": "ip",
+    "value": "203.0.113.51",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "ip:203.0.113.97",
+    "type": "ip",
+    "value": "203.0.113.97",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "kit:kit-82feb1f5b583",
+    "type": "kit",
+    "value": "kit-82feb1f5b583",
+    "first_seen": "2026-01-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "kit:kit-96a2350266d3",
+    "type": "kit",
+    "value": "kit-96a2350266d3",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "kit:kit-9bb876ec085d",
+    "type": "kit",
+    "value": "kit-9bb876ec085d",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "kit:kit-bd71cdf7f92c",
+    "type": "kit",
+    "value": "kit-bd71cdf7f92c",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "nameserver:ns1.budgethost-dns.example",
+    "type": "nameserver",
+    "value": "ns1.budgethost-dns.example",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "nameserver:ns1.cloudnest-dns.example",
+    "type": "nameserver",
+    "value": "ns1.cloudnest-dns.example",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "nameserver:ns1.edge15-dns.example",
+    "type": "nameserver",
+    "value": "ns1.edge15-dns.example",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "nameserver:ns1.fastzone11-dns.example",
+    "type": "nameserver",
+    "value": "ns1.fastzone11-dns.example",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "nameserver:ns1.fastzone20-dns.example",
+    "type": "nameserver",
+    "value": "ns1.fastzone20-dns.example",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "nameserver:ns1.fastzone39-dns.example",
+    "type": "nameserver",
+    "value": "ns1.fastzone39-dns.example",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "nameserver:ns1.fastzone80-dns.example",
+    "type": "nameserver",
+    "value": "ns1.fastzone80-dns.example",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "nameserver:ns1.metrohosting-dns.example",
+    "type": "nameserver",
+    "value": "ns1.metrohosting-dns.example",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "nameserver:ns2.budgethost-dns.example",
+    "type": "nameserver",
+    "value": "ns2.budgethost-dns.example",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "nameserver:ns2.cloudnest-dns.example",
+    "type": "nameserver",
+    "value": "ns2.cloudnest-dns.example",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "nameserver:ns2.edge15-dns.example",
+    "type": "nameserver",
+    "value": "ns2.edge15-dns.example",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "nameserver:ns2.fastzone11-dns.example",
+    "type": "nameserver",
+    "value": "ns2.fastzone11-dns.example",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "nameserver:ns2.fastzone20-dns.example",
+    "type": "nameserver",
+    "value": "ns2.fastzone20-dns.example",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "nameserver:ns2.fastzone39-dns.example",
+    "type": "nameserver",
+    "value": "ns2.fastzone39-dns.example",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "nameserver:ns2.fastzone80-dns.example",
+    "type": "nameserver",
+    "value": "ns2.fastzone80-dns.example",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "nameserver:ns2.metrohosting-dns.example",
+    "type": "nameserver",
+    "value": "ns2.metrohosting-dns.example",
+    "first_seen": "2025-06-01",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55117 61052",
+    "type": "phone",
+    "value": "+91 55117 61052",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "phone:+91 55189 60868",
+    "type": "phone",
+    "value": "+91 55189 60868",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "phone:+91 55198 78732",
+    "type": "phone",
+    "value": "+91 55198 78732",
+    "first_seen": "2025-08-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55215 27368",
+    "type": "phone",
+    "value": "+91 55215 27368",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "phone:+91 55249 12125",
+    "type": "phone",
+    "value": "+91 55249 12125",
+    "first_seen": "2025-09-13",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55252 83772",
+    "type": "phone",
+    "value": "+91 55252 83772",
+    "first_seen": "2025-10-28",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55330 80465",
+    "type": "phone",
+    "value": "+91 55330 80465",
+    "first_seen": "2025-08-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55354 64559",
+    "type": "phone",
+    "value": "+91 55354 64559",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "phone:+91 55370 57943",
+    "type": "phone",
+    "value": "+91 55370 57943",
+    "first_seen": "2025-11-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55377 20208",
+    "type": "phone",
+    "value": "+91 55377 20208",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "phone:+91 55381 17989",
+    "type": "phone",
+    "value": "+91 55381 17989",
+    "first_seen": "2025-09-14",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55405 39473",
+    "type": "phone",
+    "value": "+91 55405 39473",
+    "first_seen": "2025-06-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55406 27973",
+    "type": "phone",
+    "value": "+91 55406 27973",
+    "first_seen": "2025-06-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55427 18783",
+    "type": "phone",
+    "value": "+91 55427 18783",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "phone:+91 55430 47171",
+    "type": "phone",
+    "value": "+91 55430 47171",
+    "first_seen": "2025-08-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55465 16265",
+    "type": "phone",
+    "value": "+91 55465 16265",
+    "first_seen": "2025-11-21",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55466 41186",
+    "type": "phone",
+    "value": "+91 55466 41186",
+    "first_seen": "2025-09-17",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55479 58760",
+    "type": "phone",
+    "value": "+91 55479 58760",
+    "first_seen": "2025-11-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55480 97098",
+    "type": "phone",
+    "value": "+91 55480 97098",
+    "first_seen": "2025-08-06",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55504 88554",
+    "type": "phone",
+    "value": "+91 55504 88554",
+    "first_seen": "2025-11-14",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55505 53544",
+    "type": "phone",
+    "value": "+91 55505 53544",
+    "first_seen": "2026-02-22",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55507 72739",
+    "type": "phone",
+    "value": "+91 55507 72739",
+    "first_seen": "2025-11-11",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55539 45649",
+    "type": "phone",
+    "value": "+91 55539 45649",
+    "first_seen": "2025-07-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55543 51471",
+    "type": "phone",
+    "value": "+91 55543 51471",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "phone:+91 55561 41963",
+    "type": "phone",
+    "value": "+91 55561 41963",
+    "first_seen": "2026-02-28",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55562 14929",
+    "type": "phone",
+    "value": "+91 55562 14929",
+    "first_seen": "2025-08-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55564 54681",
+    "type": "phone",
+    "value": "+91 55564 54681",
+    "first_seen": "2025-10-21",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55569 94972",
+    "type": "phone",
+    "value": "+91 55569 94972",
+    "first_seen": "2025-09-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55582 19567",
+    "type": "phone",
+    "value": "+91 55582 19567",
+    "first_seen": "2025-10-24",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55622 35415",
+    "type": "phone",
+    "value": "+91 55622 35415",
+    "first_seen": "2025-12-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55646 26591",
+    "type": "phone",
+    "value": "+91 55646 26591",
+    "first_seen": "2026-02-27",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55648 12154",
+    "type": "phone",
+    "value": "+91 55648 12154",
+    "first_seen": "2026-01-28",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55650 27781",
+    "type": "phone",
+    "value": "+91 55650 27781",
+    "first_seen": "2025-08-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55650 97044",
+    "type": "phone",
+    "value": "+91 55650 97044",
+    "first_seen": "2025-12-02",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55665 52746",
+    "type": "phone",
+    "value": "+91 55665 52746",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "phone:+91 55669 62082",
+    "type": "phone",
+    "value": "+91 55669 62082",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "phone:+91 55673 65885",
+    "type": "phone",
+    "value": "+91 55673 65885",
+    "first_seen": "2025-08-12",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55675 45601",
+    "type": "phone",
+    "value": "+91 55675 45601",
+    "first_seen": "2025-09-15",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55685 58864",
+    "type": "phone",
+    "value": "+91 55685 58864",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "phone:+91 55695 53583",
+    "type": "phone",
+    "value": "+91 55695 53583",
+    "first_seen": "2025-08-13",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55708 71592",
+    "type": "phone",
+    "value": "+91 55708 71592",
+    "first_seen": "2025-07-31",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55745 63011",
+    "type": "phone",
+    "value": "+91 55745 63011",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "phone:+91 55754 51078",
+    "type": "phone",
+    "value": "+91 55754 51078",
+    "first_seen": "2025-09-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55789 25506",
+    "type": "phone",
+    "value": "+91 55789 25506",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "phone:+91 55797 41745",
+    "type": "phone",
+    "value": "+91 55797 41745",
+    "first_seen": "2026-02-19",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55797 70387",
+    "type": "phone",
+    "value": "+91 55797 70387",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "phone:+91 55812 17686",
+    "type": "phone",
+    "value": "+91 55812 17686",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "phone:+91 55830 68341",
+    "type": "phone",
+    "value": "+91 55830 68341",
+    "first_seen": "2025-08-10",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55834 65851",
+    "type": "phone",
+    "value": "+91 55834 65851",
+    "first_seen": "2025-08-03",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55837 51934",
+    "type": "phone",
+    "value": "+91 55837 51934",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "phone:+91 55840 85088",
+    "type": "phone",
+    "value": "+91 55840 85088",
+    "first_seen": "2025-06-08",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55872 72773",
+    "type": "phone",
+    "value": "+91 55872 72773",
+    "first_seen": "2025-10-09",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55875 54520",
+    "type": "phone",
+    "value": "+91 55875 54520",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "phone:+91 55886 82102",
+    "type": "phone",
+    "value": "+91 55886 82102",
+    "first_seen": "2025-11-19",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55888 41886",
+    "type": "phone",
+    "value": "+91 55888 41886",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "phone:+91 55894 70142",
+    "type": "phone",
+    "value": "+91 55894 70142",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "phone:+91 55902 93086",
+    "type": "phone",
+    "value": "+91 55902 93086",
+    "first_seen": "2025-11-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55907 67779",
+    "type": "phone",
+    "value": "+91 55907 67779",
+    "first_seen": "2025-07-25",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55909 61717",
+    "type": "phone",
+    "value": "+91 55909 61717",
+    "first_seen": "2025-08-07",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55930 59968",
+    "type": "phone",
+    "value": "+91 55930 59968",
+    "first_seen": "2025-10-20",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "phone:+91 55964 30892",
+    "type": "phone",
+    "value": "+91 55964 30892",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "phone:+91 55986 30932",
+    "type": "phone",
+    "value": "+91 55986 30932",
+    "first_seen": "2025-12-30",
+    "last_seen": "2026-11-30"
+  },
+  {
+    "id": "upi:acct.renew2842@examplepay",
+    "type": "upi",
+    "value": "acct.renew2842@examplepay",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "upi:challan.desk2468@examplepay",
+    "type": "upi",
+    "value": "challan.desk2468@examplepay",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "upi:credit.unlock1195@testupi",
+    "type": "upi",
+    "value": "credit.unlock1195@testupi",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "upi:credit.unlock4108@testupi",
+    "type": "upi",
+    "value": "credit.unlock4108@testupi",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "upi:credit.unlock4232@testupi",
+    "type": "upi",
+    "value": "credit.unlock4232@testupi",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "upi:earn.wallet7140@testupi",
+    "type": "upi",
+    "value": "earn.wallet7140@testupi",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "upi:fine.collect211@examplepay",
+    "type": "upi",
+    "value": "fine.collect211@examplepay",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "upi:fine.collect7739@demobank",
+    "type": "upi",
+    "value": "fine.collect7739@demobank",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "upi:fine.collect9068@testupi",
+    "type": "upi",
+    "value": "fine.collect9068@testupi",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "upi:kyc.fee2425@examplepay",
+    "type": "upi",
+    "value": "kyc.fee2425@examplepay",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "upi:kyc.fee2432@testupi",
+    "type": "upi",
+    "value": "kyc.fee2432@testupi",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "upi:kyc.fee7143@examplepay",
+    "type": "upi",
+    "value": "kyc.fee7143@examplepay",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "upi:kyc.fee8477@testupi",
+    "type": "upi",
+    "value": "kyc.fee8477@testupi",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "upi:kyc.verify3167@examplepay",
+    "type": "upi",
+    "value": "kyc.verify3167@examplepay",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "upi:kyc.verify6946@examplepay",
+    "type": "upi",
+    "value": "kyc.verify6946@examplepay",
+    "first_seen": "2026-02-16",
+    "last_seen": "2026-04-26"
+  },
+  {
+    "id": "upi:parcel.release1532@demobank",
+    "type": "upi",
+    "value": "parcel.release1532@demobank",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "upi:parcel.release3006@examplepay",
+    "type": "upi",
+    "value": "parcel.release3006@examplepay",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "upi:parcel.release6329@testupi",
+    "type": "upi",
+    "value": "parcel.release6329@testupi",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "upi:parcel.release6567@demobank",
+    "type": "upi",
+    "value": "parcel.release6567@demobank",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "upi:parcel.release6919@testupi",
+    "type": "upi",
+    "value": "parcel.release6919@testupi",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "upi:parcel.release7181@testupi",
+    "type": "upi",
+    "value": "parcel.release7181@testupi",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "upi:penalty.pay6880@examplepay",
+    "type": "upi",
+    "value": "penalty.pay6880@examplepay",
+    "first_seen": "2026-06-27",
+    "last_seen": "2026-10-08"
+  },
+  {
+    "id": "upi:processing.charge5580@examplepay",
+    "type": "upi",
+    "value": "processing.charge5580@examplepay",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "upi:processing.charge6188@testupi",
+    "type": "upi",
+    "value": "processing.charge6188@testupi",
+    "first_seen": "2026-02-18",
+    "last_seen": "2026-06-16"
+  },
+  {
+    "id": "upi:redeliver.fee2803@demobank",
+    "type": "upi",
+    "value": "redeliver.fee2803@demobank",
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-05-07"
+  },
+  {
+    "id": "upi:task.deposit1210@examplepay",
+    "type": "upi",
+    "value": "task.deposit1210@examplepay",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "upi:task.deposit2529@examplepay",
+    "type": "upi",
+    "value": "task.deposit2529@examplepay",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "upi:task.deposit4137@testupi",
+    "type": "upi",
+    "value": "task.deposit4137@testupi",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "upi:task.deposit9430@examplepay",
+    "type": "upi",
+    "value": "task.deposit9430@examplepay",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "upi:vip.upgrade5444@examplepay",
+    "type": "upi",
+    "value": "vip.upgrade5444@examplepay",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  },
+  {
+    "id": "upi:vip.upgrade6688@demobank",
+    "type": "upi",
+    "value": "vip.upgrade6688@demobank",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-09-07"
+  }
+]

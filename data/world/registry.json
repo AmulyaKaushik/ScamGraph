@@ -1,0 +1,184 @@
+{
+  "companies": [
+    {
+      "cin": "EXU67190DL2016PTC0101",
+      "name": "Suraksha Capital Advisors Pvt Ltd",
+      "status": "Active",
+      "incorporated": "2016-04-11",
+      "city": "New Delhi"
+    },
+    {
+      "cin": "EXU74999UP2023PTC0102",
+      "name": "Suraksha Capital Advisory Services Pvt Ltd",
+      "status": "Active",
+      "incorporated": "2023-08-02",
+      "city": "Noida"
+    },
+    {
+      "cin": "EXL65110MH1998PLC0103",
+      "name": "Meridian Bank Ltd",
+      "status": "Active",
+      "incorporated": "1998-01-20",
+      "city": "Mumbai"
+    },
+    {
+      "cin": "EXU63030HR2012PTC0104",
+      "name": "Nimbus Logistics Pvt Ltd",
+      "status": "Active",
+      "incorporated": "2012-06-05",
+      "city": "Gurugram"
+    },
+    {
+      "cin": "EXU65921DL2009PLC0105",
+      "name": "Vardhan Finlease Ltd",
+      "status": "Struck Off",
+      "incorporated": "2009-03-14",
+      "city": "New Delhi"
+    },
+    {
+      "cin": "EXU66000KA2014PTC0106",
+      "name": "Lotus Insurance Brokers Pvt Ltd",
+      "status": "Active",
+      "incorporated": "2014-09-30",
+      "city": "Bengaluru"
+    },
+    {
+      "cin": "EXU51397UP2018PTC0107",
+      "name": "Arogya Pharma Distributors Pvt Ltd",
+      "status": "Active",
+      "incorporated": "2018-02-08",
+      "city": "Noida"
+    },
+    {
+      "cin": "EXU74900DL2026PTC0108",
+      "name": "Pinnacle Tasks Digital Pvt Ltd",
+      "status": "Active",
+      "incorporated": "2026-07-21",
+      "city": "New Delhi"
+    },
+    {
+      "cin": "EXU01100RJ2015PTC0109",
+      "name": "Bharat Kisan Agro Pvt Ltd",
+      "status": "Active",
+      "incorporated": "2015-11-03",
+      "city": "Jaipur"
+    }
+  ],
+  "gst": [
+    {
+      "gstin": "07EXSCA0101A1Z5",
+      "legal_name": "Suraksha Capital Advisors Pvt Ltd",
+      "status": "Active"
+    },
+    {
+      "gstin": "09EXSCS0102A1Z3",
+      "legal_name": "Suraksha Capital Advisory Services Pvt Ltd",
+      "status": "Active"
+    },
+    {
+      "gstin": "27EXMBL0103A1Z1",
+      "legal_name": "Meridian Bank Ltd",
+      "status": "Active"
+    },
+    {
+      "gstin": "06EXNLP0104A1Z9",
+      "legal_name": "Nimbus Logistics Pvt Ltd",
+      "status": "Active"
+    },
+    {
+      "gstin": "07EXVFL0105A1Z7",
+      "legal_name": "Vardhan Finlease Ltd",
+      "status": "Cancelled"
+    },
+    {
+      "gstin": "29EXLIB0106A1Z2",
+      "legal_name": "Lotus Insurance Brokers Pvt Ltd",
+      "status": "Active"
+    },
+    {
+      "gstin": "09EXAPD0107A1Z6",
+      "legal_name": "Arogya Pharma Distributors Pvt Ltd",
+      "status": "Active"
+    },
+    {
+      "gstin": "09EXSHT0110A1Z4",
+      "legal_name": "Shreeji Traders",
+      "status": "Active"
+    },
+    {
+      "gstin": "08EXBKA0109A1Z8",
+      "legal_name": "Bharat Kisan Agro Pvt Ltd",
+      "status": "Active"
+    }
+  ],
+  "regulators": [
+    {
+      "regulator": "SEBI",
+      "reg_no": "SEBI/IA/EX/0101",
+      "entity_name": "Suraksha Capital Advisors Pvt Ltd",
+      "category": "Investment Adviser",
+      "status": "Active"
+    },
+    {
+      "regulator": "RBI",
+      "reg_no": "RBI/BANK/EX/0103",
+      "entity_name": "Meridian Bank Ltd",
+      "category": "Scheduled Commercial Bank",
+      "status": "Active"
+    },
+    {
+      "regulator": "RBI",
+      "reg_no": "RBI/NBFC/EX/0105",
+      "entity_name": "Vardhan Finlease Ltd",
+      "category": "NBFC",
+      "status": "Cancelled"
+    },
+    {
+      "regulator": "IRDAI",
+      "reg_no": "IRDAI/BR/EX/0106",
+      "entity_name": "Lotus Insurance Brokers Pvt Ltd",
+      "category": "Direct Broker",
+      "status": "Active"
+    }
+  ],
+  "footprints": [
+    {
+      "business_name": "Suraksha Capital Advisors Pvt Ltd",
+      "official_domain": "surakshacapital.example",
+      "official_phones": [
+        "+91 55100 10101"
+      ]
+    },
+    {
+      "business_name": "Meridian Bank Ltd",
+      "official_domain": "meridianbank.example",
+      "official_phones": [
+        "+91 55100 10103"
+      ]
+    },
+    {
+      "business_name": "Nimbus Logistics Pvt Ltd",
+      "official_domain": "nimbuslogistics.example",
+      "official_phones": [
+        "+91 55100 10104"
+      ]
+    },
+    {
+      "business_name": "Lotus Insurance Brokers Pvt Ltd",
+      "official_domain": "lotusinsurance.example",
+      "official_phones": [
+        "+91 55100 10106"
+      ]
+    },
+    {
+      "business_name": "Arogya Pharma Distributors Pvt Ltd",
+      "official_domain": "arogyapharma.example",
+      "official_phones": []
+    },
+    {
+      "business_name": "Bharat Kisan Agro Pvt Ltd",
+      "official_domain": "bharatkisanagro.example",
+      "official_phones": []
+    }
+  ]
+}

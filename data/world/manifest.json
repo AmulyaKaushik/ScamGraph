@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "indicators": 464,
+  "by_type": {
+    "analytics": 47,
+    "cert": 127,
+    "domain": 156,
+    "ip": 21,
+    "kit": 4,
+    "nameserver": 16,
+    "phone": 62,
+    "upi": 31
+  },
+  "evidence": 975,
+  "campaigns": {
+    "C1": 35,
+    "C2": 37,
+    "C3": 31,
+    "C4": 37,
+    "C5": 33
+  },
+  "decoys": {
+    "shared_kit": 1,
+    "shared_hosting": 80,
+    "recycled_ip": 6,
+    "warning_site": 3
+  },
+  "businesses": 11
+}

@@ -38,6 +38,7 @@ class Relation(str, Enum):
     COLLECTS_TO = "collects_to"        # domain -> upi
     LISTS_CONTACT = "lists_contact"    # domain -> phone
     PHONE_LINKED_UPI = "phone_linked_upi"
+    MENTIONS = "mentions"              # page names an indicator without using it
 
 
 class EvidenceSource(str, Enum):
@@ -70,6 +71,15 @@ class PageSnapshot(BaseModel):
 
 
 # --- Part D: business records -------------------------------------------------
+
+class Verdict(str, Enum):
+    """Honest verdict labels. The tool never says "fraud"."""
+
+    LIKELY_LEGITIMATE = "Likely legitimate"
+    LIKELY_IMPERSONATION = "Likely impersonation"
+    INACTIVE_ENTITY = "Inactive entity"
+    UNVERIFIED = "Unverified"
+
 
 class CompanyRecord(BaseModel):
     cin: str
@@ -116,6 +126,16 @@ class World(BaseModel):
 # --- Answer key: written by the generator, read only by scoring/ --------------
 
 class AnswerKey(BaseModel):
+    seed: int
     campaigns: dict[str, list[str]]           # campaign ID -> indicator IDs
+    campaign_themes: dict[str, str]           # campaign ID -> scam type
     decoys: dict[str, list[str]]              # decoy kind -> indicator IDs
-    business_verdicts: dict[str, str] = Field(default_factory=dict)
+    injection_pages: list[str] = Field(default_factory=list)
+    business_verdicts: dict[str, str] = Field(default_factory=dict)  # message ID -> verdict
+
+
+class BusinessMessage(BaseModel):
+    """A sample input for Part D: a business name or a pasted message."""
+
+    id: str
+    text: str
