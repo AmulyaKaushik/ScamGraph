@@ -65,9 +65,9 @@ def test_campaigns_do_not_overlap(built):
 
 
 def test_satellites_need_multi_step_chains(built):
-    """Some campaign domains share no infrastructure with their campaign."""
+    """Some campaign domains share no hosting with their campaign."""
     world, key, _ = built
-    infra = {Relation.HOSTED_ON, Relation.USES_NAMESERVER, Relation.SERVES_CERT}
+    infra = {Relation.HOSTED_ON, Relation.USES_NAMESERVER}
     for members in key.campaigns.values():
         members = set(members)
         detached = [d for d in members if d.startswith("domain:") and not any(

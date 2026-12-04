@@ -118,7 +118,7 @@ class WorldBuilder:
     def build_hosting(self) -> dict[str, dict]:
         providers = {}
         for name in vocab.HOSTING_PROVIDERS:
-            ips = [self.add(T.IP, self.new_ip(), WORLD_START, WORLD_END) for _ in range(2)]
+            ips = [self.add(T.IP, self.new_ip(), WORLD_START, WORLD_END)]  # one busy shared IP
             ns = [self.add(T.NAMESERVER, f"ns{i}.{name}-dns.example", WORLD_START, WORLD_END)
                   for i in (1, 2)]
             providers[name] = {"ips": ips, "ns": ns}
@@ -210,7 +210,7 @@ class WorldBuilder:
                 # Satellite: shared hosting and its own cert, linked by one contact detail only.
                 provider = providers[self.rng.choice(vocab.HOSTING_PROVIDERS)]
                 self.host_on(domain, self.rng.choice(provider["ips"]), provider["ns"], d_start, end)
-                self.attach_cert(domain, d_start, end)
+                mine(self.attach_cert(domain, d_start, end))
                 if self.rng.random() < 0.5:
                     self.link(R.LISTS_CONTACT, domain, phone, self.day_between(d_start, end),
                               "phone on payment page")

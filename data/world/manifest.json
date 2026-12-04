@@ -1,11 +1,11 @@
 {
   "seed": 42,
-  "indicators": 464,
+  "indicators": 461,
   "by_type": {
     "analytics": 47,
     "cert": 127,
     "domain": 156,
-    "ip": 21,
+    "ip": 18,
     "kit": 4,
     "nameserver": 16,
     "phone": 62,
@@ -13,11 +13,11 @@
   },
   "evidence": 975,
   "campaigns": {
-    "C1": 35,
-    "C2": 37,
-    "C3": 31,
-    "C4": 37,
-    "C5": 33
+    "C1": 38,
+    "C2": 40,
+    "C3": 34,
+    "C4": 40,
+    "C5": 36
   },
   "decoys": {
     "shared_kit": 1,
