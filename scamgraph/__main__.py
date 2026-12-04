@@ -84,6 +84,26 @@ def cmd_kundli(args) -> int:
     return 0
 
 
+def cmd_investigate(args) -> int:
+    from scamgraph.agent import Investigator
+
+    run = Investigator().run(args.seed)
+    print(f"Mode: {run.mode}  ({run.duration_s}s)  {run.note}\n")
+    for i, step in enumerate(run.steps, start=1):
+        print(f"  step {i}: {step.tool}({step.arguments}) -> {step.summary}")
+    print(f"\n{run.report}\n")
+    if run.removed_sentences:
+        print("Removed by the evidence guard:")
+        for s in run.removed_sentences:
+            print(f"  - {s.text}  ({s.reason})")
+    if args.save:
+        out = Path(args.save)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(run.model_dump_json(indent=2) + "\n")
+        print(f"\nSaved {out}")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(prog="scamgraph")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -103,6 +123,10 @@ def main() -> int:
     b.add_argument("text")
     b.add_argument("--json", action="store_true")
     b.set_defaults(func=cmd_kundli)
+    a = sub.add_parser("investigate", help="AI investigator (Groq) with evidence guard")
+    a.add_argument("seed")
+    a.add_argument("--save", help="write the run to this JSON file")
+    a.set_defaults(func=cmd_investigate)
     args = parser.parse_args()
     return args.func(args)
 

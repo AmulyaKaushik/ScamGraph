@@ -6,6 +6,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
 from scamgraph import __version__
+from scamgraph.agent import InvestigationRun, Investigator
 from scamgraph.business import KundliReport
 from scamgraph.config import SAMPLES_DIR, WEB_DIR
 from scamgraph.casefile import CaseFile
@@ -95,6 +96,17 @@ def kundli(request: KundliRequest):
 def kundli_samples() -> list[dict]:
     import json
     return json.loads((SAMPLES_DIR / "business_messages.json").read_text(encoding="utf-8"))
+
+
+class InvestigateRequest(BaseModel):
+    seed: str
+
+
+@app.post("/api/investigate", response_model=InvestigationRun)
+def investigate(request: InvestigateRequest):
+    if resolve_seed(get_graph(), request.seed) is None:
+        raise HTTPException(status_code=404, detail=f"Unknown indicator: {request.seed}")
+    return Investigator().run(request.seed)
 
 
 @app.get("/api/indicators")

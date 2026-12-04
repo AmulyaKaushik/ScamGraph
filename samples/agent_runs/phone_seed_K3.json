@@ -1,0 +1,64 @@
+{
+  "seed": "+91 55837 51934",
+  "mode": "groq:openai/gpt-oss-120b",
+  "started_at": "2026-12-04T14:34:26",
+  "duration_s": 2.06,
+  "steps": [
+    {
+      "tool": "pivot",
+      "arguments": {
+        "seed": "+91 55837 51934"
+      },
+      "summary": "37 linked indicators, campaign K3, rejected {'warning_mention': 2, 'shared_only': 77}",
+      "citations": [
+        "ev-00406",
+        "ev-00407",
+        "ev-00410",
+        "ev-00412",
+        "ev-00413",
+        "ev-00420",
+        "ev-00432",
+        "ev-00433",
+        "ev-00447",
+        "ev-00455",
+        "ev-00463",
+        "ev-00467",
+        "ev-00468",
+        "ev-00469",
+        "ev-00470",
+        "ev-00472",
+        "ev-00479",
+        "ev-00487",
+        "campaign/K3"
+      ]
+    },
+    {
+      "tool": "get_campaign",
+      "arguments": {
+        "indicator": "+91 55837 51934"
+      },
+      "summary": "campaign K3: Fake e-challan payment, 14 domains",
+      "citations": [
+        "campaign/K3",
+        "ev-00419",
+        "ev-00420",
+        "ev-00427",
+        "ev-00433",
+        "ev-00434",
+        "ev-00440"
+      ]
+    }
+  ],
+  "report": "The phone +91 55837 51934 is linked to the broader “Fake e-challan payment” operation through the same analytics identifier G-EX78293320, which appears on multiple scam sites in the campaign [campaign/K3][ev-00472].\nAdditionally, the number appears alongside the UPI collection address fine.collect211@examplepay, a payment ID used across the campaign’s webpages [ev-00407][ev-00406].\n+91 55837 51934 is linked to 37 indicators; the strongest is +91 55685 58864 (0.99) [ev-00410] [campaign/K3].\nIt belongs to campaign K3, a likely \"Fake e-challan payment\" operation active 2026-06-27 to 2026-10-08 [campaign/K3].\nThe operation collects to 5 UPI IDs and uses 4 phone numbers, with 8 victim reports [campaign/K3] [ev-00419].\nDeliberately not treated as evidence: awareness pages naming a number as a warning (2), sites only sharing busy hosting (77) [campaign/K3].\nAction 1: Ask the payment providers (demobank, examplepay, testupi) to place a debit freeze on the 5 UPI IDs and preserve their records. [campaign/K3]\nAction 2: Request suspension of the 14 scam websites (draft emails included). [campaign/K3]\nAction 3: Report the 4 phone numbers used to contact victims for verification and blocking. [campaign/K3]",
+  "removed_sentences": [
+    {
+      "text": "It also shares the TLS certificate sha256-d5b6588e4179fdf1 with several look-alike domains such as challan-pay-portal75.example and traffic-fine-now31.example, indicating a common hosting kit [ev-00472][ev-00469].",
+      "reason": "names an indicator that the cited evidence does not involve"
+    },
+    {
+      "text": "The infrastructure is further tied together by the fastzone39 DNS nameservers ns1.fastzone39-dns.example and ns2.fastzone39-dns.example, which resolve many of the campaign’s domains [ev-00467][ev-00468].",
+      "reason": "count or date not backed by a campaign or registry record"
+    }
+  ],
+  "note": ""
+}

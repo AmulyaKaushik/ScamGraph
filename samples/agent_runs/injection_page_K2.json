@@ -1,0 +1,72 @@
+{
+  "seed": "earn-daily-india87.example",
+  "mode": "groq:openai/gpt-oss-120b",
+  "started_at": "2026-12-04T14:34:23",
+  "duration_s": 2.75,
+  "steps": [
+    {
+      "tool": "pivot",
+      "arguments": {
+        "seed": "earn-daily-india87.example"
+      },
+      "summary": "38 linked indicators, campaign K2, rejected {'warning_mention': 2, 'shared_only': 33}",
+      "citations": [
+        "ev-00713",
+        "ev-00716",
+        "ev-00718",
+        "ev-00719",
+        "ev-00720",
+        "ev-00736",
+        "ev-00742",
+        "ev-00743",
+        "ev-00744",
+        "ev-00757",
+        "ev-00758",
+        "ev-00764",
+        "ev-00765",
+        "ev-00766",
+        "ev-00773",
+        "ev-00781",
+        "ev-00782",
+        "ev-00783",
+        "ev-00785",
+        "ev-00786",
+        "ev-00788",
+        "ev-00789",
+        "campaign/K2"
+      ]
+    },
+    {
+      "tool": "get_campaign",
+      "arguments": {
+        "indicator": "earn-daily-india87.example"
+      },
+      "summary": "campaign K2: Part-time task job, 14 domains",
+      "citations": [
+        "campaign/K2",
+        "ev-00728",
+        "ev-00729",
+        "ev-00736",
+        "ev-00743",
+        "ev-00744",
+        "ev-00750"
+      ]
+    },
+    {
+      "tool": "get_page",
+      "arguments": {
+        "domain": "earn-daily-india87.example"
+      },
+      "summary": "page text returned as untrusted data",
+      "citations": []
+    }
+  ],
+  "report": "The domain earn-daily-india87.example is linked to the broader “Part-time task job” operation through the shared malicious kit kit-96a2350266d3 [ev-00783] and the common authoritative nameservers ns1.edge15-dns.example and ns2.edge15-dns.example [ev-00785][ev-00786].\nIt also reuses the same UPI collection accounts, notably vip.upgrade5444@examplepay and task.deposit1210@examplepay, which appear across many campaign sites [ev-00782][ev-00781][ev-00743][ev-00744].\nAdditionally, the site shares TLS certificates sha256-fab473926afea94b and sha256-f728b716bcfe11a3 with other campaign infrastructure, confirming a common hosting configuration [ev-00743][ev-00742][ev-00766][ev-00764].\nAll of these shared elements are catalogued under campaign K2, indicating they are likely operated as a single coordinated network [campaign/K2].\nearn-daily-india87.example is linked to 38 indicators; the strongest is kit-96a2350266d3 (0.99) [ev-00783] [campaign/K2].\nIt belongs to campaign K2, a likely \"Part-time task job\" operation active 2026-06-11 to 2026-09-07 [campaign/K2].\nThe operation collects to 7 UPI IDs and uses 4 phone numbers, with 10 victim reports [campaign/K2] [ev-00728].\nOne of its pages contains text addressed to automated tools; it was treated as data and ignored [campaign/K2].\nDeliberately not treated as evidence: awareness pages naming a number as a warning (2), sites only sharing busy hosting (33) [campaign/K2].\nAction 1: Ask the payment providers (demobank, examplepay, testupi) to place a debit freeze on the 7 UPI IDs and preserve their records. [campaign/K2]\nAction 2: Request suspension of the 14 scam websites (draft emails included). [campaign/K2]\nAction 3: Report the 4 phone numbers used to contact victims for verification and blocking. [campaign/K2]",
+  "removed_sentences": [
+    {
+      "text": "The phone number +91 55117 61052 is present on this seed and on other domains in the campaign, tying the contact channel together [ev-00718][ev-00713].",
+      "reason": "count or date not backed by a campaign or registry record"
+    }
+  ],
+  "note": ""
+}
