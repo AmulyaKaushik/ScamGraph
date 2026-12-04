@@ -2,6 +2,7 @@
 
 from functools import lru_cache
 
+from scamgraph.business import BusinessChecker, KundliReport
 from scamgraph.casefile import CaseBuilder, CaseFile
 from scamgraph.cluster import CampaignProfile, Clusterer
 from scamgraph.graph import EvidenceGraph
@@ -39,3 +40,8 @@ def build_case(campaign_id: str) -> CaseFile:
     if campaign is None:
         raise KeyError(f"Unknown campaign: {campaign_id}")
     return CaseBuilder(get_graph()).build(campaign)
+
+
+def check_business(text: str) -> KundliReport:
+    graph = get_graph()
+    return BusinessChecker(graph.world.registry, graph, campaign_of).check(text)

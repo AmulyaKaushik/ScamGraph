@@ -3,15 +3,19 @@
 from fastapi import FastAPI, HTTPException, Query, Response
 from fastapi.staticfiles import StaticFiles
 
+from pydantic import BaseModel
+
 from scamgraph import __version__
-from scamgraph.config import WEB_DIR
+from scamgraph.business import KundliReport
+from scamgraph.config import SAMPLES_DIR, WEB_DIR
 from scamgraph.casefile import CaseFile
 from scamgraph.casefile_pdf import render_pdf
 from scamgraph.cluster import CampaignProfile
 from scamgraph.pivot import PivotResult
 from scamgraph.pivot import resolve_seed
 from scamgraph.service import (
-    build_case, campaign_of, get_campaign, get_campaigns, get_graph, get_pivoter,
+    build_case, campaign_of, check_business, get_campaign, get_campaigns, get_graph,
+    get_pivoter,
 )
 
 app = FastAPI(title="ScamGraph", version=__version__)
@@ -74,6 +78,23 @@ def case_for_seed(seed: str) -> dict:
                 "message": "This indicator is not part of any detected campaign."}
     return {"seed": indicator, "campaign": cid,
             "json": f"/api/case/{cid}.json", "pdf": f"/api/case/{cid}.pdf"}
+
+
+class KundliRequest(BaseModel):
+    text: str
+
+
+@app.post("/api/kundli", response_model=KundliReport)
+def kundli(request: KundliRequest):
+    if not request.text.strip():
+        raise HTTPException(status_code=422, detail="Enter a business name or paste a message.")
+    return check_business(request.text)
+
+
+@app.get("/api/kundli/samples")
+def kundli_samples() -> list[dict]:
+    import json
+    return json.loads((SAMPLES_DIR / "business_messages.json").read_text(encoding="utf-8"))
 
 
 @app.get("/api/indicators")

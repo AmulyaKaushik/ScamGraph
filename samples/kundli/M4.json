@@ -1,0 +1,48 @@
+{
+  "query": "Dear Meridian Bank customer, your KYC expires today. Update at kyc-update-meridian.example or your account will be blocked.",
+  "matched_name": "Meridian Bank Ltd",
+  "similar_names": [],
+  "claims": [
+    "Message pushes urgency or threats"
+  ],
+  "findings": [
+    {
+      "field": "Company registry",
+      "status": "Found",
+      "detail": "Meridian Bank Ltd, Active, incorporated 20 Jan 1998, Mumbai",
+      "source": "registry/companies/EXL65110MH1998PLC0103",
+      "effect": 15
+    },
+    {
+      "field": "GST registration",
+      "status": "Found",
+      "detail": "GSTIN 27EXMBL0103A1Z1, Active",
+      "source": "registry/gst/27EXMBL0103A1Z1",
+      "effect": 10
+    },
+    {
+      "field": "Regulator registration",
+      "status": "Not checked",
+      "detail": "The message makes no regulator claim",
+      "source": "",
+      "effect": 0
+    },
+    {
+      "field": "Website kyc-update-meridian[.]example",
+      "status": "Found",
+      "detail": "Differs from the official website (meridianbank[.]example)",
+      "source": "registry/footprint/Meridian Bank Ltd",
+      "effect": -25
+    },
+    {
+      "field": "Message pattern",
+      "status": "Found",
+      "detail": "Message pushes urgency or threats",
+      "source": "",
+      "effect": -10
+    }
+  ],
+  "trust_score": 20,
+  "verdict": "Likely impersonation",
+  "explanation": "Meridian Bank Ltd is a real, registered business, but the contact details or numbers in this message do not match its records."
+}

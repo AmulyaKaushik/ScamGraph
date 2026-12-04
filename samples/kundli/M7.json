@@ -1,0 +1,46 @@
+{
+  "query": "Nimbus Logistics: your parcel is held at customs. Call our desk at +91 55100 10104 or visit nimbuslogistics.example",
+  "matched_name": "Nimbus Logistics Pvt Ltd",
+  "similar_names": [],
+  "claims": [],
+  "findings": [
+    {
+      "field": "Company registry",
+      "status": "Found",
+      "detail": "Nimbus Logistics Pvt Ltd, Active, incorporated 05 Jun 2012, Gurugram",
+      "source": "registry/companies/EXU63030HR2012PTC0104",
+      "effect": 15
+    },
+    {
+      "field": "GST registration",
+      "status": "Found",
+      "detail": "GSTIN 06EXNLP0104A1Z9, Active",
+      "source": "registry/gst/06EXNLP0104A1Z9",
+      "effect": 10
+    },
+    {
+      "field": "Regulator registration",
+      "status": "Not checked",
+      "detail": "The message makes no regulator claim",
+      "source": "",
+      "effect": 0
+    },
+    {
+      "field": "Website nimbuslogistics[.]example",
+      "status": "Found",
+      "detail": "Matches the official website",
+      "source": "registry/footprint/Nimbus Logistics Pvt Ltd",
+      "effect": 10
+    },
+    {
+      "field": "Phone ...10104",
+      "status": "Found",
+      "detail": "Matches an official number",
+      "source": "registry/footprint/Nimbus Logistics Pvt Ltd",
+      "effect": 10
+    }
+  ],
+  "trust_score": 95,
+  "verdict": "Likely legitimate",
+  "explanation": "Nimbus Logistics Pvt Ltd is registered and active, and nothing in the message contradicts its records."
+}

@@ -1,0 +1,51 @@
+{
+  "query": "Suraksha Capital Advisory Services - SEBI registered stock advice. Guaranteed 5% weekly.",
+  "matched_name": "Suraksha Capital Advisory Services Pvt Ltd",
+  "similar_names": [
+    "Suraksha Capital Advisors Pvt Ltd"
+  ],
+  "claims": [
+    "Regulated by SEBI",
+    "Message promises guaranteed or very high returns"
+  ],
+  "findings": [
+    {
+      "field": "Company registry",
+      "status": "Found",
+      "detail": "Suraksha Capital Advisory Services Pvt Ltd, Active, incorporated 02 Aug 2023, Noida",
+      "source": "registry/companies/EXU74999UP2023PTC0102",
+      "effect": 15
+    },
+    {
+      "field": "GST registration",
+      "status": "Found",
+      "detail": "GSTIN 09EXSCS0102A1Z3, Active",
+      "source": "registry/gst/09EXSCS0102A1Z3",
+      "effect": 10
+    },
+    {
+      "field": "SEBI registration (claimed)",
+      "status": "Not found",
+      "detail": "The message claims SEBI registration, but no SEBI record exists for this business",
+      "source": "",
+      "effect": -30
+    },
+    {
+      "field": "Contact details",
+      "status": "Not checked",
+      "detail": "No website or phone number in the message",
+      "source": "",
+      "effect": 0
+    },
+    {
+      "field": "Message pattern",
+      "status": "Found",
+      "detail": "Message promises guaranteed or very high returns",
+      "source": "",
+      "effect": -10
+    }
+  ],
+  "trust_score": 35,
+  "verdict": "Unverified",
+  "explanation": "Suraksha Capital Advisory Services Pvt Ltd exists, but the regulator registration it claims is not on record. Similar names exist (Suraksha Capital Advisors Pvt Ltd); check you have the right one."
+}

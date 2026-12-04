@@ -1,0 +1,39 @@
+{
+  "query": "Lotus Insurance Brokers",
+  "matched_name": "Lotus Insurance Brokers Pvt Ltd",
+  "similar_names": [],
+  "claims": [],
+  "findings": [
+    {
+      "field": "Company registry",
+      "status": "Found",
+      "detail": "Lotus Insurance Brokers Pvt Ltd, Active, incorporated 30 Sep 2014, Bengaluru",
+      "source": "registry/companies/EXU66000KA2014PTC0106",
+      "effect": 15
+    },
+    {
+      "field": "GST registration",
+      "status": "Found",
+      "detail": "GSTIN 29EXLIB0106A1Z2, Active",
+      "source": "registry/gst/29EXLIB0106A1Z2",
+      "effect": 10
+    },
+    {
+      "field": "Regulator registration",
+      "status": "Not checked",
+      "detail": "The message makes no regulator claim",
+      "source": "",
+      "effect": 0
+    },
+    {
+      "field": "Contact details",
+      "status": "Not checked",
+      "detail": "No website or phone number in the message",
+      "source": "",
+      "effect": 0
+    }
+  ],
+  "trust_score": 75,
+  "verdict": "Likely legitimate",
+  "explanation": "Lotus Insurance Brokers Pvt Ltd is registered and active, and nothing in the message contradicts its records."
+}

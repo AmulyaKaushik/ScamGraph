@@ -6,7 +6,9 @@ from pathlib import Path
 
 from scamgraph.casefile_pdf import render_pdf
 from scamgraph.pivot import resolve_seed
-from scamgraph.service import build_case, campaign_of, get_campaigns, get_graph, get_pivoter
+from scamgraph.service import (
+    build_case, campaign_of, check_business, get_campaigns, get_graph, get_pivoter,
+)
 
 
 def cmd_pivot(args) -> int:
@@ -69,6 +71,19 @@ def cmd_case(args) -> int:
     return 0
 
 
+def cmd_kundli(args) -> int:
+    report = check_business(args.text)
+    if args.json:
+        print(report.model_dump_json(indent=2))
+        return 0
+    print(f"{report.verdict.value}  (trust score {report.trust_score}/100)")
+    print(f"{report.explanation}\n")
+    for f in report.findings:
+        source = f"  [{f.source}]" if f.source else ""
+        print(f"  {f.status:<12} {f.field}: {f.detail}{source}")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(prog="scamgraph")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -84,6 +99,10 @@ def main() -> int:
     k.add_argument("target", help="campaign ID (e.g. K1) or any indicator in it")
     k.add_argument("--out", default="output")
     k.set_defaults(func=cmd_case)
+    b = sub.add_parser("kundli", help="verify a business name or pasted message")
+    b.add_argument("text")
+    b.add_argument("--json", action="store_true")
+    b.set_defaults(func=cmd_kundli)
     args = parser.parse_args()
     return args.func(args)
 

@@ -1,0 +1,75 @@
+{
+  "query": "Suraksha Capital Advisors (SEBI Reg. SEBI/IA/EX/0999) - Join our VIP WhatsApp group for 300% returns in 30 days! Call +91 55321 77881. Pay membership fee to vip.tips2231@examplepay",
+  "matched_name": "Suraksha Capital Advisors Pvt Ltd",
+  "similar_names": [
+    "Suraksha Capital Advisory Services Pvt Ltd"
+  ],
+  "claims": [
+    "Regulated by SEBI",
+    "Registration number SEBI/IA/EX/0999",
+    "Message promises guaranteed or very high returns",
+    "Message asks for an upfront fee",
+    "Message moves the conversation to private groups or apps"
+  ],
+  "findings": [
+    {
+      "field": "Company registry",
+      "status": "Found",
+      "detail": "Suraksha Capital Advisors Pvt Ltd, Active, incorporated 11 Apr 2016, New Delhi",
+      "source": "registry/companies/EXU67190DL2016PTC0101",
+      "effect": 15
+    },
+    {
+      "field": "GST registration",
+      "status": "Found",
+      "detail": "GSTIN 07EXSCA0101A1Z5, Active",
+      "source": "registry/gst/07EXSCA0101A1Z5",
+      "effect": 10
+    },
+    {
+      "field": "SEBI registration (claimed)",
+      "status": "Found",
+      "detail": "SEBI/IA/EX/0101, Investment Adviser, Active",
+      "source": "registry/SEBI/SEBI/IA/EX/0101",
+      "effect": 20
+    },
+    {
+      "field": "Quoted number SEBI/IA/EX/0999",
+      "status": "Not found",
+      "detail": "Claimed in message; no such registration exists",
+      "source": "",
+      "effect": -30
+    },
+    {
+      "field": "Phone ...77881",
+      "status": "Found",
+      "detail": "Not one of the official numbers",
+      "source": "registry/footprint/Suraksha Capital Advisors Pvt Ltd",
+      "effect": -20
+    },
+    {
+      "field": "Message pattern",
+      "status": "Found",
+      "detail": "Message promises guaranteed or very high returns",
+      "source": "",
+      "effect": -10
+    },
+    {
+      "field": "Message pattern",
+      "status": "Found",
+      "detail": "Message asks for an upfront fee",
+      "source": "",
+      "effect": -10
+    },
+    {
+      "field": "Message pattern",
+      "status": "Found",
+      "detail": "Message moves the conversation to private groups or apps",
+      "source": "",
+      "effect": -10
+    }
+  ],
+  "trust_score": 15,
+  "verdict": "Likely impersonation",
+  "explanation": "Suraksha Capital Advisors Pvt Ltd is a real, registered business, but the contact details or numbers in this message do not match its records. Similar names exist (Suraksha Capital Advisory Services Pvt Ltd); check you have the right one."
+}

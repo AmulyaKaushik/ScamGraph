@@ -1,0 +1,65 @@
+{
+  "query": "QuickRupee Credit Solutions - RBI approved NBFC (Reg RBI/NBFC/EX/0777). Instant credit, no CIBIL check. Download our app today.",
+  "matched_name": null,
+  "similar_names": [],
+  "claims": [
+    "Regulated by RBI",
+    "Registration number RBI/NBFC/EX/0777",
+    "Message moves the conversation to private groups or apps",
+    "Message claims to skip normal checks"
+  ],
+  "findings": [
+    {
+      "field": "Company registry",
+      "status": "Not found",
+      "detail": "No registered company matches the name in this message",
+      "source": "",
+      "effect": -20
+    },
+    {
+      "field": "GST registration",
+      "status": "Not found",
+      "detail": "No GST record under this name",
+      "source": "",
+      "effect": 0
+    },
+    {
+      "field": "RBI registration (claimed)",
+      "status": "Not found",
+      "detail": "The message claims RBI registration, but no RBI record exists for this business",
+      "source": "",
+      "effect": -30
+    },
+    {
+      "field": "Quoted number RBI/NBFC/EX/0777",
+      "status": "Not found",
+      "detail": "Claimed in message; no such registration exists",
+      "source": "",
+      "effect": -30
+    },
+    {
+      "field": "Contact details",
+      "status": "Not checked",
+      "detail": "No website or phone number in the message",
+      "source": "",
+      "effect": 0
+    },
+    {
+      "field": "Message pattern",
+      "status": "Found",
+      "detail": "Message moves the conversation to private groups or apps",
+      "source": "",
+      "effect": -10
+    },
+    {
+      "field": "Message pattern",
+      "status": "Found",
+      "detail": "Message claims to skip normal checks",
+      "source": "",
+      "effect": -10
+    }
+  ],
+  "trust_score": 0,
+  "verdict": "Unverified",
+  "explanation": "No registry record matches this business, so none of its claims can be verified."
+}

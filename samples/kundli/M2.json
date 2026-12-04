@@ -1,0 +1,49 @@
+{
+  "query": "Vardhan Finlease Ltd, an RBI registered NBFC. Your loan of Rs 2,00,000 is approved. Pay processing fee at instant-loan-now7.example",
+  "matched_name": "Vardhan Finlease Ltd",
+  "similar_names": [],
+  "claims": [
+    "Regulated by RBI",
+    "Message asks for an upfront fee"
+  ],
+  "findings": [
+    {
+      "field": "Company registry",
+      "status": "Found",
+      "detail": "Vardhan Finlease Ltd, Struck Off, incorporated 14 Mar 2009, New Delhi",
+      "source": "registry/companies/EXU65921DL2009PLC0105",
+      "effect": -30
+    },
+    {
+      "field": "GST registration",
+      "status": "Found",
+      "detail": "GSTIN 07EXVFL0105A1Z7, Cancelled",
+      "source": "registry/gst/07EXVFL0105A1Z7",
+      "effect": -10
+    },
+    {
+      "field": "RBI registration (claimed)",
+      "status": "Found",
+      "detail": "RBI/NBFC/EX/0105, NBFC, status Cancelled",
+      "source": "registry/RBI/RBI/NBFC/EX/0105",
+      "effect": -25
+    },
+    {
+      "field": "Contact details",
+      "status": "Not checked",
+      "detail": "No official website or numbers on record to compare against",
+      "source": "",
+      "effect": 0
+    },
+    {
+      "field": "Message pattern",
+      "status": "Found",
+      "detail": "Message asks for an upfront fee",
+      "source": "",
+      "effect": -10
+    }
+  ],
+  "trust_score": 0,
+  "verdict": "Inactive entity",
+  "explanation": "Vardhan Finlease Ltd exists in the registry but is no longer active."
+}

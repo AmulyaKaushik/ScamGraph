@@ -1,0 +1,49 @@
+{
+  "query": "Pinnacle Tasks Digital - earn Rs 3000 daily by rating hotels. SEBI and RBI approved company.",
+  "matched_name": "Pinnacle Tasks Digital Pvt Ltd",
+  "similar_names": [],
+  "claims": [
+    "Regulated by SEBI",
+    "Regulated by RBI"
+  ],
+  "findings": [
+    {
+      "field": "Company registry",
+      "status": "Found",
+      "detail": "Pinnacle Tasks Digital Pvt Ltd, Active, incorporated 21 Jul 2026, New Delhi",
+      "source": "registry/companies/EXU74900DL2026PTC0108",
+      "effect": 15
+    },
+    {
+      "field": "GST registration",
+      "status": "Not found",
+      "detail": "No GST record under this name",
+      "source": "",
+      "effect": -5
+    },
+    {
+      "field": "SEBI registration (claimed)",
+      "status": "Not found",
+      "detail": "The message claims SEBI registration, but no SEBI record exists for this business",
+      "source": "",
+      "effect": -30
+    },
+    {
+      "field": "RBI registration (claimed)",
+      "status": "Not found",
+      "detail": "The message claims RBI registration, but no RBI record exists for this business",
+      "source": "",
+      "effect": -30
+    },
+    {
+      "field": "Contact details",
+      "status": "Not checked",
+      "detail": "No website or phone number in the message",
+      "source": "",
+      "effect": 0
+    }
+  ],
+  "trust_score": 0,
+  "verdict": "Unverified",
+  "explanation": "Pinnacle Tasks Digital Pvt Ltd exists, but the regulator registration it claims is not on record."
+}
